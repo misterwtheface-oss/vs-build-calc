@@ -19488,7 +19488,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 100,
+        "max_health_flat": 0,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 0,
@@ -19694,7 +19694,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 100,
+        "max_health_flat": 0,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 1,
@@ -20979,7 +20979,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 100,
+        "max_health_flat": 0,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 0,
@@ -21045,7 +21045,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 100,
+        "max_health_flat": 0,
         "magnet_flat": 0,
         "magnet": 1,
         "recovery": 0,
@@ -21166,7 +21166,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 100,
+        "max_health_flat": 0,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 0,
@@ -21330,7 +21330,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 100,
+        "max_health_flat": 0,
         "magnet_flat": 0,
         "magnet": 1,
         "recovery": 0,
@@ -21674,7 +21674,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 100,
+        "max_health_flat": 0,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 0,
@@ -21734,7 +21734,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 1,
+        "max_health_flat": -99,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 0,
@@ -22589,7 +22589,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 100,
+        "max_health_flat": 0,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 0,
@@ -23554,7 +23554,7 @@ window.VS_DATA = {
       "charge_ability": "",
       "grants": [],
       "stats": {
-        "max_health_flat": 255,
+        "max_health_flat": 155,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 0,
@@ -23630,7 +23630,7 @@ window.VS_DATA = {
         }
       ],
       "stats": {
-        "max_health_flat": 256,
+        "max_health_flat": 156,
         "magnet_flat": 0,
         "magnet": 0,
         "recovery": 0,
@@ -38810,7 +38810,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/penshin_fatcha_sprite.png",
       "category": "Base",
       "method": "Evolution",
-      "description": "A selection of aquatic armaments that can evolve endlessly. (Default)|\r\nChoose a new form. Level up bonuses from all previous forms carry over to the new form. (Evolved",
+      "description": "A selection of aquatic armaments that can evolve endlessly. (Default)|\nChoose a new form. Level up bonuses from all previous forms carry over to the new form. (Evolved",
       "level_ups": [
         "A selection of aquatic armaments that can evolve endlessly. (Default)",
         "Choose a new form. Level up bonuses from all previous forms carry over to the new form. (Evolved"
@@ -40012,7 +40012,7 @@ window.VS_DATA = {
       "final_state": "Embrace of Gaea",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 0,
+      "rarity": 50,
       "affinity_groups": [
         {
           "key": "primary",
@@ -40333,7 +40333,7 @@ window.VS_DATA = {
       "final_state": "Shimmering Sands",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 0,
+      "rarity": 50,
       "affinity_groups": [
         {
           "key": "primary",
@@ -40552,7 +40552,7 @@ window.VS_DATA = {
       "final_state": "Arma Dio",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 50,
+      "rarity": 30,
       "affinity_groups": [],
       "affinity": [],
       "conflict": [],
@@ -41144,7 +41144,7 @@ window.VS_DATA = {
       "final_state": "Road to Heaven",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 0,
+      "rarity": 10,
       "affinity_groups": [
         {
           "key": "primary",
@@ -42362,7 +42362,7 @@ window.VS_DATA = {
       "final_state": "Cardinal Rain",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 0,
+      "rarity": 80,
       "affinity_groups": [
         {
           "key": "primary",
@@ -42490,7 +42490,7 @@ window.VS_DATA = {
       "final_state": "Bloodlust",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 0,
+      "rarity": 60,
       "affinity_groups": [
         {
           "key": "primary",
@@ -42609,7 +42609,7 @@ window.VS_DATA = {
       "final_state": "Dust to Dust",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 0,
+      "rarity": 40,
       "affinity_groups": [
         {
           "key": "primary",
@@ -42709,7 +42709,7 @@ window.VS_DATA = {
       "final_state": "Forbidden Siren",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 0,
+      "rarity": 70,
       "affinity_groups": [
         {
           "key": "primary",
@@ -42799,7 +42799,7 @@ window.VS_DATA = {
       "final_state": "Damnation",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 0,
+      "rarity": 30,
       "affinity_groups": [
         {
           "key": "primary",
@@ -43440,7 +43440,7 @@ window.VS_DATA = {
       "final_state": "Legionnaire",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 70,
+      "rarity": 50,
       "affinity_groups": [
         {
           "key": "primary",
@@ -43652,7 +43652,7 @@ window.VS_DATA = {
       "final_state": "Millionaire",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 70,
+      "rarity": 50,
       "affinity_groups": [
         {
           "key": "primary",
@@ -43869,7 +43869,7 @@ window.VS_DATA = {
       "final_state": "Luminaire",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 70,
+      "rarity": 50,
       "affinity_groups": [
         {
           "key": "primary",
@@ -44088,7 +44088,7 @@ window.VS_DATA = {
       "final_state": "Ophion",
       "ode_category": null,
       "arcana_ratings": {},
-      "rarity": 70,
+      "rarity": 50,
       "affinity_groups": [
         {
           "key": "primary",
@@ -53296,7 +53296,7 @@ window.VS_DATA = {
       ],
       "limit_break": [],
       "trans_conditions": "",
-      "trans_result": "Damage still receives a recovery mult?",
+      "trans_result": null,
       "requirements": [],
       "final_state": "Moon Rod",
       "ode_category": null,
@@ -54940,7 +54940,7 @@ window.VS_DATA = {
       "final_state": "Trinum Custodem",
       "ode_category": "Ambiguous Power",
       "arcana_ratings": {},
-      "rarity": 70,
+      "rarity": 160,
       "affinity_groups": [
         {
           "key": "primary",
@@ -63196,7 +63196,7 @@ window.VS_DATA = {
       "name": "Crown",
       "icon": "assets/icons/passives/crown.png",
       "max_level": 5,
-      "rarity": 80,
+      "rarity": 70,
       "description": "Character gains 8% more experience.",
       "level_ups": [
         "Character gains 8% more experience.",
@@ -63230,7 +63230,7 @@ window.VS_DATA = {
       "name": "Stone Mask",
       "icon": "assets/icons/passives/stone_mask.png",
       "max_level": 5,
-      "rarity": 80,
+      "rarity": 70,
       "description": "Character earns 10% more coins.",
       "level_ups": [
         "Character earns 10% more coins.",
@@ -74749,19 +74749,19 @@ window.VS_DATA = {
       "stacking": "additive",
       "levels": [
         {
-          "recovery": 1
+          "recovery": 0.1
         },
         {
-          "recovery": 1
+          "recovery": 0.1
         },
         {
-          "recovery": 1
+          "recovery": 0.1
         },
         {
-          "recovery": 1
+          "recovery": 0.1
         },
         {
-          "recovery": 1
+          "recovery": 0.1
         }
       ],
       "max_level": 5

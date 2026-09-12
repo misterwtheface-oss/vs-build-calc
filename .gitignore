@@ -6,6 +6,8 @@ Progress.md
 CLAUDE.md
 BUILD_SCHEMA_V2_PLAN.md
 CHARACTER_BONUSES_PLAN.md
+MIGRATION_PLAN.md
+DRIFT_REPORT.md
 
 # GitHub Pages requires .nojekyll to serve this vanilla-JS site verbatim
 # (without it the Jekyll build fails). Never ignore it.
