@@ -69737,7 +69737,7 @@ window.VS_DATA = {
     {
       "name": "Charm",
       "icon": "assets/icons/affinities/charm.png",
-      "color": "#6a4010",
+      "color": "#931116",
       "base_affinity": "Character Stats",
       "is_parent": false,
       "show_in_table": true,
@@ -70397,7 +70397,7 @@ window.VS_DATA = {
     {
       "name": "Defang",
       "icon": "assets/icons/affinities/defang.png",
-      "color": "#6a4010",
+      "color": "#01338a",
       "base_affinity": "Character Stats",
       "is_parent": false,
       "show_in_table": true,
@@ -71408,7 +71408,7 @@ window.VS_DATA = {
     {
       "name": "Rosary",
       "icon": "assets/icons/affinities/rosary.png",
-      "color": "#6a4010",
+      "color": "#004c9e",
       "base_affinity": "Luck",
       "is_parent": false,
       "show_in_table": true,
@@ -73214,7 +73214,7 @@ window.VS_DATA = {
     {
       "name": "Treasure",
       "icon": "assets/icons/affinities/treasure.png",
-      "color": "#6a4010",
+      "color": "#7c3b22",
       "base_affinity": "Treasure",
       "is_parent": true,
       "show_in_table": true,
