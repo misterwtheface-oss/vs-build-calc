@@ -4,6 +4,8 @@
  * into data/data.js consumed by the build planner.
  *
  * Usage: node tools/build-data.mjs   (from vs-build-calc root)
+ *        node tools/build-data.mjs --strict   any warning (missing input, unreadable icon, malformed
+ *        DSL, unresolved reference) fails the build and writes nothing (A-provenance-guards; verify-data uses it)
  */
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
@@ -19,6 +21,11 @@ const DATA_OUT    = join(REPO_ROOT, 'data');
 // Output path override (used by tools/verify-data.mjs to rebuild into a temp file for the
 // golden-diff oracle WITHOUT clobbering the committed data/data.js). Defaults to data/data.js.
 const DATA_OUT_FILE = process.env.VS_DATA_OUT || join(DATA_OUT, 'data.js');
+
+// No silent fallbacks: every fallback goes through warn(); under --strict any warning fails the build.
+const STRICT = process.argv.includes('--strict');
+let warnings = 0;
+function warn(...args) { warnings++; console.warn(...args); }
 
 // ─── RFC 4180 CSV parser ──────────────────────────────────────────────────
 
@@ -82,7 +89,7 @@ function parseCsv(raw, bracketAware = false) {
       headers = fields.map(h => h.trim());
     } else if (fields.some(f => f !== '')) {
       if (fields.length !== headers.length) {
-        console.warn(`CSV: row "${fields[0]}" has ${fields.length} fields, expected ${headers.length} — likely an unbalanced {}/[] wrapper.`);
+        warn(`CSV: row "${fields[0]}" has ${fields.length} fields, expected ${headers.length} — likely an unbalanced {}/[] wrapper.`);
       }
       const obj = {};
       headers.forEach((h, i) => { obj[h] = (fields[i] ?? '').trim(); });
@@ -96,7 +103,7 @@ function readCsv(filename, bracketAware = false) {
   try {
     return parseCsv(readFileSync(join(CSV_DIR, filename), 'utf8'), bracketAware);
   } catch (err) {
-    console.warn(`Warning: could not read ${filename} — ${err.message}`);
+    warn(`Warning: could not read ${filename} — ${err.message}`);
     return [];
   }
 }
@@ -222,8 +229,8 @@ function decodePngRGBA(buf) {
 
 function dominantColor(absPath) {
   let img;
-  try { img = decodePngRGBA(readFileSync(absPath)); } catch { return FALLBACK_COLOR; }
-  if (!img) return FALLBACK_COLOR;
+  try { img = decodePngRGBA(readFileSync(absPath)); } catch { img = null; }
+  if (!img) { warn(`color: could not decode ${absPath} — fallback color used`); return FALLBACK_COLOR; }
   const buckets = new Map(); // key → { r, g, b, n }
   let sumR = 0, sumG = 0, sumB = 0, sumN = 0; // opaque average (fallback for mono icons)
   const N = img.width * img.height;
@@ -365,7 +372,7 @@ function parseReferenceScaling(raw) {
     const maxM  = rest.match(/max\s+(-?\d+(?:\.\d+)?)/i);
     const max   = maxM ? parseFloat(maxM[1]) : null;
     const perM  = rest.match(/per\s+(.+?)(?:\s+max\s+-?\d|$)/i);
-    if (!perM) { console.warn(`reference_scaling: no "per" in "${part}"`); return []; }
+    if (!perM) { warn(`reference_scaling: no "per" in "${part}"`); return []; }
     const refRaw = perM[1].trim();
     const rule = { key, value, max };
     const itemM = refRaw.match(/^\[(.*)\]$/);
@@ -373,7 +380,7 @@ function parseReferenceScaling(raw) {
       rule.refItems = itemM[1].split(',').map(s => s.trim()).filter(Boolean);
     } else {
       const m = refRaw.match(/^(-?\d+(?:\.\d+)?)\s+(.+)$/);
-      if (!m) { console.warn(`reference_scaling: bad ref "${refRaw}" in "${part}"`); return []; }
+      if (!m) { warn(`reference_scaling: bad ref "${refRaw}" in "${part}"`); return []; }
       rule.refValue = parseFloat(m[1]);
       rule.refStat  = m[2].trim();
     }
@@ -414,12 +421,12 @@ function parseManualScaling(raw) {
     const minM = rest.match(/\bmin\s+(.+?)\s+max\b/i);
     const maxM = rest.match(/\bmax\s+(.+?)\s+by\b/i);
     const byM  = rest.match(/\bby\s+(\S+)\s*$/i);
-    if (!srcM || !minM || !maxM || !byM) { console.warn(`manual_scaling: malformed "${part}"`); return []; }
+    if (!srcM || !minM || !maxM || !byM) { warn(`manual_scaling: malformed "${part}"`); return []; }
     const byRaw = byM[1].trim();
     let mode, step = null;
     if (/^boolean$/i.test(byRaw)) mode = 'boolean';
     else if (/^pct$/i.test(byRaw)) mode = 'pct';
-    else { mode = 'step'; step = parseFloat(byRaw); if (!isFinite(step)) { console.warn(`manual_scaling: bad step "${byRaw}"`); return []; } }
+    else { mode = 'step'; step = parseFloat(byRaw); if (!isFinite(step)) { warn(`manual_scaling: bad step "${byRaw}"`); return []; } }
     return [{ key, source: srcM[1].trim(), min: parseManualExpr(minM[1]), max: parseManualExpr(maxM[1]), mode, step }];
   });
 }
@@ -493,7 +500,7 @@ function parseAffinityGroups(raw, ctx = '') {
     if (key) {
       const lower = key.toLowerCase();
       if (AFFINITY_KEY_ALIASES[lower]) {
-        console.warn(`affinity: key "${key}" → "${AFFINITY_KEY_ALIASES[lower]}" (${ctx}) — standardize the CSV`);
+        warn(`affinity: key "${key}" → "${AFFINITY_KEY_ALIASES[lower]}" (${ctx}) — standardize the CSV`);
         key = AFFINITY_KEY_ALIASES[lower];
       } else if (lower === 'primary') key = 'primary';
     }
@@ -549,7 +556,7 @@ function parseInfoEntries(raw, ctx = '') {
     // to the first `[` regardless of intervening whitespace. Mirrors parseAffinityGroups' `\s*:\s*\[`.
     const sep = group.match(/:\s*\[/);
     const at = sep ? sep.index : -1;
-    if (at < 0) { console.warn(`info: group without ":[" (${ctx}): ${group}`); continue; }
+    if (at < 0) { warn(`info: group without ":[" (${ctx}): ${group}`); continue; }
     let key = group.slice(0, at).trim();
     if (key.startsWith('[') && key.endsWith(']')) key = key.slice(1, -1);
     // Extract the bracketed `[ … ]` block(s) that follow the key (detection is by block count).
@@ -580,13 +587,13 @@ function parseInfoEntries(raw, ctx = '') {
       const objects = blocks[0].split(',').map(s => s.trim()).filter(Boolean);
       const blurb = norm(blocks[1]);
       if (conditions.length && objects.length && blurb) entries.push({ objects, blurb, conditions });
-      else console.warn(`info: incomplete conditional entry (${ctx}): ${group}`);
+      else warn(`info: incomplete conditional entry (${ctx}): ${group}`);
     } else if (blocks.length === 1) {
       const objects = key.split(',').map(s => s.trim()).filter(Boolean);
       const blurb = norm(blocks[0]);
       if (objects.length && blurb) entries.push({ objects, blurb });
     } else {
-      console.warn(`info: group without a [blurb] block (${ctx}): ${group}`);
+      warn(`info: group without a [blurb] block (${ctx}): ${group}`);
     }
   }
   return entries;
@@ -602,15 +609,15 @@ function parseRuleBlocks(raw, kindOf = () => null, ctx = '') {
     const rule = seg.trim();
     if (!rule || rule === '-') continue; // empty cell was `{-}` → `-`
     const colon = rule.indexOf(':');
-    if (colon < 0) { console.warn(`grants: rule missing "op:" — "${rule}" (${ctx})`); continue; }
+    if (colon < 0) { warn(`grants: rule missing "op:" — "${rule}" (${ctx})`); continue; }
     const op = rule.slice(0, colon).trim();
     const place = GRANT_OP_PLACE[op];
-    if (!place) { console.warn(`grants: unknown op "${op}" — "${rule}" (${ctx})`); continue; }
+    if (!place) { warn(`grants: unknown op "${op}" — "${rule}" (${ctx})`); continue; }
     const rest = rule.slice(colon + 1).trim();
     // References: [Name] or [A, B, C] — applied element-wise.
     const refMatch = rest.match(/\[([^\]]*)\]/);
     const refs = refMatch ? refMatch[1].split(',').map(s => s.trim()).filter(Boolean) : [];
-    if (!refs.length) { console.warn(`grants: no [reference] in "${rule}" (${ctx})`); continue; }
+    if (!refs.length) { warn(`grants: no [reference] in "${rule}" (${ctx})`); continue; }
     // Strip the item [refs], then flatten any remaining brackets so a bracketed level
     // list (`at [12, 22]`) parses like the bare form. Params are keyword-anchored, so
     // the optional "level(s)" (either side of the number) can't be misread as amount.
@@ -624,7 +631,7 @@ function parseRuleBlocks(raw, kindOf = () => null, ctx = '') {
     const amt = work.match(/(\d+(?:\.\d+)?)/); // remaining lone number = amount
     for (const name of refs) {
       const kind = kindOf(name);
-      if (!kind) console.warn(`grants: unresolved reference "${name}" — "${rule}" (${ctx})`);
+      if (!kind) warn(`grants: unresolved reference "${name}" — "${rule}" (${ctx})`);
       const g = { op, name, kind, place, amount: amt ? parseFloat(amt[1]) : 1 };
       if (per) g.interval = parseInt(per[1]);
       if (max) g.max = parseFloat(max[1]);
@@ -806,7 +813,7 @@ const weapons = rawWeapons.filter(r => r.weapon && r.weapon !== '-').map(r => {
   const FACTUAL_FILE = join(REPO_ROOT, 'data/generated/weapons.factual.json');
   let factual = null;
   try { factual = JSON.parse(readFileSync(FACTUAL_FILE, 'utf8')).map; }
-  catch { console.warn(`Datamine merge: ${FACTUAL_FILE} not found — CSV values stand (run tools/gen-factual.mjs --write).`); }
+  catch { warn(`Datamine merge: ${FACTUAL_FILE} not found — CSV values stand (run tools/gen-factual.mjs --write).`); }
   if (factual) {
     let rarityFixed = 0;
     for (const w of weapons) {
@@ -826,7 +833,7 @@ const weapons = rawWeapons.filter(r => r.weapon && r.weapon !== '-').map(r => {
   const CHAR_FACTUAL = join(REPO_ROOT, 'data/generated/characters.factual.json');
   let charFactual = null;
   try { charFactual = JSON.parse(readFileSync(CHAR_FACTUAL, 'utf8')).map; }
-  catch { console.warn(`Datamine merge: ${CHAR_FACTUAL} not found — character HP unchanged (run tools/gen-char-factual.mjs --write).`); }
+  catch { warn(`Datamine merge: ${CHAR_FACTUAL} not found — character HP unchanged (run tools/gen-char-factual.mjs --write).`); }
   if (charFactual) {
     const fixed = [];
     for (const c of characters) {
@@ -904,7 +911,8 @@ const arcana = rawArcana.filter(r => r.name).map(r => {
   // Color identity for this arcana — colors the container of an arcana-conditional trait group.
   // Prefer an explicit `color` column; otherwise derive from the card art (muted, like traits).
   const icon = iconPath(r.icon_path);
-  const color = unwrap(r.color) || (icon ? dominantColor(join(REPO_ROOT, icon)) : FALLBACK_COLOR);
+  const color = unwrap(r.color) || (icon ? dominantColor(join(REPO_ROOT, icon))
+    : (warn(`color: arcana "${r.name}" has no icon — fallback color used`), FALLBACK_COLOR));
   return {
     name: r.name,
     icon,
@@ -949,7 +957,8 @@ const affinities = rawAffinities.filter(r => r.affinity).map(r => {
   const name = unwrap(r.affinity) || r.affinity.trim();
   const base_affinity = unwrap(r.base_affinity) || name;
   const icon = iconPath(r.icon_path);
-  const color = icon ? dominantColor(join(REPO_ROOT, icon)) : FALLBACK_COLOR;
+  const color = icon ? dominantColor(join(REPO_ROOT, icon))
+    : (warn(`color: trait "${name}" has no icon — fallback color used`), FALLBACK_COLOR);
   return {
     name,
     icon,
@@ -976,7 +985,7 @@ const AFFINITY_COLOR_SWAPS = [['Max Health', 'Armor']];
 for (const [a, b] of AFFINITY_COLOR_SWAPS) {
   const A = affinities.find(x => x.name === a), B = affinities.find(x => x.name === b);
   if (A && B) { const t = A.color; A.color = B.color; B.color = t; }
-  else console.warn(`color swap: "${a}"/"${b}" — one side not found`);
+  else warn(`color swap: "${a}"/"${b}" — one side not found`);
 }
 
 // ─── Validate trait / arcana references ────────────────────────────────────
@@ -989,7 +998,7 @@ for (const [a, b] of AFFINITY_COLOR_SWAPS) {
   const affNames = new Set(affinities.map(a => a.name));
   const arcNames = new Set(arcana.map(a => a.name));
   let warned = 0;
-  const warn = msg => { console.warn(`ref: ${msg}`); warned++; };
+  const warn = msg => { warn(`ref: ${msg}`); warned++; };
   for (const a of affinities)
     if (a.base_affinity && !affNames.has(a.base_affinity))
       warn(`trait "${a.name}" base_affinity "${a.base_affinity}" is not a known trait`);
@@ -1007,7 +1016,7 @@ for (const [a, b] of AFFINITY_COLOR_SWAPS) {
   characters.forEach(o => scanObj(o, 'character'));
   arcana.forEach(o => scanObj(o, 'arcana'));
   passives.forEach(o => scanObj(o, 'passive'));
-  if (warned) console.warn(`\n⚠  ${warned} unresolved trait/arcana reference(s) above — fix the CSV; each is a silent drop at runtime.\n`);
+  if (warned) warn(`\n⚠  ${warned} unresolved trait/arcana reference(s) above — fix the CSV; each is a silent drop at runtime.\n`);
 })();
 
 // ─── Synthesize phantom starter weapons ───────────────────────────────────
@@ -1032,7 +1041,7 @@ function phantomStarterIcon(name) {
     if (wNames.has(nm) || pNames.has(nm) || seen.has(nm)) return;
     seen.add(nm);
     const icon = phantomStarterIcon(nm);
-    if (!icon) { console.warn(`phantom starter "${nm}" (${c.name}) has no icon mapping — add one to phantomStarterIcon`); return; }
+    if (!icon) { warn(`phantom starter "${nm}" (${c.name}) has no icon mapping — add one to phantomStarterIcon`); return; }
     weapons.push({
       name: nm, icon, category: 'Special', method: null, description: '',
       level_ups: [], limit_break: [], trans_conditions: '', trans_result: null, requirements: [],
@@ -1104,7 +1113,7 @@ try {
     .filter(line => line.trim())
     .flatMap(line => line.split(',').map(s => s.trim() || null));
 } catch (err) {
-  console.warn(`Warning: could not read banish_layout.csv — ${err.message}`);
+  warn(`Warning: could not read banish_layout.csv — ${err.message}`);
 }
 
 // ─── Process evo paths ───────────────────────────────────────────────────────
@@ -1181,6 +1190,10 @@ const out = `// Generated by tools/build-data.mjs — do not edit by hand
 window.VS_DATA = ${JSON.stringify({ characters, weapons, passives, arcana, affinities, banishLayout, stats, evoPaths, stages }, null, 2)};
 `;
 
+if (STRICT && warnings) {
+  console.error(`build-data --strict: FAIL — ${warnings} warning(s) above; nothing written.`);
+  process.exit(1);
+}
 writeFileSync(DATA_OUT_FILE, out);
 
 console.log(`characters: ${characters.length}`);

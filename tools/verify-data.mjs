@@ -22,6 +22,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
+import { checkManifest } from './field-manifest.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = join(__dirname, '..');
@@ -47,7 +48,7 @@ const tmp = mkdtempSync(join(tmpdir(), 'vsbc-verify-'));
 const freshFile = join(tmp, 'data.fresh.js');
 try {
   try {
-    execFileSync('node', [BUILD], { env: { ...process.env, VS_DATA_OUT: freshFile }, stdio: 'pipe' });
+    execFileSync('node', [BUILD, '--strict'], { env: { ...process.env, VS_DATA_OUT: freshFile }, stdio: 'pipe' });
   } catch (err) {
     console.error('verify-data: build-data.mjs FAILED to run:\n' + (err.stderr?.toString() || err.message));
     process.exit(1);
@@ -56,8 +57,16 @@ try {
   const fresh     = readFileSync(freshFile, 'utf8');
   const committed = readFileSync(COMMITTED, 'utf8');
 
+  // Every emitted field must have a declared source/target (data/overlays/field_manifest.json).
+  const { unmapped } = checkManifest(loadVsData(freshFile));
+  if (unmapped.length) {
+    console.error(`verify-data: FAIL — ${unmapped.length} field(s) missing from field_manifest.json ` +
+      `(run tools/field-manifest.mjs):\n  ${unmapped.slice(0, 20).join('\n  ')}`);
+    process.exit(1);
+  }
+
   if (fresh === committed) {
-    console.log('verify-data: PASS — fresh build is byte-identical to committed data/data.js.');
+    console.log('verify-data: PASS — fresh build is byte-identical to committed data/data.js; every field in the manifest.');
     process.exit(0);
   }
 

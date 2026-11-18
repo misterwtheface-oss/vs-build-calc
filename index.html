@@ -1819,9 +1819,9 @@
   <div id="overlay-root" class="hidden"></div>
   <div id="detail-overlay-root" class="hidden"></div>
 
-  <script src="data/data.js"></script>
-  <script src="builds/builds.js"></script>
-  <script src="builds/validate.js"></script>
+  <script src="data/data.js?v=b795ba17"></script>
+  <script src="builds/builds.js?v=8b3a3eae"></script>
+  <script src="builds/validate.js?v=9b17f076"></script>
   <script>
   // Featured builds bundle (builds/builds.js) is optional — default to empty if absent
   // (e.g. before the first `node tools/build-builds.mjs` run). See builds/SCHEMA.md.
@@ -3747,7 +3747,7 @@
     const imgTag = `<img src="${esc(icon)}" alt="${item ? esc(item.name) : ''}" onerror="this.src='${emptyIcon}'">`;
     const slotAction = hidden ? (item ? 'view-hidden' : '') : item ? 'view-slot' : (locked ? '' : 'open-slot');
 
-    const lockIcon = locked ? `<img class="slot-lock" src="assets/icons/ui/locked.png" alt="">` : '';
+    const lockIcon = locked ? `<img class="slot-lock" src="assets/icons/ui/locked.png?v=cb6e1f38" alt="">` : '';
     const hiddenAttr = (hidden && item) ? `data-hidden-name="${esc(item.name)}"` : '';
     const infoAttr = infoName ? `data-info-name="${esc(infoName)}"` : '';
     const giftAttr = gift ? `data-gift="${gift}"` : '';
@@ -7602,7 +7602,7 @@
 
       return `<div class="${classes}" ${actionAttr} title="${tip}">
         <img class="seal-icon" src="${esc(icon)}" alt="${esc(name)}" onerror="this.src='${fallback}'">
-        <img class="seal-mark" src="assets/icons/ui/seal.png" alt="">
+        <img class="seal-mark" src="assets/icons/ui/seal.png?v=0a244fb8" alt="">
       </div>`;
     }).join('');
 
