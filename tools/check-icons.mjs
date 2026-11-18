@@ -10,7 +10,8 @@ const { characters, weapons, passives } = global_window.VS_DATA;
 function check(items, label) {
   const missing = items.filter(item => {
     if (!item.icon) return false;
-    return !existsSync('.' + (item.icon.startsWith('/') ? item.icon : '/' + item.icon));
+    const icon = item.icon.split('?')[0];   // build-data appends ?v=<hash> (cache-bust)
+    return !existsSync('.' + (icon.startsWith('/') ? icon : '/' + icon));
   });
   console.log(`\n=== ${label}: ${missing.length} missing / ${items.length} total ===`);
   for (const m of missing) console.log(`  [${m.name}] -> ${m.icon}`);

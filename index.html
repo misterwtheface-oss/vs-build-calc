@@ -11,18 +11,6 @@
        swap it in later — eliminates the font-swap layout shift that moved the centered landing grid. -->
   <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,600;0,700&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=optional" rel="stylesheet">
   <style>
-    @font-face {
-      font-family: 'Perfect DOS VGA 437';
-      src: url('assets/fonts/Perfect DOS VGA 437.ttf') format('truetype');
-      font-weight: normal;
-      font-style: normal;
-    }
-    @font-face {
-      font-family: 'LanaPixel';
-      src: url('assets/fonts/LanaPixel.ttf') format('truetype');
-      font-weight: normal;
-      font-style: normal;
-    }
   </style>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1819,7 +1807,7 @@
   <div id="overlay-root" class="hidden"></div>
   <div id="detail-overlay-root" class="hidden"></div>
 
-  <script src="data/data.js?v=b795ba17"></script>
+  <script src="data/data.js?v=00a90892"></script>
   <script src="builds/builds.js?v=8b3a3eae"></script>
   <script src="builds/validate.js?v=9b17f076"></script>
   <script>
@@ -1854,17 +1842,17 @@
   const STAT_CHOICE_POOL = ['might', 'area', 'speed', 'duration', 'recovery', 'growth', 'luck', 'greed', 'curse', 'move_speed'];
 
   const EMPTY_ICONS = {
-    char:    'assets/icons/characters/empty.png',
-    weapon:  'assets/icons/weapons/empty.png',
-    passive: 'assets/icons/passives/empty.png',
-    arcana:  'assets/icons/arcana/empty_arcana.png',
-    stage:   'assets/icons/stages/empty.png',
+    char:    'assets/icons/characters/empty.png?v=b6f70bbf',
+    weapon:  'assets/icons/weapons/empty.png?v=052ed213',
+    passive: 'assets/icons/passives/empty.png?v=052ed213',
+    arcana:  'assets/icons/arcana/empty_arcana.png?v=483bdf5b',
+    stage:   'assets/icons/stages/empty.png?v=f2eacd6e',
   };
   const EMPTY_ICON = EMPTY_ICONS.passive;
 
   // Icons for special stage-item pickups that aren't weapons/passives in the data.
   const STAGE_ITEM_ICONS = {
-    'Arcana Treasure Chest': 'assets/icons/weapons/arcana_treasure_chest.png',
+    'Arcana Treasure Chest': 'assets/icons/weapons/arcana_treasure_chest.png?v=b42c705f',
   };
 
   // Stages come from D.stages (built from stages.csv); populated on load.
@@ -2391,9 +2379,9 @@
   // character unchanged below the threshold, else a shallow clone with the swapped sprite paths.
   const EVOLVE_LEVEL = 80;
   const EVOLVED_SPRITES = {
-    'Mortaccio':     { sprite_static: 'assets/icons/characters/mortaccio_evolved_sprite.png',     sprite_gif: 'assets/icons/characters/mortaccio_evolved_sprite.gif' },
-    "O'Sole Meeo":   { sprite_static: 'assets/icons/characters/osole_meeo_evolved_sprite.png',    sprite_gif: 'assets/icons/characters/osole_meeo_evolved_sprite.gif' },
-    'Yatta Cavallo': { sprite_static: 'assets/icons/characters/yatta_cavallo_evolved_sprite.png', sprite_gif: 'assets/icons/characters/yatta_cavallo_evolved_sprite.gif' },
+    'Mortaccio':     { sprite_static: 'assets/icons/characters/mortaccio_evolved_sprite.png?v=1434292b',     sprite_gif: 'assets/icons/characters/mortaccio_evolved_sprite.gif?v=2220f23c' },
+    "O'Sole Meeo":   { sprite_static: 'assets/icons/characters/osole_meeo_evolved_sprite.png?v=1595158f',    sprite_gif: 'assets/icons/characters/osole_meeo_evolved_sprite.gif?v=b88cb5af' },
+    'Yatta Cavallo': { sprite_static: 'assets/icons/characters/yatta_cavallo_evolved_sprite.png?v=203db73c', sprite_gif: 'assets/icons/characters/yatta_cavallo_evolved_sprite.gif?v=9f0c9932' },
   };
   function evolvedChar(char, level) {
     const evo = char && (level ?? 1) >= EVOLVE_LEVEL && EVOLVED_SPRITES[char.name];
@@ -4529,7 +4517,7 @@
     const gASlots = state.arcana.map((arc, si) =>
       slotHTML(arc, { type:'arcana', playerIdx:0, slotIdx:si, transient: si >= BASE_ARCANA_SLOTS,
         // Darkana-only slots (Nameless Fool) show the empty_darkana placeholder until filled.
-        emptyIcon: isDarkanaSlot(si) ? 'assets/icons/arcana/empty_darkana.png' : null })
+        emptyIcon: isDarkanaSlot(si) ? 'assets/icons/arcana/empty_darkana.png?v=1a7ddfaf' : null })
     ).join('');
     // Extra (character starting) arcana: locked, view-only, don't count toward the 3.
     const gExtraArcana = extraArcanaNames().map(nm =>
@@ -5088,7 +5076,7 @@
     const darkanaOnly = isDarkanaSlot(slotIdx);
     const tab    = darkanaOnly ? 'darkana' : state.ovl.arcanaTab; // 'arcana' | 'darkana'
     const groups = arcanaGroups();
-    const EMPTY_DARKANA = 'assets/icons/arcana/empty_darkana.png';
+    const EMPTY_DARKANA = 'assets/icons/arcana/empty_darkana.png?v=1a7ddfaf';
 
     const tabLabel  = tab === 'arcana' ? 'Arcana' : 'Darkana';
     const switchLabel = tab === 'arcana' ? '→ Darkana' : '→ Arcana';
@@ -7337,7 +7325,7 @@
       const id      = 'pu-lv-' + stat.name.replace(/\W+/g, '_');
       return `<div class="pu-row${hasLevels ? '' : ' no-levels'}">
         <img class="pu-icon" src="${esc(stat.icon)}" alt="${esc(stat.name)}"
-          onerror="this.src='assets/icons/stats/template_stats.png'">
+          onerror="this.src='assets/icons/stats/template_stats.png?v=28a35087'">
         <span class="pu-name" title="${esc(stat.description)}">${esc(stat.name)}</span>
         ${hasLevels ? `<div class="pu-level-ctrl">
           <button data-action="pu-level" data-stat="${esc(stat.name)}" data-delta="-1"
@@ -7670,7 +7658,7 @@
 
     if (tab === 'arcana') {
       const sub = state.collection.arcanaTab; // 'arcana' | 'darkana'
-      const EMPTY_DARKANA = 'assets/icons/arcana/empty_darkana.png';
+      const EMPTY_DARKANA = 'assets/icons/arcana/empty_darkana.png?v=1a7ddfaf';
       const curLabel    = sub === 'arcana' ? 'Arcana' : 'Darkana';
       const switchLabel = sub === 'arcana' ? '→ Darkana' : '→ Arcana';
       // Same toggle button + placement as the Arcana selector overlay (first grid cell).
