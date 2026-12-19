@@ -27,3 +27,7 @@ desktop.ini
 
 # Side history of the local-only files above (tools/ctx/localgit.py side); never pushed
 /.localhist/
+
+# Rebuild run summary (tools/rebuild.mjs) — local-only
+REBUILD_REPORT.md
+LOC_NAME_VALIDATION.md

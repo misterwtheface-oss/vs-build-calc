@@ -37,8 +37,12 @@ export function readDatamineVersion(root = DM) {
     if (!m) throw new Error(`datamine-version: ${key} not found in ${file}`);
     return m[1];
   };
+  // From Unity 6000.3 (VS 1.17) AssetRipper cannot export ProjectSettings.asset; refresh.py then records the
+  // version it read from the ripped game's globalgamemanagers in _export/VERSION.txt.
+  const settings = join(proj, 'ProjectSettings/ProjectSettings.asset');
   return {
-    bundleVersion: field('ProjectSettings/ProjectSettings.asset', 'bundleVersion'),
+    bundleVersion: existsSync(settings) ? field('ProjectSettings/ProjectSettings.asset', 'bundleVersion')
+      : readFileSync(join(proj, '../VERSION.txt'), 'utf8').trim(),
     buildId: field('Assets/MonoBehaviour/VersionData.asset', '_BuildId'),
     buildTime: field('Assets/MonoBehaviour/VersionData.asset', '_BuildTime'),
   };

@@ -24,7 +24,7 @@ const REPO = join(__dirname, '..');
 const DM = process.env.VS_DATAMINE_ROOT || join(REPO, '..');
 const I2 = join(DM, '_vs_extract/OUTPUT/I2Languages.asset');
 const OUT_CORPUS = join(REPO, 'data/generated/loc_names.json');
-const OUT_REPORT = 'C:\\Users\\miste\\AppData\\Local\\Temp\\claude\\C--Users-miste-claude-workspace\\5e957603-5e3c-41a3-88f6-6b5ebf90d01b\\scratchpad\\loc_name_validation.md';
+const OUT_REPORT = join(REPO, 'LOC_NAME_VALIDATION.md');   // local-only (gitignored)
 const doWrite = process.argv.includes('--write');
 
 // ── Parse I2Languages: for each `- Term: <ns>/{ID}<field>` grab the FIRST Languages entry (English).
