@@ -55091,8 +55091,8 @@ window.VS_DATA = {
       "trans_conditions": "Max Required",
       "trans_result": "Trinum Custodem",
       "requirements": [
-        "Sinestro Custos",
-        "Dextro Custos"
+        "Dextro Custos",
+        "Sinestro Custos"
       ],
       "final_state": "Trinum Custodem",
       "ode_category": "Ambiguous Power",
@@ -59426,7 +59426,7 @@ window.VS_DATA = {
       ],
       "limit_break": [],
       "trans_conditions": "Max Weapon",
-      "trans_result": "Intuition",
+      "trans_result": "Blood Chalice",
       "requirements": [
         "Blood Rage",
         "Stone Mask"
