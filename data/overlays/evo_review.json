@@ -1,6 +1,4 @@
 {
-  "_doc": "Weapon evolutions where build-data keeps the CSV value instead of the game-derived one (tools/evo-from-game.mjs). Each entry names why; 'pending' = awaiting the user's call. Weapons with no game evolution record keep the CSV value and are listed by build-data (they need a code hook). Resolved 2026-12-20 (user: follow the game where confident): Sanguine Star -> Blood Chalice, Centralis Custos game order.",
-  "keep_app": {
-    "Lordstar": "tool gap: glimmer_map.json has no tier-2 tech for EME_LONGSWORD (loc EME_LONGSWORD2 description names \"Airwave\"); fix extract_glimmer_map.py"
-  }
+  "_doc": "Weapon evolutions where build-data keeps the CSV value instead of the game-derived one (tools/evo-from-game.mjs). Each entry names why; 'pending' = awaiting the user's call. Weapons with no game evolution record keep the CSV value and are listed by build-data (they need a code hook). Resolved 2026-12-20 (user: follow the game where confident): Sanguine Star -> Blood Chalice, Centralis Custos game order; Lordstar after extract_glimmer_map.py read tier 2/3 techs by emulation.",
+  "keep_app": {}
 }

@@ -20627,7 +20627,9 @@
       "evo": [
         {
           "into": "Dayblade",
-          "needs": []
+          "needs": [
+            "Airwave"
+          ]
         }
       ]
     },
