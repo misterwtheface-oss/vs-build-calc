@@ -1,4 +1,7 @@
 {
-  "_doc": "Weapon evolutions where build-data keeps the CSV value instead of the game-derived one (tools/evo-from-game.mjs). Each entry names why; 'pending' = awaiting the user's call. Weapons with no game evolution record keep the CSV value and are listed by build-data (they need a code hook). Resolved 2026-12-20 (user: follow the game where confident): Sanguine Star -> Blood Chalice, Centralis Custos game order; Lordstar after extract_glimmer_map.py read tier 2/3 techs by emulation.",
-  "keep_app": {}
+  "_doc": "Weapon evolutions where build-data does not take the game-derived value (tools/evo-from-game.mjs). keep_app = keep the CSV value (each names why; 'pending' = awaiting the user's call). drop_app = the app's evolution has no game backing and is removed (user decision). Weapons with no game evolution record keep the CSV value and are listed by build-data. Resolved 2026-12-20 (user: follow the game where confident): Sanguine Star -> Blood Chalice, Centralis Custos game order; Lordstar after extract_glimmer_map.py read tier 2/3 techs by emulation.",
+  "keep_app": {},
+  "drop_app": {
+    "Speculo Globus": "user 2026-12-20: TP_ENERGY1_COUNTER has no evoInto / addEvolvedWeapon / code reference to TP_ENERGY2 (PROCEDURAL_MAP § Evolutions); the other 9 Gemini counterparts have no evolution either"
+  }
 }

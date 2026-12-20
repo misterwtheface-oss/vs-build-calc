@@ -5713,7 +5713,17 @@
         }
       ],
       "limit_break": null,
-      "evo": []
+      "evo": [
+        {
+          "into": "Super Candybox II Turbo",
+          "needs": [],
+          "flags": {
+            "addEvolvedWeapon": {
+              "level": 1
+            }
+          }
+        }
+      ]
     },
     "Super Candybox II Turbo": {
       "wid": "CANDYBOX2",
@@ -6627,7 +6637,18 @@
           "max": 6000
         }
       ],
-      "evo": []
+      "evo": [
+        {
+          "into": "Penshin Fatcha",
+          "needs": [],
+          "flags": {
+            "addEvolvedWeapon": {
+              "level": 6
+            },
+            "hasUniqueRequirements": true
+          }
+        }
+      ]
     },
     "Tonnado": {
       "wid": "EX_PENSHIN_EVO2",
@@ -6682,7 +6703,18 @@
           "max": 6000
         }
       ],
-      "evo": []
+      "evo": [
+        {
+          "into": "Penshin Fatcha",
+          "needs": [],
+          "flags": {
+            "addEvolvedWeapon": {
+              "level": 6
+            },
+            "hasUniqueRequirements": true
+          }
+        }
+      ]
     },
     "Tonn'omoto": {
       "wid": "EX_PENSHIN_EVO3",
@@ -6741,7 +6773,18 @@
           "max": 6000
         }
       ],
-      "evo": []
+      "evo": [
+        {
+          "into": "Penshin Fatcha",
+          "needs": [],
+          "flags": {
+            "addEvolvedWeapon": {
+              "level": 6
+            },
+            "hasUniqueRequirements": true
+          }
+        }
+      ]
     },
     "Tonn'oddeeo": {
       "wid": "EX_PENSHIN_EVO4",
@@ -6802,7 +6845,18 @@
           "max": 6000
         }
       ],
-      "evo": []
+      "evo": [
+        {
+          "into": "Penshin Fatcha",
+          "needs": [],
+          "flags": {
+            "addEvolvedWeapon": {
+              "level": 6
+            },
+            "hasUniqueRequirements": true
+          }
+        }
+      ]
     },
     "Tonne": {
       "wid": "EX_PENSHIN_EVO1",
@@ -6861,7 +6915,18 @@
           "max": 6000
         }
       ],
-      "evo": []
+      "evo": [
+        {
+          "into": "Penshin Fatcha",
+          "needs": [],
+          "flags": {
+            "addEvolvedWeapon": {
+              "level": 6
+            },
+            "hasUniqueRequirements": true
+          }
+        }
+      ]
     },
     "Unsurpassed": {
       "wid": "EX_PENSHIN_EVO6",
@@ -6922,7 +6987,18 @@
           "max": 6000
         }
       ],
-      "evo": []
+      "evo": [
+        {
+          "into": "Penshin Fatcha",
+          "needs": [],
+          "flags": {
+            "addEvolvedWeapon": {
+              "level": 6
+            },
+            "hasUniqueRequirements": true
+          }
+        }
+      ]
     },
     "Miracle of Multiplication": {
       "wid": "EX_PENSHIN_UNION",
@@ -17997,7 +18073,18 @@
           "max": 10
         }
       ],
-      "evo": []
+      "evo": [
+        {
+          "into": "Alucard Shield",
+          "needs": [],
+          "flags": {
+            "addEvolvedWeapon": {
+              "level": 8
+            },
+            "hasUniqueRequirements": true
+          }
+        }
+      ]
     },
     "Alucard Shield": {
       "wid": "TP_ALUCARDSHIELD",

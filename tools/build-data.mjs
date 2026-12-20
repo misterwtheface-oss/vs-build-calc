@@ -828,20 +828,27 @@ const weapons = rawWeapons.filter(r => r.weapon && r.weapon !== '-').map(r => {
     // (tools/evo-from-game.mjs via weapons.factual.json `evo`). data/overlays/evo_review.json lists the
     // reviewed exceptions that keep the CSV value; weapons the game has no record for keep the CSV value and
     // are named here (they need a code hook: Chaos gems, unions resolved in code).
-    const review = JSON.parse(readFileSync(join(REPO_ROOT, 'data/overlays/evo_review.json'), 'utf8')).keep_app;
+    const overlay = JSON.parse(readFileSync(join(REPO_ROOT, 'data/overlays/evo_review.json'), 'utf8'));
+    const review = overlay.keep_app || {}, drop = overlay.drop_app || {};
     let evoSet = 0;
-    const noRecord = [], multi = [];
+    const noRecord = [], multi = [], dropped = [];
     for (const w of weapons) {
       const f = factual[w.name];
       const evo = f?.evo || [];
       if (review[w.name]) continue;
+      if (drop[w.name]) {                       // app evolution with no game backing, removed on review
+        if (evo.length) warn(`evo_review.json drop_app: ${w.name} now has a game evolution record; review the drop`);
+        if (w.trans_result) dropped.push(w.name);
+        w.trans_result = null; w.requirements = [];
+        continue;
+      }
       if (!evo.length) { if (w.trans_result) noRecord.push(w.name); continue; }
       if (evo.length > 1) { multi.push(w.name); continue; }
       if (w.trans_result !== evo[0].into || JSON.stringify(w.requirements) !== JSON.stringify(evo[0].needs)) evoSet++;
       w.trans_result = evo[0].into;
       w.requirements = [...evo[0].needs];
     }
-    console.log(`Datamine merge: evolutions ← game on ${evoSet} weapon(s) changed; ${Object.keys(review).length} kept by evo_review.json; ${noRecord.length} with no game record kept from CSV (${noRecord.join(', ')}).`);
+    console.log(`Datamine merge: evolutions ← game on ${evoSet} weapon(s) changed; ${Object.keys(review).length} kept and ${dropped.length} dropped by evo_review.json; ${noRecord.length} with no game record kept from CSV (${noRecord.join(', ')}).`);
     if (multi.length) warn(`Datamine merge: ${multi.length} weapon(s) evolve more than one way in game data; the app holds one (CSV kept): ${multi.join(', ')}`);
   }
 

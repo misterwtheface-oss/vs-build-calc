@@ -38906,7 +38906,7 @@ window.VS_DATA = {
         }
       ],
       "trans_conditions": "Six Evolutions",
-      "trans_result": "Miracle of Multiplication",
+      "trans_result": "Penshin Fatcha",
       "requirements": [],
       "final_state": "Miracle of Multiplication",
       "ode_category": null,
@@ -39018,7 +39018,7 @@ window.VS_DATA = {
         }
       ],
       "trans_conditions": "Six Evolutions",
-      "trans_result": "Miracle of Multiplication",
+      "trans_result": "Penshin Fatcha",
       "requirements": [],
       "final_state": "Miracle of Multiplication",
       "ode_category": null,
@@ -39130,7 +39130,7 @@ window.VS_DATA = {
         }
       ],
       "trans_conditions": "Six Evolutions",
-      "trans_result": "Miracle of Multiplication",
+      "trans_result": "Penshin Fatcha",
       "requirements": [],
       "final_state": "Miracle of Multiplication",
       "ode_category": null,
@@ -39242,7 +39242,7 @@ window.VS_DATA = {
         }
       ],
       "trans_conditions": "Six Evolutions",
-      "trans_result": "Miracle of Multiplication",
+      "trans_result": "Penshin Fatcha",
       "requirements": [],
       "final_state": "Miracle of Multiplication",
       "ode_category": null,
@@ -39354,7 +39354,7 @@ window.VS_DATA = {
         }
       ],
       "trans_conditions": "Six Evolutions",
-      "trans_result": "Miracle of Multiplication",
+      "trans_result": "Penshin Fatcha",
       "requirements": [],
       "final_state": "Miracle of Multiplication",
       "ode_category": null,
@@ -39466,7 +39466,7 @@ window.VS_DATA = {
         }
       ],
       "trans_conditions": "Six Evolutions",
-      "trans_result": "Miracle of Multiplication",
+      "trans_result": "Penshin Fatcha",
       "requirements": [],
       "final_state": "Miracle of Multiplication",
       "ode_category": null,
@@ -54602,10 +54602,8 @@ window.VS_DATA = {
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
-      "trans_result": "Nitesco",
-      "requirements": [
-        "Globus"
-      ],
+      "trans_result": null,
+      "requirements": [],
       "final_state": "Nitesco",
       "ode_category": null,
       "arcana_ratings": {},

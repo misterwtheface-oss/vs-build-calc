@@ -11,7 +11,7 @@
  *   - for an Emerald weapon, its glimmer tech of the tier it is on (_vs_decompile/code/glimmer_map.json, L3:
  *     EME_Weapon.GetWeaponTypeForGlimmerLevel + get_GlimmerTier; loc tooltip 'Requires: "<tech>" tech.').
  * A result with no `evolvesFrom` (Universitas) takes its sources from the weapons in `requires`.
- * Which of these the game enforces as AND is L2 reading; the evolution check in code is the L3 pointer still owed.
+ * The game enforces all of them as AND (L3: LevelUpFactory.HasEvolutionRequirements, PROCEDURAL_MAP § Evolutions).
  * (`evoInto` / `evoSynergy` on the source are the game's one-sided hints and miss unions; not used.)
  *
  * evolutionsByWid(weaponsAll, glimmer) → Map(sourceWid → [{ into, needs:[wid|tech name], flags? }]).
@@ -39,6 +39,19 @@ export function evolutionsByWid(weaponsAll, glimmer = { weapons: {} }) {
       if (!out.has(s)) out.set(s, []);
       out.get(s).push(e);
     }
+  }
+  // Source-side links for weapons the result records do not reach: a level's `addEvolvedWeapon` puts that
+  // weapon in LevelUpFactory's special pool (L3: Weapon.LevelUp → AddLateWeapon; PROCEDURAL_MAP § Evolutions).
+  // Candybox → Super Candybox II Turbo, Alucard Swords → Alucard Shield, each Tonno form → Penshin Fatcha.
+  for (const [sid, w] of Object.entries(weaponsAll)) {
+    if (out.has(sid) || !isWeapon(sid)) continue;
+    const lvl = (w.levels || []).findIndex(l => l && l.addEvolvedWeapon && l.addEvolvedWeapon !== sid);
+    if (lvl < 0) continue;
+    const rid = w.levels[lvl].addEvolvedWeapon, r = lv1(weaponsAll[rid]);
+    const needs = [...new Set([...(r.requires || []), ...(r.requiresMax || [])])].filter(x => x !== sid);
+    const flags = { addEvolvedWeapon: { level: lvl + 1 } };
+    if (r.hasUniqueRequirements) flags.hasUniqueRequirements = true;
+    out.set(sid, [{ into: rid, needs, flags }]);
   }
   return out;
 }
