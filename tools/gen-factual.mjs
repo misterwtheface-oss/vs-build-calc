@@ -23,12 +23,14 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { evolutionsByWid } from './evo-from-game.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT     = join(__dirname, '..');
 const DATAMINE_ROOT = process.env.VS_DATAMINE_ROOT || join(REPO_ROOT, '..');
 const WEAPONS_ALL   = join(DATAMINE_ROOT, '_vs_extract/OUTPUT/weapons_all.json');
 const LIMITBREAK    = join(DATAMINE_ROOT, '_vs_extract/OUTPUT/limitbreak_all.json');
+const GLIMMER       = join(DATAMINE_ROOT, '_vs_decompile/code/glimmer_map.json');
 const BRIDGE        = join(REPO_ROOT, 'data/generated/wid_bridge.json');
 const DATA_JS       = join(REPO_ROOT, 'data/data.js');
 const OUT_FACTUAL   = join(REPO_ROOT, 'data/generated/weapons.factual.json');
@@ -40,6 +42,13 @@ const req = (p, what) => { if (!existsSync(p)) { console.error(`gen-factual: mis
 const weaponsAll = req(WEAPONS_ALL, 'weapons_all.json');
 const limitbreak = req(LIMITBREAK, 'limitbreak_all.json');
 const bridge     = req(BRIDGE, 'wid_bridge.json (run gen-bridge.mjs --write first)').map;
+const glimmer    = req(GLIMMER, '_vs_decompile/code/glimmer_map.json');
+
+// Evolutions, in the app's direction (source → result + requirements), named the way the app names weapons.
+const evoByWid = evolutionsByWid(weaponsAll, glimmer);
+const widToApp = new Map();
+for (const [n, b] of Object.entries(bridge)) if (b.wid && !widToApp.has(b.wid)) widToApp.set(b.wid, n);
+const appName = wid => widToApp.get(wid) || weaponsAll[wid]?.real_name || wid;   // tech names pass through
 
 // App's current shipped values (for parity) — from the built data.js.
 const sandbox = { window: {} };
@@ -74,6 +83,7 @@ for (const [name, b] of Object.entries(bridge)) {
     crit: (critChance || critMul) ? { chance: critChance, mul: critMul } : null,
     levels,
     limit_break: limitbreak[b.wid] || null,
+    evo: (evoByWid.get(b.wid) || []).map(e => ({ into: appName(e.into), needs: e.needs.map(appName), ...(e.flags ? { flags: e.flags } : {}) })),
   };
   factual[name] = entry;
 

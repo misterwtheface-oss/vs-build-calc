@@ -4,7 +4,7 @@
  * Compares the app's hand-authored weapon fields against the datamine, field by field, for every
  * weapon that joins to a WID (via data/generated/wid_bridge.json). rarity is validated separately
  * (already merged in Phase 3); this covers: trans_result, requirements, description, limit_break.
- * Report-only — writes scratchpad/drift_weapons.md, never touches data.js.
+ * Report-only — writes DRIFT_WEAPONS.md (local), never touches data.js.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -13,8 +13,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO = join(__dirname, '..');
 const DM = process.env.VS_DATAMINE_ROOT || join(REPO, '..');
-const OUT = process.env.DRIFT_OUT || join(DM, 'vs-build-calc/../..', ''); // overridden below
-const REPORT = 'C:\\Users\\miste\\AppData\\Local\\Temp\\claude\\C--Users-miste-claude-workspace\\5e957603-5e3c-41a3-88f6-6b5ebf90d01b\\scratchpad\\drift_weapons.md';
+const REPORT = join(REPO, 'DRIFT_WEAPONS.md');   // local-only (gitignored)
 
 const J = p => JSON.parse(readFileSync(p, 'utf8'));
 const weaponsAll = J(join(DM, '_vs_extract/OUTPUT/weapons_all.json'));

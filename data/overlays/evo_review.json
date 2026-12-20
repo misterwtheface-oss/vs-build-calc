@@ -1,0 +1,8 @@
+{
+  "_doc": "Weapon evolutions where build-data keeps the CSV value instead of the game-derived one (tools/evo-from-game.mjs). Each entry names why; 'pending' = awaiting the user's call. Weapons with no game evolution record keep the CSV value and are listed by build-data (they need a code hook).",
+  "keep_app": {
+    "Lordstar": "tool gap: glimmer_map.json has no tier-2 tech for EME_LONGSWORD (loc EME_LONGSWORD2 description names \"Airwave\"); fix extract_glimmer_map.py",
+    "Sanguine Star": "pending: app → Intuition (Emerald free pick); game EME_BLOOD1 evolvesFrom → Blood Chalice needing Stone Mask + Blood Rage",
+    "Centralis Custos": "pending: same requirements, order only — app [Sinestro Custos, Dextro Custos], game [Dextro Custos, Sinestro Custos] (game evolvesFrom order)"
+  }
+}

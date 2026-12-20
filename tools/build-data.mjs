@@ -823,6 +823,26 @@ const weapons = rawWeapons.filter(r => r.weapon && r.weapon !== '-').map(r => {
       if (w.category === 'Base' && f.rarity != null && w.rarity !== f.rarity) { w.rarity = f.rarity; rarityFixed++; }
     }
     console.log(`Datamine merge: rarity ← datamine on ${rarityFixed} Base weapon(s).`);
+
+    // Evolutions (Plan v2 increment 1): trans_result + requirements from the game's evolution records
+    // (tools/evo-from-game.mjs via weapons.factual.json `evo`). data/overlays/evo_review.json lists the
+    // reviewed exceptions that keep the CSV value; weapons the game has no record for keep the CSV value and
+    // are named here (they need a code hook: Chaos gems, unions resolved in code).
+    const review = JSON.parse(readFileSync(join(REPO_ROOT, 'data/overlays/evo_review.json'), 'utf8')).keep_app;
+    let evoSet = 0;
+    const noRecord = [], multi = [];
+    for (const w of weapons) {
+      const f = factual[w.name];
+      const evo = f?.evo || [];
+      if (review[w.name]) continue;
+      if (!evo.length) { if (w.trans_result) noRecord.push(w.name); continue; }
+      if (evo.length > 1) { multi.push(w.name); continue; }
+      if (w.trans_result !== evo[0].into || JSON.stringify(w.requirements) !== JSON.stringify(evo[0].needs)) evoSet++;
+      w.trans_result = evo[0].into;
+      w.requirements = [...evo[0].needs];
+    }
+    console.log(`Datamine merge: evolutions ← game on ${evoSet} weapon(s) changed; ${Object.keys(review).length} kept by evo_review.json; ${noRecord.length} with no game record kept from CSV (${noRecord.join(', ')}).`);
+    if (multi.length) warn(`Datamine merge: ${multi.length} weapon(s) evolve more than one way in game data; the app holds one (CSV kept): ${multi.join(', ')}`);
   }
 
   // Character max_health fix (drift audit, DRIFT_REPORT.md #2). The app stores max_health_flat as a

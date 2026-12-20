@@ -31,3 +31,4 @@ desktop.ini
 # Rebuild run summary (tools/rebuild.mjs) — local-only
 REBUILD_REPORT.md
 LOC_NAME_VALIDATION.md
+DRIFT_WEAPONS.md

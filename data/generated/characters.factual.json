@@ -130,10 +130,16 @@
     "Troubler": {
       "maxHp": 100
     },
+    "Cannone Ladonna": {
+      "maxHp": 140
+    },
     "She-Moon Eeta": {
       "maxHp": 100
     },
     "Coolio": {
+      "maxHp": 100
+    },
+    "Amberborne": {
       "maxHp": 100
     },
     "Santa Ladonna": {
@@ -144,6 +150,9 @@
     },
     "Chula-Reh": {
       "maxHp": 100
+    },
+    "Trio Invictus": {
+      "maxHp": 120
     },
     "Space Dude": {
       "maxHp": 100
@@ -171,6 +180,9 @@
     },
     "Secretino": {
       "maxHp": 100
+    },
+    "Husker": {
+      "maxHp": 120
     },
     "Space Dette": {
       "maxHp": 100

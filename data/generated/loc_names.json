@@ -502,7 +502,20 @@
       "Velvet Dodecahedron",
       "Descent Into Misery",
       "Shimmering Sands",
-      "Water Veil"
+      "Water Veil",
+      "Mart-Hello",
+      "Hammer-Dah",
+      "Garneton",
+      "Carnagon Heart",
+      "Vergamena",
+      "One Disserting Angel",
+      "Amimic",
+      "Amimic Apollo",
+      "Amimic Omega",
+      "Amimic Valkyrie",
+      "Amimic Hephaestus",
+      "Bombarolo",
+      "Everything to lose"
     ],
     "items": [
       "Little Clover",
@@ -600,7 +613,14 @@
       "Survarot",
       "Enemahs",
       "Green Eyes Vizard",
-      "Red Moon Manor Map"
+      "Red Moon Manor Map",
+      "Chaos Jet",
+      "MP Shout",
+      "Omega Shield",
+      "Hilbert Shield",
+      "Grass Crest Shield",
+      "AT Shield",
+      "Biggus Discus Map"
     ],
     "arcana": [
       "Game Killer",
@@ -628,12 +648,16 @@
       "Stake to Your Heart",
       "Sapphire Mist",
       "Hidden Anathema",
+      "Towering Dolls",
       "Pale Diamond Incursion",
       "Moonlight Bolero",
+      "Colorful Wall",
       "Edge of the Earth",
       "Hail from the Future",
       "Crystal Cries",
       "Call of a Mad Moon",
+      "Jaws of a Golden Sky",
+      "Everything to Lose",
       "Victorian Horror",
       "Heir of Fate",
       "Wandering the Jet Black",
@@ -968,7 +992,11 @@
       "Spiritoso",
       "Spiritosa",
       "Megalo Miang Moonspell",
-      "Gekkojin"
+      "Gekkojin",
+      "Amberborne",
+      "Cannone Ladonna",
+      "Real Trio",
+      "Baron Husker"
     ],
     "characterBases": [
       "Antonio Belpaese",
@@ -1225,7 +1253,11 @@
       "Spiritoso",
       "Spiritosa",
       "Miang Moonspell",
-      "Gekkojin"
+      "Gekkojin",
+      "Amberborne",
+      "Cannone Ladonna",
+      "Real Trio",
+      "Husker"
     ]
   }
 }

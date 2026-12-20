@@ -105,9 +105,12 @@ for (const { name, category } of appWeapons) {
     report.collisions.push({ name, chosen, candidates: exact, override: !!override });
     continue;
   }
+  if (appOnly.has(name)) {   // a declared disposition beats the fuzzy match below (Rapid Fire the pickup ≠ FB_RAPIDFIRE)
+    bridge[name] = { wid: null, class: null, source: null, real_name: null, matched_by: 'app-only' }; report.appOnly++; continue;
+  }
   const nk = normIndex.get(norm(name));
   if (nk && nk.size === 1) { bridge[name] = { ...info([...nk][0]), matched_by: 'normalized' }; report.normalized++; continue; }
-  if (appOnly.has(name) || category === 'Special') {
+  if (category === 'Special') {
     bridge[name] = { wid: null, class: null, source: null, real_name: null, matched_by: 'app-only' }; report.appOnly++; continue;
   }
   report.unresolved.push({ name, category, normCandidates: nk ? [...nk] : [] });
