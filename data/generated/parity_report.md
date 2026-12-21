@@ -223,3 +223,887 @@ the datamine has the real value. Datamine wins in Phase 3.
 | Hand of Vlad | TP_DRACULAHAND | 0 | 1 |
 | Bananastrophe | LEM_BANANA2_HIDDEN | 0 | 1 |
 | Sossoldi | EX_COINTOSS1 | 0 | 1 |
+
+## category discrepancies (app vs game flags): 5
+| weapon | app | game |
+|---|---|---|
+| Super Candybox II Turbo | Gift | Evolution |
+| Sole Solution | Gift | Evolution |
+| Alucard Shield | Gift | Evolution |
+| Universitas | Gift | Evolution |
+| Sossoldi | Special | Gift |
+
+## level-up text discrepancies: 529 lines on 175 weapons
+| weapon | lv | app | game |
+|---|---:|---|---|
+| Bloody Tear | 1 | Evolution of the whip. Can deal critical damage and absorb HP. | Evolved Whip. Can deal critical damage and absorb HP. |
+| Fuwalafuwaloo | 1 | Union of Vento Sacro and Bloody Tear. Critical hits might generate explosions | Union of Vento Sacro and Bloody Tear. Critical hits might generate explosions. |
+| Holy Wand | 1 | Evolution of the Magic Wand. Fires with no delay. | Evolved Magic Wand. Fires with no delay. |
+| Summon Spirit | 2 | Pass through 1 more enemy. | Passes through 1 more enemy. |
+| Summon Spirit | 4 | Pass through 1 more enemy. | Passes through 1 more enemy. |
+| Summon Spirit | 5 | Base damage up by 10. | Base Damage up by 10. |
+| Summon Spirit | 6 | Pass through 1 more enemy. | Passes through 1 more enemy. |
+| Summon Spirit | 7 | Pass through 1 more enemy. | Passes through 1 more enemy. |
+| Summon Spirit | 8 | Base damage up by 10. | Base Damage up by 10. |
+| Valmanway | 8 | Fires 1 more projectile. Cooldown reduced by 0.2 seconds. | Fires 1 more projectile. Base Damage up by 2.5. |
+| Heaven Sword | 1 | Evolved Cross. Can do critical damage. | Evolved Cross. Can deal critical damage. |
+| Grand Cross | 5 | Fires 3 more projectile. | Fires 3 more projectiles. |
+| Unholy Vespers | 1 | Evolved King Bible. Never Ends. | Evolved King Bible. Never ends. |
+| Aura Blast | 1 | Generates explosive sideways. | Generates explosions sideways. |
+| Speculo Anura | 2 | — | Fires 1 more projectile. |
+| Speculo Anura | 3 | — | Base Damage up by 5. |
+| Speculo Anura | 4 | — | Fires 1 more projectile. Cooldown reduced by 0.5 seconds. |
+| Speculo Anura | 5 | — | Base Damage up by 5. |
+| Speculo Anura | 6 | — | Fires 1 more projectile. |
+| Speculo Anura | 7 | — | Cooldown reduced by 0.5 seconds. Base Damage up by 5. |
+| Speculo Anura | 8 | — | Fires 1 more projectile. Base Damage up by 5. |
+| La Borra | 1 | Evolved Santa water. Damaging zones follow you and grow when they move. | Evolved Santa Water. Damaging zones follow you and grow when they move. |
+| Pentagram | 3 | 25% chance not to erase items. | 25% chance to not erase items. |
+| Pentagram | 5 | 45% chance not to erase items. | 45% chance to not erase items. |
+| Pentagram | 7 | 65% chance not to erase items. | 65% chance to not erase items. |
+| Cygnus | 1 | Bombards in a circular area. | Bombards in a circling zone. |
+| Cygnus | 2 | — | Fires 1 more projectile. Base Area up by 40%. |
+| Cygnus | 3 | — | Fires 1 more projectile. Base Damage up by 10. |
+| Cygnus | 4 | — | Fires 1 more projectile. Cooldown reduced by 0.3 seconds. |
+| Cygnus | 5 | — | Fires 1 more projectile. Base Area up by 40%. |
+| Cygnus | 6 | — | Fires 1 more projectile. Base Damage up by 10. |
+| Cygnus | 7 | — | Fires 1 more projectile. Cooldown reduced by 0.3 seconds. |
+| Cygnus | 8 | — | Fires 1 more projectile. Base Area up by 40%. |
+| Ebony Wings | 7 | Fires 1 more projectile. Cooldown reduced by 0.3. | Fires 1 more projectile. Cooldown reduced by 0.3 seconds. |
+| Zhar Ptytsia | 1 | Bombards in a circular area. | Bombards in a circling zone. |
+| Zhar Ptytsia | 2 | — | Fires 1 more projectile. Base Area up by 40%. |
+| Zhar Ptytsia | 3 | — | Fires 1 more projectile. Base Damage up by 10. |
+| Zhar Ptytsia | 4 | — | Fires 1 more projectile. Cooldown reduced by 0.3 seconds. |
+| Zhar Ptytsia | 5 | — | Fires 1 more projectile. Base Area up by 40%. |
+| Zhar Ptytsia | 6 | — | Fires 1 more projectile. Base Damage up by 10. |
+| Zhar Ptytsia | 7 | — | Fires 1 more projectile. Cooldown reduced by 0.3 seconds. |
+| Zhar Ptytsia | 8 | — | Fires 1 more projectile. Base Area up by 40%. |
+| Vandalier | 1 | Union of Ebony Wings and Peachone | Union of Ebony Wings and Peachone. |
+| Red Muscle | 2 | — | Fires 1 more projectile. |
+| Red Muscle | 3 | — | Passes through 2 more enemies. |
+| Red Muscle | 4 | — | Fires 1 more projectile. |
+| Red Muscle | 5 | — | Base Damage up by 5. |
+| Red Muscle | 6 | — | Passes through 2 more enemies. |
+| Red Muscle | 7 | — | Base Damage up by 5. Base Speed up by 50%. |
+| Red Muscle | 8 | — | Passes through 2 more enemies. |
+| Twice Upon a Time | 2 | — | Fires 1 more projectile. |
+| Twice Upon a Time | 3 | — | Passes through 2 more enemies. |
+| Twice Upon a Time | 4 | — | Fires 1 more projectile. |
+| Twice Upon a Time | 5 | — | Base Damage up by 5. |
+| Twice Upon a Time | 6 | — | Passes through 2 more enemies. |
+| Twice Upon a Time | 7 | — | Base Damage up by 5. Base Speed up by 50%. |
+| Twice Upon a Time | 8 | — | Passes through 2 more enemies. |
+| Flock Destroyer | 2 | — | Base Speed up by 20%. |
+| Flock Destroyer | 3 | — | Effect lasts 1.5 seconds longer. |
+| Flock Destroyer | 4 | — | Base Speed up by 20%. |
+| Flock Destroyer | 5 | — | Fires 1 more projectile. |
+| Flock Destroyer | 6 | — | Effect lasts 1.5 seconds longer. |
+| Flock Destroyer | 7 | — | Base Speed up by 20%. |
+| Flock Destroyer | 8 | — | Fires 1 more projectile. |
+| Song of Mana | 3 | Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds. | Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds |
+| Song of Mana | 5 | Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds. | Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds |
+| Song of Mana | 7 | Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds. | Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds |
+| Svarog Statue | 3 | Cooldown reduced by 1 second. | Cooldown reduced by 1 seconds. |
+| Svarog Statue | 6 | Cooldown reduced by 1 second. | Cooldown reduced by 1 seconds. |
+| Laurel | 1 | Shields from damage while active. | Shields from damage when active. |
+| Crimson Shroud | 1 | Evolved Laurel. Caps incoming damage at 10. Retaliates when losing charges. | Evolved Laurel. Caps incoming Damage at 10. Retaliates when losing charges. |
+| Bone | 8 | Effect lasts 0.2 seconds longer. Base Speed increased by 50%. | Effect lasts 0.2 seconds longer. Base Speed up by 50%. |
+| Yatta Daikarin | 1 | Evolved Cherry Bomb. Generates extra explosions that can deal critical Luck based damage. | Evolved Cherry Bomb. Generates extra explosions that can deal critical Luck-based damage. |
+| Carréllo | 3 | Cooldown increased by 0.3 seconds. Base Damage up by 30. | Cooldown increased by 0.3 seconds Base Damage up by 30. |
+| Carréllo | 5 | Cooldown increased by 0.3 seconds. Base Damage up by 30. | Cooldown increased by 0.3 seconds Base Damage up by 30. |
+| Carréllo | 7 | Cooldown increased by 0.3 seconds. Base Damage up by 30. | Cooldown increased by 0.3 seconds Base Damage up by 30. |
+| Kaiser Knuckle | 2 | Fires 2 more projectile. | Fires 2 more projectiles. |
+| Pako Battiliar | 1 | "May retaliate when losing health." | May retaliate when losing health. |
+| Pako Battiliar | 3 | Fires 1 more projectiles. Cooldown reduced by 0.5 seconds. | Fires 1 more projectile. Cooldown reduced by 0.5 seconds. |
+| Pako Battiliar | 4 | Fires 1 more projectiles. Base Damage up by 10. | Fires 1 more projectile. Base Damage up by 10. |
+| Pako Battiliar | 6 | Fires 1 more projectiles. Cooldown reduced by 0.5 seconds. | Fires 1 more projectile. Cooldown reduced by 0.5 seconds. |
+| Pako Battiliar | 7 | Fires 1 more projectiles. Passes through 3 more enemies. | Fires 1 more projectile. Passes through 3 more enemies. |
+| Pako Battiliar | 8 | Fires 1 more projectiles. Base Damage up by 10. | Fires 1 more projectile. Base Damage up by 10. |
+| Horse Cartridge | 1 | Aims at an enemy in the faced direction. Stockpiles projectiles when enemies are out of range. | Aims at an enemy opposite of the faced direction. Stockpiles projectiles when enemies are out of range. |
+| Horse Cartridge | 2 | — | Base Area up by 10%. Passes through 3 more enemies. |
+| Horse Cartridge | 3 | — | Fires 1 more projectile. Base Damage up by 1. |
+| Horse Cartridge | 4 | — | Fires 1 more projectile. Base Damage up by 1. |
+| Horse Cartridge | 5 | — | Base Area up by 10%. Passes through 3 more enemies. |
+| Horse Cartridge | 6 | — | Fires 1 more projectile. Base Damage up by 1. |
+| Horse Cartridge | 7 | — | Base Damage up by 3. |
+| Horse Cartridge | 8 | — | Fires 2 more projectiles. |
+| Gunastrophe | 1 | Evolved Ammo Appalate. Fires unorthodox projectiles at enemies in sight. | Evolved Ammo Appalate. Fire unorthodox projectiles at enemies in sight. |
+| Penshin Fatcha | 1 | A selection of aquatic armaments that can evolve endlessly. (Default) | A selection of aquatic armaments that can evolve endlessly. |
+| Penshin Fatcha | 2 | Choose a new form. Level up bonuses from all previous forms carry over to the new form. (Evolved | — |
+| Santa Javelin | 1 | Duration affects amount. Can deal critical damage. | Duration affects Amount. Can deal critical damage. |
+| Santa Javelin | 7 | Cooldown reduced by 0.5 seconds. Base damage up by 10. | Cooldown reduced by 0.5 seconds. Base Damage up by 10. |
+| Santa Javelin | 8 | Base damage up by 30. | Base Damage up by 30. |
+| Levelin'Eh | 2 | — | Base Area up by 50%. |
+| Levelin'Eh | 3 | — | Fires 1 more projectile. Cooldown reduced by 0.5 seconds. |
+| Levelin'Eh | 4 | — | Base Damage up by 10. |
+| Levelin'Eh | 5 | — | Base Area up by 50%. Cooldown reduced by 0.5 seconds. |
+| Levelin'Eh | 6 | — | Fires 1 more projectile. |
+| Levelin'Eh | 7 | — | Cooldown reduced by 0.5 seconds. Base Damage up by 10. |
+| Levelin'Eh | 8 | — | Base Damage up by 30. |
+| Embrace of Gaea | 1 | Evolved Gaze of Gaea. Damage is increased while invulnerable. Retaliates | Evolved Gaze of Gaea. Damage is increased while invulnerable. Retaliates. |
+| Magi-Stone | 1 | "Deals fixed damage based on Weapon Level." | Deals fixed damage based on Weapon Level. |
+| Descent into Misery | 1 | Cursed Item. Amount affects Damage. Critical hits or changing movement direction ensure extra attacks. | Cursed item. Amount affects Damage. Critical hits or changing movement direction ensure extra attacks. |
+| Descent into Misery | 2 | — | Base Damage up by 10. Max Health is reduced by 5%. |
+| Descent into Misery | 3 | — | Max Health is reduced by 6%. Adds 1 attack to combo. |
+| Descent into Misery | 4 | — | Cooldown reduced by 1 seconds. Max Health is reduced by 7%. |
+| Descent into Misery | 5 | — | Critical chance increases by 5%. Adds 1 attack to combo. |
+| Descent into Misery | 6 | — | Base Damage up by 10. Max Health is reduced by 8%. |
+| Descent into Misery | 7 | — | Max Health is reduced by 9%. Adds 1 attack to combo. |
+| Descent into Misery | 8 | — | Cooldown reduced by 1 seconds. Max Health is reduced by 10%. |
+| Descent into Misery | 9 | — | Adds 1 attack to combo. |
+| Photonstorm | 1 | Evolved Phas3r. Fires 2 to 5 times more projectiles depending on Luck. | Evolved Phas3r. Multiplies number of projectiles by up to 5, depending on Luck. |
+| Silver Wind | 1 | "Defeated enemies might drop hearts." | Defeated enemies might drop hearts. |
+| 108 Bocce | 1 | "Actually it's just 8. Damages nearby enemies." | Actually it's just 8. Damage affected by the difference between Curse and Luck. |
+| 108 Responsive Prayers | 2 | — | Base Damage up by 4. |
+| 108 Responsive Prayers | 3 | — | Effect lasts 0.5 seconds longer. |
+| 108 Responsive Prayers | 4 | — | Base Area up by 20%. |
+| 108 Responsive Prayers | 5 | — | Base Damage up by 4. |
+| 108 Responsive Prayers | 6 | — | Effect lasts 0.5 seconds longer. |
+| 108 Responsive Prayers | 7 | — | Base Area up by 20%. |
+| 108 Responsive Prayers | 8 | — | Fires 1 more projectile. |
+| Road to Heaven | 1 | Union of 108 Bocce and 108 Responsive Prayers. Activate 108 times to glimpse enlightenment | Union of 108 Bocce and 108 Responsive Prayers. Activate 108 times to glimpse enlightenment. |
+| Road to Heaven | 2 | — | Chance to get lucky up by 10%. Curse is reduced by 10%. |
+| Road to Heaven | 3 | — | Chance to get lucky up by 10%. Curse is reduced by 10%. |
+| Road to Heaven | 4 | — | Chance to get lucky up by 10%. Curse is reduced by 10%. |
+| Road to Heaven | 5 | — | Chance to get lucky up by 10%. Curse is reduced by 10%. |
+| Road to Heaven | 6 | — | Cooldown reduced by 10 seconds. |
+| Road to Heaven | 7 | — | Chance to get lucky up by 20%. Curse is reduced by 20%. |
+| Road to Heaven | 8 | — | Chance to get lucky up by 30%. Curse is reduced by 30%. |
+| Four Seasons | 4 | Base Area up by 50%. Cooldown increased by 0.5 seconds. | Base Area up by 50%. Cooldown increased by 0.5 seconds |
+| Four Seasons | 7 | Base Area up by 50%. Cooldown increased by 0.5 seconds. | Base Area up by 50%. Cooldown increased by 0.5 seconds |
+| Summon Night | 1 | "Generates damaging zones above the character." | Generates damaging zones above the character. |
+| Echo Night | 1 | Evolved Summon Night. Generates damaging zones below the character. | Evolved Summon Night. Also generates damaging zones below the character. |
+| Mirage Robe | 1 | "Generates freezing mines with a chance to explode." | Generates freezing static projectiles with a chance to explode. |
+| Mille Bolle Blu | 1 | "Fires lingering projectiles." | Fires lingering projectiles. |
+| LunarMight | 1 | — | Generates a damaging zone that slightly increases Might. |
+| LunarMight | 2 | — | Base Damage up by 5. |
+| LunarMight | 3 | — | Cooldown reduced by 0.5 seconds. |
+| LunarMight | 4 | — | Effect lasts 0.5 seconds longer. |
+| LunarMight | 5 | — | Cooldown reduced by 0.5 seconds. |
+| LunarMight | 6 | — | Base Damage up by 5. |
+| LunarSight | 1 | — | Generates damaging zones that occasionally follow the character. |
+| LunarSight | 2 | — | Base Damage up by 5. |
+| LunarSight | 3 | — | Effect lasts 1 seconds longer. |
+| LunarSight | 4 | — | Base Damage up by 5. |
+| LunarSight | 5 | — | Effect lasts 1 seconds longer. |
+| LunarSight | 6 | — | Base Damage up by 10. |
+| LunarBight | 1 | — | Has a chance to slow down enemies hit. |
+| LunarBight | 2 | — | Base Damage up by 5. |
+| LunarBight | 3 | — | Effect lasts 0.5 seconds longer. |
+| LunarBight | 4 | — | Base Damage up by 10. |
+| LunarBight | 5 | — | Effect lasts 0.5 seconds longer. |
+| LunarBight | 6 | — | Base Damage up by 10. |
+| LunarFlight | 1 | — | Union of LunarMight, LunarSight, and LunarBight. Become one with the lunar glyphs. |
+| Scarlet Needle | 2 | — | Fires 1 more projectile. |
+| Scarlet Needle | 3 | — | Cooldown reduced by 0.3 seconds. |
+| Scarlet Needle | 4 | — | Fires 1 more projectile. Base Area up by 15%. |
+| Scarlet Needle | 5 | — | Effect lasts 0.5 seconds longer. Base Damage up by 1.5. |
+| Scarlet Needle | 6 | — | Fires 1 more projectile. |
+| Scarlet Needle | 7 | — | Base Area up by 15%. Cooldown reduced by 0.3 seconds. |
+| Scarlet Needle | 8 | — | Fires 1 more projectile. |
+| Ashella | 2 | — | Cooldown reduced by 0.3 seconds. Base Speed up by 10%. |
+| Ashella | 3 | — | Fires 1 more projectile. |
+| Ashella | 4 | — | Base Damage up by 10. |
+| Ashella | 5 | — | Base Speed up by 10%. Critical chance increases by 2.5%. |
+| Ashella | 6 | — | Fires 1 more projectile. |
+| Ashella | 7 | — | Base Damage up by 10. Base Speed up by 10%. |
+| Ashella | 8 | — | Base Damage up by 10. |
+| Incineration | 2 | — | Cooldown reduced by 0.5 seconds. |
+| Incineration | 3 | — | Base Area up by 20%. |
+| Incineration | 4 | — | Cooldown reduced by 0.5 seconds. |
+| Incineration | 5 | — | Base Area up by 20%. |
+| Incineration | 6 | — | Cooldown reduced by 0.5 seconds. |
+| Incineration | 7 | — | Base Area up by 20%. |
+| Incineration | 8 | — | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Screams from the Void | 2 | — | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Screams from the Void | 3 | — | Fires 1 more projectile. |
+| Screams from the Void | 4 | — | Base Damage up by 5. |
+| Screams from the Void | 5 | — | Base Area up by 20%. |
+| Screams from the Void | 6 | — | Base Area up by 20%. Base Damage up by 5. |
+| Screams from the Void | 7 | — | Cooldown reduced by 0.5 seconds. |
+| Screams from the Void | 8 | — | Fires 1 more projectile. |
+| Blacken Firmament | 1 | Erases a random enemy, occaisonally leaving a damaging tear in reality. | Erases a random enemy, occasionally leaving a damaging tear in reality. |
+| Blacken Firmament | 2 | — | Fires 1 more projectile. Base Area up by 10%. |
+| Blacken Firmament | 3 | — | Effect lasts 0.5 seconds longer. Base Damage up by 10. |
+| Blacken Firmament | 4 | — | Fires 1 more projectile. Base Area up by 10%. |
+| Blacken Firmament | 5 | — | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Blacken Firmament | 6 | — | Fires 1 more projectile. Base Area up by 10%. |
+| Blacken Firmament | 7 | — | Effect lasts 0.3 seconds longer. Base Damage up by 5. |
+| Blacken Firmament | 8 | — | Fires 1 more projectile. |
+| FireFall | 2 | — | Fires 1 more projectile. Base Damage up by 4. |
+| FireFall | 3 | — | Fires 1 more projectile. |
+| FireFall | 4 | — | Fires 1 more projectile. Base Damage up by 4. |
+| FireFall | 5 | — | Fires 1 more projectile. |
+| FireFall | 6 | — | Fires 1 more projectile. Base Damage up by 4. |
+| FireBall | 1 | Generates an expanding zone. Damage multiplied by Area. | Generates an expanding damaging zone. Damage multiplied by Area. |
+| FireBall | 2 | — | Base Damage up by 5. Base Speed up by 20%. |
+| FireBall | 3 | — | Base Area up by 25%. Effect lasts 0.5 seconds longer. |
+| FireBall | 4 | — | Cooldown reduced by 0.5 seconds. Base Damage up by 10. Base Speed up by 20%. |
+| FireBall | 5 | — | Base Area up by 25%. Effect lasts 0.5 seconds longer. |
+| FireBall | 6 | — | Cooldown reduced by 0.5 seconds. Base Damage up by 10. Base Speed up by 20%. |
+| FireWall | 2 | — | Fires 1 more projectile. |
+| FireWall | 3 | — | Base Damage up by 5. |
+| FireWall | 4 | — | Fires 2 more projectiles. |
+| FireWall | 5 | — | Base Damage up by 5. |
+| FireWall | 6 | — | Fires 1 more projectile. |
+| FireStall | 1 | Union of FireFall, FireWall, and FireBall. Grows stronger after every singularity. | Union of Firefall, FireWall, and Fireball. Grows stronger after every singularity. |
+| SpellString | 1 | "Strikes at nearby enemies. Damage multiplied by Speed." | Strikes at nearby enemies. Damage multiplied by Speed. |
+| SpellStream | 1 | "Generates an expanding damaging zone. Damage multiplied by Area." | Generates an expanding damaging zone. Damage multiplied by Area. |
+| SpellStream | 3 | Base Area up by 20%. Effect lasts 0.3 seconds longer. | Base Area up by 40%. Effect lasts 0.5 seconds longer. |
+| SpellStream | 4 | Base Area up by 20%. Base Damage up by 5. | Base Damage up by 5. Base Speed up by 25%. |
+| SpellStream | 5 | Base Area up by 20%. Effect lasts 0.3 seconds longer. | Base Area up by 40%. Effect lasts 0.5 seconds longer. |
+| SpellStream | 6 | Base Area up by 20%. Base Damage up by 5. | Base Damage up by 5. Base Speed up by 25%. |
+| SpellStrike | 1 | "Stikes at the nearest enemy. Damage further multiplied by Might." | Strikes at the nearest enemy. Damage further multiplied by Might. |
+| Eskizzibur | 1 | "Attacks nearby enemies. Retaliates." | Attacks nearby enemies. Retaliates. |
+| Flash Arrow | 1 | "Can deal critical damage. Amount affects damage instead" | Can deal critical damage. Amount affects damage instead. |
+| Silver Sliver | 1 | Counterpart to Shadow Servant and Ophion from Arcana I - Gemini | Counterpart to Shadow Servant and Ophion from Arcana I - Gemini. |
+| Silver Sliver | 2 | — | Fires 1 more projectile. |
+| Silver Sliver | 3 | — | Base Damage up by 10. |
+| Silver Sliver | 4 | — | Base Damage up by 10. |
+| Silver Sliver | 5 | — | Base Area up by 50%. |
+| Silver Sliver | 6 | — | Fires 1 more projectile. |
+| Silver Sliver | 7 | — | Base Damage up by 10. |
+| Silver Sliver | 8 | — | Base Damage up by 10. |
+| Party Pooper | 1 | Counterpart to Party Popper from Arcana I - Gemini | Counterpart to Party Popper from Arcana I - Gemini. |
+| Party Pooper | 2 | — | Effect lasts 0.5 seconds longer. |
+| Party Pooper | 3 | — | Base Speed up by 20%. |
+| Party Pooper | 4 | — | Base Damage up by 10. |
+| Party Pooper | 5 | — | Effect lasts 0.5 seconds longer. |
+| Party Pooper | 6 | — | Base Speed up by 20%. |
+| Party Pooper | 7 | — | Base Damage up by 10. |
+| Party Pooper | 8 | — | Effect lasts 1 seconds longer. |
+| Report! | 1 | "Damages enemies and pushes them away." | Damages enemies and pushes them away. |
+| Report! | 4 | Base damage up by 10. | Base Damage up by 10. |
+| Lucky Swipe | 1 | "The amount of attacks is affected by Amount and by low luck." | The amount of attacks is affected by Amount and by low Luck. |
+| Lifesign Scan | 1 | "Restores HP based on Amount and Recovery." | Restores HP based on Amount and Recovery. |
+| Just Vent | 1 | "Destroys or heavily damages enemies. Amount affects how many times it can trigger." | Destroys or heavily damages enemies. Amount affects how many times it can trigger. |
+| Clear Debris | 1 | "Generates projectile spawning zones that follow the player." | Generates projectile spawning zones that follow the player. |
+| Clear Debris | 2 | Effects last 0.5 seconds longer. Passes through 2 more enemies. | Effect lasts 0.5 seconds longer. Passes through 2 more enemies. |
+| Clear Debris | 4 | Effects last 0.5 seconds longer. Passes through 2 more enemies. | Effect lasts 0.5 seconds longer. Passes through 2 more enemies. |
+| Clear Debris | 6 | Effects last 0.5 seconds longer. Passes through 2 more enemies. | Effect lasts 0.5 seconds longer. Passes through 2 more enemies. |
+| Sharp Tongue | 1 | "Licks enemies in front of you. Damage multiplied by Recovery." | Strikes enemies in front of you. Damage multiplied by Recovery. |
+| Silver Tongue | 2 | — | Fires 1 more projectile. Base Area up by 20%. |
+| Silver Tongue | 3 | — | Base Damage up by 10. |
+| Silver Tongue | 4 | — | Fires 1 more projectile. Base Area up by 20%. |
+| Silver Tongue | 5 | — | Base Damage up by 10. |
+| Silver Tongue | 6 | — | Fires 1 more projectile. Base Area up by 20%. |
+| Silver Tongue | 7 | — | Base Damage up by 10. |
+| Silver Tongue | 8 | — | Base Area up by 20%. |
+| Science Rocks | 1 | "Generates zones that explode when touched by a player. Amount affects the number of explosion clusters." | Generates zones that explode when touched by a player. Amount affects the number of explosion clusters. |
+| Hats | 3 | Fires 1 more projectiles. Base Damage up by 5. | Fires 1 more projectile. Base Damage up by 5. |
+| Hats | 5 | Fires 1 more projectiles. Base Damage up by 5. | Fires 1 more projectile. Base Damage up by 5. |
+| Hats | 7 | Fires 1 more projectiles. Base Damage up by 5. | Fires 1 more projectile. Base Damage up by 5. |
+| Firearm | 2 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Firearm | 3 | Base Speed up by 30% | Base Speed up by 30%. |
+| Firearm | 5 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Fire-L3GS | 1 | Evolved Firearm. Fires again when destroying a light source or destructible item. | Evolved Fire Arm. Fires again when destroying a light source or destructible item. |
+| Sonic Bloom | 3 | Fires 1 more projectile. Effect lasts 4 seconds longer. | Fires 1 more projectile. Effect lasts 0.4 seconds longer. |
+| Sonic Bloom | 6 | Fires 1 more projectile. Effect lasts 4 seconds longer. | Fires 1 more projectile. Effect lasts 0.4 seconds longer. |
+| Sonic Bloom | 8 | Effect lasts 4 seconds longer. Cooldown reduced by 0.5 seconds. | Effect lasts 0.4 seconds longer. Cooldown reduced by 0.5 seconds. |
+| Homing Miss | 2 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Homing Miss | 6 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Diver Mines | 5 | Fires 1 more projectile. Effect lasts 5 seconds longer. | Fires 1 more projectile. Effect lasts 0.5 seconds longer. |
+| Diver Mines | 7 | Fires 1 more projectile. Effect lasts 5 seconds longer. | Fires 1 more projectile. Effect lasts 0.5 seconds longer. |
+| Diver Mines | 8 | Effect lasts 10 seconds longer. Base Speed up by 20%. | Effect lasts 1 seconds longer. Base Speed up by 20%. |
+| Blade Crossbow | 2 | Baase Damage up by 10. | Base Damage up by 10. |
+| Prism Lass | 3 | Base Damage up by 5. | Base Damage up by 5. Critical chance increases by 2.5%. |
+| Prism Lass | 5 | Base Damage up by 5. | Base Damage up by 5. Critical chance increases by 2.5%. |
+| Prism Damsel | 2 | — | Fires 1 more projectile. |
+| Prism Damsel | 3 | — | Base Damage up by 5. Critical chance increases by 2.5%. |
+| Prism Damsel | 4 | — | Cooldown reduced by 0.5 seconds. |
+| Prism Damsel | 5 | — | Base Damage up by 5. Critical chance increases by 2.5%. |
+| Prism Damsel | 6 | — | Base Area up by 20%. Base Speed up by 20%. |
+| Prism Damsel | 7 | — | Cooldown reduced by 0.5 seconds. |
+| Prism Damsel | 8 | — | Base Damage up by 10. |
+| Vampire Killer | 1 | Evolved Alchemy Whip. Every 3rd activation fires additional projectiles. Intense sunlught incinerates boss enemies. | Evolved Alchemy Whip. Every 3rd activation fires additional projectiles. Intense sunlight incinerates boss enemies. |
+| Wind Whip | 1 | Damage affected by growth. | Damage affected by Growth. |
+| Dragon Water Whip | 4 | Base area up by 20%. | Base Area up by 20%. |
+| Dragon Water Whip | 5 | Base damage up by 10. | Base Damage up by 10. |
+| Dragon Water Whip | 7 | Base area up by 20%. | Base Area up by 20%. |
+| Dragon Water Whip | 8 | Base damage up by 10. | Base Damage up by 10. |
+| Sonic Whip | 1 | "Chance to instant kill based on curse." | Chance to instant kill based on curse. |
+| Jet Black Whip | 2 | Base damage up by 10. | Base Damage up by 10. |
+| Jet Black Whip | 3 | Fires 2 more projectile. | Fires 2 more projectiles. |
+| Jet Black Whip | 4 | Base area up by 30%. | Base Area up by 30%. |
+| Jet Black Whip | 5 | Base damage up by 10. | Base Damage up by 10. |
+| Jet Black Whip | 6 | Fires 2 more projectile. | Fires 2 more projectiles. |
+| Jet Black Whip | 8 | Fires 2 more projectile. | Fires 2 more projectiles. |
+| Vibhuti Whip | 1 | "Strikes at the nearest enemy and generates a cluster of explosions." | Strikes at the nearest enemy and generates a cluster of explosions. |
+| Vanitas Whip | 5 | Fires 2 more projectiles.Base Area up by 20%. | Fires 2 more projectiles. Base Area up by 20%. |
+| Vanitas Whip | 7 | Base Damage up by 10. Base Area up by 20%. | Base Area up by 20%. Base Damage up by 10. |
+| Shuriken | 3 | Pass through 1 more enemy. | Passes through 1 more enemy. |
+| Shuriken | 4 | Fires 1 more projectile. Base damage up by 5. | Fires 1 more projectile. Base Damage up by 5. |
+| Shuriken | 5 | Pass through 1 more enemy. | Passes through 1 more enemy. |
+| Shuriken | 7 | Pass through 1 more enemy. Base damage up by 5. | Passes through 1 more enemy. Base Damage up by 5. |
+| Shuriken | 8 | Fires 2 more projectile. | Fires 2 more projectiles. |
+| Curved Knife | 1 | Fires a spinning projectile at random enemy. | Fires a spinning projectile at a random enemy. |
+| Curved Knife | 3 | Effect lasts 0.5 second longer. Base Damage up by 5. | Effect lasts 0.5 seconds longer. Base Damage up by 5. |
+| Javelin | 4 | Base damage up by 10. | Base Damage up by 10. |
+| Javelin | 7 | Passes through 2 more enemies. Base damage up by 10. | Passes through 2 more enemies. Base Damage up by 10. |
+| Discus | 2 | Base damage up by 5. | Base Damage up by 5. |
+| Discus | 3 | Base area up by 20%. Cooldown reduced by 0.3 seconds. | Base Area up by 20%. Cooldown reduced by 0.3 seconds. |
+| Discus | 5 | Base damage up by 5. | Base Damage up by 5. |
+| Discus | 6 | Base area up by 20%. Cooldown reduced by 0.3 seconds. | Base Area up by 20%. Cooldown reduced by 0.3 seconds. |
+| Discus | 8 | Base damage up by 5. | Base Damage up by 5. |
+| Iron Ball | 2 | Base area up by 25%. Cooldown reduced by 0.2 seconds. | Base Area up by 25%. Cooldown reduced by 0.2 seconds. |
+| Iron Ball | 3 | Base damage up by 10. | Base Damage up by 10. |
+| Iron Ball | 4 | Base area up by 25%. Cooldown reduced by 0.2 seconds. | Base Area up by 25%. Cooldown reduced by 0.2 seconds. |
+| Iron Ball | 5 | Base damage up by 10. | Base Damage up by 10. |
+| Iron Ball | 6 | Base area up by 25%. Cooldown reduced by 0.2 seconds. | Base Area up by 25%. Cooldown reduced by 0.2 seconds. |
+| Iron Ball | 7 | Base damage up by 10. | Base Damage up by 10. |
+| Iron Ball | 8 | Base damage up by 10. | Base Damage up by 10. |
+| Jewel Gun | 1 | Evolved Silver Revolver. Critical hits instantly kill enemies and turn them into Jewels. | Evolved Silver Revolver. Critical hits instantly kill enemies and turn them into jewels. |
+| Hand Grenade | 3 | Base area up by 20%. | Base Area up by 20%. |
+| Hand Grenade | 4 | Base damage up by 10. | Base Damage up by 10. |
+| Hand Grenade | 6 | Base damage up by 20. | Base Damage up by 20. |
+| Hand Grenade | 8 | Base damage up by 20. | Base Damage up by 20. |
+| Raging Fire | 2 | Base area up by 20%.Cooldown reduced by 0.5 seconds. | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Raging Fire | 3 | Effect lasts 0.3 seconds longer.Base damage up by 10. | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Raging Fire | 4 | Base area up by 30%.Base damage up by 10. | Base Area up by 30%. Base Damage up by 10. |
+| Raging Fire | 5 | Base area up by 20%.Cooldown reduced by 0.5 seconds. | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Raging Fire | 6 | Effect lasts 0.3 seconds longer.Base damage up by 10. | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Raging Fire | 7 | Base area up by 30%.Base damage up by 10. | Base Area up by 30%. Base Damage up by 10. |
+| Speculo Raging Fire | 1 | Mirrors both Raging Fire and Salamender | Obtained only through Arcana I - Gemini. |
+| Speculo Raging Fire | 2 | — | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Speculo Raging Fire | 3 | — | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Speculo Raging Fire | 4 | — | Base Area up by 30%. Base Damage up by 10. |
+| Speculo Raging Fire | 5 | — | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Speculo Raging Fire | 6 | — | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Speculo Raging Fire | 7 | — | Base Area up by 30%. Base Damage up by 10. |
+| Speculo Raging Fire | 8 | — | Fires 3 more projectiles. |
+| Ice Fang | 2 | Base area up by 15%. Cooldown reduced by 0.5 seconds. | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Ice Fang | 3 | Fires 1 more projectile. Base damage up by 5. | Fires 1 more projectile. Base Damage up by 5. |
+| Ice Fang | 4 | Base area up by 15%. Base damage up by 5. | Base Area up by 10%. Base Damage up by 5. |
+| Ice Fang | 5 | Base area up by 15%. Cooldown reduced by 0.5 seconds. | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Ice Fang | 6 | Effect lasts 0.5 seconds longer. Base damage up by 5. | Effect lasts 0.5 seconds longer. Base Damage up by 5. |
+| Ice Fang | 7 | Base damage up by 5. | Base Damage up by 5. |
+| Speculo Ice Fang | 1 | Mirrors both Ice Fang and Cocytus | Obtained only through Arcana I - Gemini. |
+| Speculo Ice Fang | 2 | — | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Speculo Ice Fang | 3 | — | Fires 1 more projectile. Base Damage up by 5. |
+| Speculo Ice Fang | 4 | — | Base Area up by 10%. Base Damage up by 5. |
+| Speculo Ice Fang | 5 | — | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Speculo Ice Fang | 6 | — | Effect lasts 0.5 seconds longer. Base Damage up by 5. |
+| Speculo Ice Fang | 7 | — | Base Damage up by 5. |
+| Speculo Ice Fang | 8 | — | Fires 1 more projectile. |
+| Gale Force | 3 | Fires 1 more Projectile. Base Area up by 30%. | Fires 1 more projectile. Base Area up by 30%. |
+| Gale Force | 5 | Fires 1 more Projectile. Base Area up by 30%. | Fires 1 more projectile. Base Area up by 30%. |
+| Gale Force | 7 | Fires 1 more Projectile. Base Area up by 30%. | Fires 1 more projectile. Base Area up by 30%. |
+| Speculo Gale Force | 1 | Point symmetries both Gale Force and Pneuma Tempestas upside down | Obtained only through Arcana I - Gemini. |
+| Speculo Gale Force | 2 | — | Base Damage up by 2. Base Speed up by 50%. |
+| Speculo Gale Force | 3 | — | Fires 1 more projectile. Base Area up by 30%. |
+| Speculo Gale Force | 4 | — | Base Damage up by 2. Base Speed up by 50%. |
+| Speculo Gale Force | 5 | — | Fires 1 more projectile. Base Area up by 30%. |
+| Speculo Gale Force | 6 | — | Base Damage up by 2. Base Speed up by 50%. |
+| Speculo Gale Force | 7 | — | Fires 1 more projectile. Base Area up by 30%. |
+| Speculo Gale Force | 8 | — | Base Damage up by 4. |
+| Rock Riot | 2 | Base Area up by 20%. Cooldown reduce by 0.5 seconds. | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Rock Riot | 3 | Effects lasts 0.5 seconds longer. Base damage up by 10. | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Rock Riot | 4 | Base Area up by 20%. Base damage up by 10. | Base Area up by 20%. Base Damage up by 10. |
+| Rock Riot | 5 | Base Area up by 10%. Cooldown reduce by 0.5 seconds. | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Rock Riot | 6 | Effects lasts 0.3 seconds longer. Base damage up by 10. | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Rock Riot | 7 | Base Area up by 30%. Base damage up by 10. | Base Area up by 30%. Base Damage up by 10. |
+| Rock Riot | 8 | Fires 3 more projectile. | Fires 3 more projectiles. |
+| Speculo Rock Riot | 1 | Mirrors both Rock Riot and Gemma Torpor | Obtained only through Arcana I - Gemini. |
+| Speculo Rock Riot | 2 | — | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Speculo Rock Riot | 3 | — | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Speculo Rock Riot | 4 | — | Base Area up by 20%. Base Damage up by 10. |
+| Speculo Rock Riot | 5 | — | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Speculo Rock Riot | 6 | — | Effect lasts 0.3 seconds longer. Base Damage up by 10. |
+| Speculo Rock Riot | 7 | — | Base Area up by 30%. Base Damage up by 10. |
+| Speculo Rock Riot | 8 | — | Fires 3 more projectiles. |
+| Fulgur | 2 | Base area up by 10%. Cooldown reduced by 0.5 seconds. | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Fulgur | 3 | Effect lasts 0.3 seconds longer. Base damage up by 3. | Effect lasts 0.3 seconds longer. Base Damage up by 3. |
+| Fulgur | 5 | Base area up by 10%. Cooldown reduced by 0.5 seconds. | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Fulgur | 6 | Effect lasts 0.3 seconds longer. Base damage up by 3. | Effect lasts 0.3 seconds longer. Base Damage up by 3. |
+| Fulgur | 8 | Base area up by 10%. Cooldown reduced by 0.5 seconds. | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Speculo Fulgur | 1 | Mirrors Fulgur and doubles Tenebris Tonitrus | Obtained only through Arcana I - Gemini. |
+| Speculo Fulgur | 2 | — | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Speculo Fulgur | 3 | — | Effect lasts 0.3 seconds longer. Base Damage up by 3. |
+| Speculo Fulgur | 4 | — | Fires 3 more projectiles. |
+| Speculo Fulgur | 5 | — | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Speculo Fulgur | 6 | — | Effect lasts 0.3 seconds longer. Base Damage up by 3. |
+| Speculo Fulgur | 7 | — | Fires 3 more projectiles. |
+| Speculo Fulgur | 8 | — | Base Area up by 10%. Cooldown reduced by 0.5 seconds. |
+| Speculo Keremet Bubbles | 1 | Copies Keremet Bubbles. Has no effect on Keremet Morbus. | Obtained only through Arcana I - Gemini. |
+| Speculo Keremet Bubbles | 2 | — | Effect lasts 0.3 seconds longer. Cooldown reduced by 0.5 seconds. |
+| Speculo Keremet Bubbles | 3 | — | Fires 1 more projectile. Base Damage up by 2.5. |
+| Speculo Keremet Bubbles | 4 | — | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Speculo Keremet Bubbles | 5 | — | Fires 1 more projectile. Base Damage up by 2.5. |
+| Speculo Keremet Bubbles | 6 | — | Effect lasts 0.3 seconds longer. |
+| Speculo Keremet Bubbles | 7 | — | Base Damage up by 2.5. Base Speed up by 20%. |
+| Speculo Keremet Bubbles | 8 | — | Fires 1 more projectile. Base Damage up by 2.5. |
+| Speculo Hex | 1 | Mirrors both Hex and Nightmare | Obtained only through Arcana I - Gemini. |
+| Speculo Hex | 2 | — | Cooldown reduced by 0.5 seconds. Base Damage up by 5. |
+| Speculo Hex | 3 | — | Base Area up by 10%. Base Speed up by 10%. |
+| Speculo Hex | 4 | — | Fires 3 more projectiles. |
+| Speculo Hex | 5 | — | Cooldown reduced by 0.5 seconds. Base Damage up by 5. |
+| Speculo Hex | 6 | — | Base Area up by 10%. Base Speed up by 10%. |
+| Speculo Hex | 7 | — | Effect lasts 1 seconds longer. |
+| Speculo Hex | 8 | — | Cooldown reduced by 0.5 seconds. Base Damage up by 5. |
+| Nightmare | 1 | Evolved Hex. Also tirggers a negative energy zone that doubles Curse when stepped into. | Evolved Hex. Also triggers a negative energy zone that doubles Curse when stepped into. |
+| Refectio | 3 | Effect lasts 0.3 seconds longer. Base Damage up by 10. | Effect lasts 0.3 seconds longer. Base Damage up by 5. |
+| Refectio | 6 | Effect lasts 0.3 seconds longer. Base Damage up by 10. | Effect lasts 0.3 seconds longer. Base Damage up by 5. |
+| Refectio | 7 | Base Area up by 30%. Base Damage up by 10. | Base Area up by 30%. Base Damage up by 5. |
+| Refectio | 8 | Fires 3 more projectile. | Base Damage up by 10. |
+| Speculo Refectio | 1 | Point symmetries Refectio. Has no effect on Sanctuary. | Obtained only through Arcana I - Gemini. |
+| Speculo Refectio | 2 | — | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Speculo Refectio | 3 | — | Effect lasts 0.3 seconds longer. Base Damage up by 5. |
+| Speculo Refectio | 4 | — | Base Area up by 30%. Base Damage up by 10. |
+| Speculo Refectio | 5 | — | Base Area up by 20%. Cooldown reduced by 0.5 seconds. |
+| Speculo Refectio | 6 | — | Effect lasts 0.3 seconds longer. Base Damage up by 5. |
+| Speculo Refectio | 7 | — | Base Area up by 30%. Base Damage up by 5. |
+| Speculo Refectio | 8 | — | Base Damage up by 10. |
+| Mace | 3 | Base damage up by 20. | Base Damage up by 20. |
+| Mace | 6 | Effect lasts 0.1 seconds longer. Base damage up by 10. | Effect lasts 0.1 seconds longer. Base Damage up by 10. |
+| Mace | 7 | Base Area up by 10%. Base damage up by 10. | Base Area up by 10%. Base Damage up by 10. |
+| Star Flail | 8 | Fires 1 more projectile. | Base Damage up by 10. |
+| Alucard Spear | 2 | Base area up by 30%. Base damage up by 5. | Base Area up by 30%. Base Damage up by 5. |
+| Alucard Spear | 4 | Base damage up by 10. | Base Damage up by 10. |
+| Alucard Spear | 5 | Base area up by 30%. Base damage up by 5. | Base Area up by 30%. Base Damage up by 5. |
+| Alucard Spear | 7 | Base damage up by 10. | Base Damage up by 10. |
+| Thunderbolt Spear | 1 | Evolved Alucard Spear. Every 7th activation triggers a special attack based on speed. | Evolved Alucard Spear. Every 7th activation triggers a special attack based on Speed. |
+| Trident | 2 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Trident | 5 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Tyrfing | 2 | Base Area up by 20%. Base Speed up by 25% | Base Area up by 20%. Base Speed up by 25%. |
+| Alucart Sworb | 2 | Base damage up by 5. | Base Damage up by 5. |
+| Alucart Sworb | 4 | Base damage up by 5. | Base Damage up by 5. |
+| Alucart Sworb | 6 | Base damage up by 5. | Base Damage up by 5. |
+| Alucart Sworb | 8 | Base damage up by 10. | Base Damage up by 10. |
+| Alucard Swords | 2 | Base damage up by 10. | Base Damage up by 10. |
+| Alucard Swords | 4 | Base area up by 25%. | Base Area up by 25%. |
+| Alucard Swords | 6 | Base damage up by 10. | Base Damage up by 10. |
+| Alucard Swords | 8 | Base area up by 25%. | Base Area up by 25%. |
+| Alucard Shield | 1 | Gift of Alucard Swords. Absorbs and triggers all other equipped evolutions. Hovering shield damages enemies. | Gift of Alucard Sword. Absorbs and triggers all other equipped evolutions. Hovering shield damages enemies. |
+| Confodere | 1 | Attack nearby enemies. Speed affects damage. | Attacks nearby enemies. Speed affects damage. |
+| Vol Confodere | 1 | Attack nearby enemies. Speed affects damage. | Attacks nearby enemies. Speed affects damage. |
+| Melio Confodere | 1 | Attack nearby enemies. Speed affects Cooldown and Damage. | Attacks nearby enemies. Speed affects Cooldown and damage. |
+| Speculo Globus | 1 | Fires two bouncing projectiles. Amount affects Duration. | Obtained only through Arcana I - Gemini. |
+| Trinum Custodem | 1 | Union of Dextro Custos, Sinestro Custos, and Centralis Custos. | Union of Dextro Custos, Sinistro Custos, and Centralis Custos. |
+| Dominus Anger | 1 | Fires a penetrating projectile. Drains health. | Fires a penetrating projectile. Drains Health. |
+| Dominus Anger | 6 | Cooldown reduced by 1 second. | Cooldown reduced by 1 seconds. |
+| Power of Sire | 1 | Union of Dominus Anger, Dominus Hatred and Dominus Agony. Deals critical damage to anything in sight. Drains health. | Union of Dominus Anger, Dominus Hatred, and Dominus Agony. Deals critical damage to anything in sight. Drains health. |
+| Sonic Dash | 1 | Increases Move Speed by 10% per level and damages nearby enemies. Area and speed increases damage. | Increases Move Speed by 10% per level and damages nearby enemies. Area and Speed increase damage. |
+| Sonic Dash | 4 | Effect lasts 0.5 seconds longer. Base damage up by 2.5. | Effect lasts 0.5 seconds longer. Base Damage up by 2.5. |
+| Sonic Dash | 7 | Effect lasts 0.5 seconds longer. Base damage up by 2.5. | Effect lasts 0.5 seconds longer. Base Damage up by 2.5. |
+| Luminatio | 1 | Fires spinning projects made of light. | Fires spinning projectiles made of light. |
+| Umbra | 1 | Fires spinning projects made of darkness. | Fires spinning projectiles made of darkness. |
+| Pocket Knife | 3 | Passes throuch 1 more enemy. Base Damage up by 5. | Passes through 1 more enemy. Base Damage up by 5. |
+| Pocket Knife | 4 | Fires 1 more projectile. | Cooldown reduced by 0.2 seconds. |
+| Pocket Knife | 8 | Passes through 1 more enemy. Base Damage up by 5. | Fires 1 more projectile. Base Damage up by 5. |
+| Ukoback | 1 | Runs toward and distract enemies. Attacks with a Svarog Statue (level 3) | Summons an angry familiar. |
+| Bitterfly | 1 | Stays close to the character. Attacks with a Garlic (level 7) | Summons a quiet familiar. |
+| Alleged Ghost | 1 | Moves opposite to the character's movement and distract enemies. Attacks with a Summon Spirit (level 7) | Summons a non-existent familiar. |
+| Imp | 1 | Stays close to enemies. Attacks with a Trident (level 8) | Summons a naughty familiar. |
+| Wood Rod | 1 | Follows the character's moving path. Attacks with a Fire Wand (level 2),  Lightning Ring (level 2), and Magic Wand (level 2) | Summons a magical familiar. |
+| Pumpkin | 1 | Runs away from the character and distract enemies. Attacks with a Curved Knife (level 8) and  Troll Bomb (level 1) | Summons a mad familiar. |
+| Faerie | 1 | Stays close to the character. Attacks with a Refectio (level 3) | Summons a good natured familiar. |
+| Sacred Cardinal | 1 | Stays close to the character. Attacks with a Raging Fire (level 3) | Summons a fiery familiar. |
+| Sacred Dragon | 1 | Stays close to the character. Attacks with a Fulgur (level 3) | Summons a fizzy familiar. |
+| Sacred Tiger | 1 | Stays close to the character. Attacks with a Ice Fang (level 3) | Summons a chilled familiar. |
+| Sacred Turtle | 1 | Stays close to the character. Attacks with a Rock Riot (level 3) | Summons a grounded familiar. |
+| Fleuret | 1 | "Speed affects damage. Can glimmer the "Crystalline Carve" tech." | Speed affects damage. Can glimmer the "Crystalline Carve" tech. |
+| Fleuret | 2 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Dress Sword | 2 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Dress Sword | 6 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Zweihander | 2 | Critical chance increased by 4%. | Critical chance increases by 4%. |
+| Zweihander | 6 | Critical chance increased by 4%. | Critical chance increases by 4%. |
+| Pressure Point | 3 | Base Area up by 10%, Cooldown reduced by 0.2 seconds. | Base Area up by 10%. Cooldown reduced by 0.2 seconds. |
+| Pressure Point | 5 | Base Area up by 10%, Cooldown reduced by 0.2 seconds. | Base Area up by 10%. Cooldown reduced by 0.2 seconds. |
+| Kick | 3 | Base damage up by 2. | Base Damage up by 2. |
+| Kick | 4 | Base Area up by 10%. Base damage up by 2. | Base Area up by 10%. Base Damage up by 2. |
+| Kick | 6 | Base Area up by 10%. Base damage up by 2. | Base Area up by 10%. Base Damage up by 2. |
+| Kick | 7 | Base damage up by 2. | Base Damage up by 2. |
+| Triangle Kick | 5 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Triangle Kick | 8 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Saber Machine Gun | 2 | Fires 1 more projectile. Cooldown reduced by 0.5 seconds | Fires 1 more projectile. Cooldown increased by 0.5 seconds |
+| Saber Machine Gun | 6 | Fires 1 more projectile. Cooldown reduced by 0.5 seconds | Fires 1 more projectile. Cooldown increased by 0.5 seconds |
+| Hecaton Machine Gun | 3 | Fires 1 more projectiles. Cooldown increased by 0.5 seconds | Fires 1 more projectile. Cooldown increased by 0.5 seconds |
+| Hecaton Machine Gun | 5 | Fires 1 more projectiles. Cooldown increased by 0.5 seconds | Fires 1 more projectile. Cooldown increased by 0.5 seconds |
+| Super Missile | 3 | Pass through 1 more enemy. | Passes through 1 more enemy. |
+| Hydra Cannon | 3 | Pass through 2 more enemies. | Passes through 2 more enemies. |
+| Pendragon | 3 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Pendragon | 7 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Khukuri | 3 | Effect lasts 0.1 seconds longer. Cooldown reduced by 0.1 seconds. | Effect lasts 0.1 seconds longer. Cooldown reduced by 0.3 seconds. |
+| Khukuri | 7 | Effect lasts 0.1 seconds longer. Cooldown reduced by 0.1 seconds. | Effect lasts 0.1 seconds longer. Cooldown reduced by 0.3 seconds. |
+| Jetstream | 8 | Base Area up by 25%. | Base Damage up by 2.5. |
+| Gekkabijin | 4 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Gekkabijin | 8 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Sanguine Star | 2 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Sanguine Star | 4 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Sanguine Star | 6 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Sanguine Star | 8 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Blood Chalice | 2 | Fires 2 more projectiles. | Fires 1 more projectile. |
+| Blood Chalice | 4 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Blood Chalice | 6 | Fires 2 more projectiles. | Fires 1 more projectile. |
+| Blood Chalice | 8 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Feather Spear | 2 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Feather Spear | 6 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Infernolatro | 2 | Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds. | Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds |
+| Infernolatro | 4 | Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds. | Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds |
+| Infernolatro | 7 | Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds. | Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds |
+| Infernolatro | 9 | Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds. | Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds |
+| Gros Michel | 2 | Fires 1 more projectiles. | Fires 1 more projectile. |
+| Gros Michel | 5 | Fires 1 more projectiles. Cooldown reduced by 0.1 seconds. | Fires 1 more projectile. Cooldown reduced by 0.1 seconds. |
+| Gros Michel | 9 | Fires 1 more projectiles. Cooldown reduced by 0.1 seconds. | Fires 1 more projectile. Cooldown reduced by 0.1 seconds. |
+| Sorbetto | 1 | Temporarily emits freezing cones. Affected by player stats. | — |
+| Neutron Bomb | 1 | Deals high damage in a large area. | This one doesn't bounce. |
+| Sarabande of Healing | 1 | All healing triggers an Area-of-Effect damage pulse within a fixed range, dealing damage equal to the amount healed. | — |
+| Game Killer | 1 | All experience gems act as exploding projectiles that hurl themselves to the closest enemy when collected. | — |
+| Heart of Fire | 1 | Projectiles from affected weapons create an explosion on impact, dealing 50% of base damage. | — |
+| Out of Bounds | 1 | Freezing Enemies generates explosions. | — |
+| Divine Bloodline | 1 | Enemies that touch the character take 10 flat damage per Armor. | — |
+| Blood Astronomia | 1 | Turns the character's Magnet area into a zone to damage enemies | — |
+| Wandering the Jet Black | 1 | Generates projectiles that circle the character and deal damage based on total recovered Health and Magnet. | — |
+| Insatiable | 1 | Creates a purple zone with a skull centered slightly above the character. | — |
+| Acquazzone | 1 | Attacks enemies on the lower half of the screen. | — |
+| Shaft Orb | 1 | — | - |
+| Sossoldi | 1 | — | Projectiles improve based on amount of coins collected in the current run. |
+| Sossoldi | 2 | — | Fires 1 more projectile. |
+| Sossoldi | 3 | — | Fires 1 more projectile. |
+| Sossoldi | 4 | — | Fires 1 more projectile. |
+| Sossoldi | 5 | — | Passes through 2 more enemies. |
+| Sossoldi | 6 | — | Fires 1 more projectile. |
+| Sossoldi | 7 | — | Fires 1 more projectile. |
+| Sossoldi | 8 | — | Passes through 2 more enemies. |
+
+## limit-break discrepancies: 338
+| weapon | app | game |
+|---|---|---|
+| Whip | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Bloody Tear | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20); Crit Chance 0.025 (w5, max 1) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20); Critical Chance +2.5% (w5, max 1) |
+| Vento Sacro | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 2.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Fuwalafuwaloo | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 2.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Magic Wand | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
+| Holy Wand | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
+| Summon Spirit | Might 0.20.05 (w10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20); Duration +100% (w1, max 5000) |
+| Spirit of Light | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20); Duration +100% (w1, max 5000) |
+| Knife | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
+| Thousand Edge | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
+| Valmanway | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Million Cut | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Critical Chance +2.5% (w5, max 1) |
+| Axe | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
+| Death Spiral | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Dark Rift | Might 0.20.05 (w10); Area 0.20.05 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Legacy of Death: Soul River | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Critical Chance 0.025 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Critical Chance +2.5% (w5, max 1) |
+| Cross | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Heaven Sword | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Crit Chance 0.025 (w5, max 1) | Might +1% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Critical Chance +2.5% (w5, max 1); Amount +1 (w1, max 20) |
+| Grand Cross | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Arch Angle | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Critical Chance 0.025 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Critical Chance +2.5% (w5, max 1) |
+| King Bible | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Unholy Vespers | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Icebrand | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20); Duration +100% (w1, max 5000) |
+| Ninth Circle | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Fire Wand | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20) | Might +1% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Hellfire | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20) | Might +1% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Aura Blast | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Kardía Phlegeton | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Critical Chance 0.025 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Garlic | Might 0.05 (w10); Area 0.025 (w10, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10) |
+| Soul Eater | Might 0.05 (w10); Area 0.025 (w10, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10) |
+| Speculo Anura | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w100, max 5.0 seconds); Amount 1 (w1, max 10) | — |
+| Anura | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w100, max 5.0 seconds); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Dark Frogamorphosis | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w100, max 5.0 seconds); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Santa Water | Might 0.05 (w10); Area 0.025 (w10, max 10); Duration 1 (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| La Borra | Might 0.01 (w10); Area 0.025 (w10, max 10); Duration 1 (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Hydro Storm | Might 0.20.05 (w10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds) | Might +0.25% (w10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Hydro Pump Climax | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Runetracer | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 6.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 6000); Amount +1 (w1, max 20) |
+| NO FUTURE | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 6.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 6000); Amount +1 (w1, max 20) |
+| Troll Bomb | Might 0.20.05 (w10); Amount 1 (w1, max 10) | Might +0.25% (w10); Amount +1 (w1, max 10) |
+| Carnage Heart | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Lightning Ring | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Thunder Loop | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Sword Brothers | Might 0.20.05 (w10) | Might +0.25% (w10) |
+| Vjaya Sisters | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Pentagram | Chance 0.05 (w10, max 1) | Chance +5% (w10, max 1) |
+| Gorgeous Moon | Amount 1 (w1) | Amount +1 (w1) |
+| Summon Spirit Tornado | Might 0.20.05 (w10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 10) | Might +0.25% (w10); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Venus Crescent | Amount 1 (w1, max 10) | Amount +1 (w1, max 10) |
+| Peachone | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Ebony Wings | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Vandalier | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Phiera Der Tuphello | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
+| Eight The Sparrow | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
+| Phieraggi | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
+| Gatti Amari | Might 0.05 (w10); Area 0.025 (w10, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 10 seconds); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 10000); Amount +1 (w1, max 10) |
+| Vicious Hunger | Might 0.05 (w10); Area 0.025 (w10, max 5); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 15 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 10000); Amount +1 (w1, max 10) |
+| Soul Steal | Might 0.20.05 (w10); Amount 1 (w1, max 10) | Might +0.25% (w10); Amount +1 (w1, max 10) |
+| Song of Mana | Might 0.05 (w10); Area 0.025 (w10, max 10); Duration 1 (w1, max 6.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 6000) |
+| Mannajja | Might 0.01 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 6.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 6000) |
+| Arrow of Goth | Might 0.20.05 (w10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10); Critical chance 0.025 (w5, max 1) | Might +0.25% (w10); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1); Speed +5% (w10, max 3) |
+| Dies Irae | Might 0.20.05 (w10); Area 0.025 (w5, max 10); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Critical Chance 0.025 (w1, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 10); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000); Critical Chance +2.5% (w5, max 1) |
+| Shadow Pinion | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Valkyrie Turner | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Svarog Statue | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 1 (w1, max 5.0 seconds) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Darkness Illusion | Might 0.05 (w10); Area 0.025 (w5, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Clock Lancet | Duration 1 (w1, max 10 seconds) | Duration +100% (w1, max 10000) |
+| Infinite Corridor | Duration 1 (w1, max 10 seconds) | Duration +100% (w1, max 10000) |
+| Crimson Shroud | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Bone | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 6.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 6000); Amount +1 (w1, max 20) |
+| Anima of Mortaccio | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 6.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 6000); Amount +1 (w1, max 20) |
+| Cherry Bomb | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 3.0 seconds); Amount 1 (w1, max 20); Chance 0.05 (w10, max 1) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Chance +5% (w10, max 1); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Yatta Daikarin | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Carréllo | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Carozza! | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Celestial Dusting | Might 0.05 (w10); Area 0.01 (w10, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +1% (w10, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Profusione D'Amore | Might 0.05 (w10); Area 0.01 (w10, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +1% (w10, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| La Robba | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 6.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 6000); Amount +1 (w1, max 20) |
+| Greatest Jubilee | Might 0.05 (w20); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Duration 1 (w1, max 2 seconds); Amount 1 (w1, max 20) | Might +0.5% (w20); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Bracelet | Might 0.05 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Bi-Bracelet | Might 0.05 (w10); Area 0.025 (w10, max 10); Duration 1 (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Tri-Bracelet | Might 0.05 (w10); Area 0.025 (w10, max 10); Duration 1 (w1, max 3.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 3000); Amount +1 (w1, max 20) |
+| Kaiser Knuckle | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Lapiste Tepisto | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Pako Battiliar | Might 0.003 (w10); Area 0.02 (w10, max 4); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10) | Might +0.3% (w10); Area +2% (w10, max 4); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Mazo Familiar | Might 0.003 (w10); Area 0.02 (w10, max 4); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10) | Might +0.3% (w10); Area +2% (w10, max 4); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Ammo Appalate | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20) |
+| Horse Cartridge | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | — |
+| Gunastrophe | Might 0.20.05 (w10); Duration 1 (w1, max 5.0 seconds) | Might +0.25% (w10); Duration +100% (w1, max 5000) |
+| Victory Sword | Might 0.05 (w20); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w20); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Flames of Misspell | Might 0.05 (w20); Area 0.025 (w10, max 10); Duration 100ms (w1, max 2 seconds); Amount 1 (w1, max 20) | Might +0.5% (w20); Area +2.5% (w10, max 10); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Ashes of Muspell | Might 0.05 (w20); Area 0.025 (w10, max 10); Duration 100ms (w1, max 2 seconds); Amount 1 (w1, max 20) | Might +0.5% (w20); Area +2.5% (w10, max 10); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Unearthly Bolt | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20); Crit Chance 0.01 (w5, max 1) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20); Critical Chance +1% (w5, max 1) |
+| Spirit Disturbance | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Glass Fandango | Might 0.003 (w10); Area 0.02 (w10, max 4); Amount 1 (w1, max 30) | Might +0.3% (w10); Area +2% (w10, max 4); Amount +1 (w1, max 30) |
+| Celestial Voulge | Might 0.003 (w10); Area 0.02 (w10, max 4); Amount 1 (w1, max 30) | Might +0.3% (w10); Area +2% (w10, max 4); Amount +1 (w1, max 30) |
+| Tonno Subito | Might 0.0.02 (w10); Area 0.01 (w10, max 10); Speed 0.02 (w10, max 3); Duration 0.4 (w5, max 6.0 seconds;Might 0.01); Area 0.05 (w10, max 10); Speed 0.1 (w10, max 5); Duration 2 (w5, max 12.0 seconds); Amount 2 (w1, max 20) | Might +0.2% (w10); Area +1% (w10, max 10); Speed +2% (w10, max 3); Duration +40% (w5, max 6000) |
+| Tonnado | Might 0.0.02 (w10); Area 0.01 (w10, max 10); Speed 0.02 (w10, max 3); Duration 0.4 (w5, max 6.0 seconds;Might 0.01); Area 0.05 (w10, max 10); Speed 0.1 (w10, max 5); Duration 2 (w5, max 12.0 seconds); Amount 2 (w1, max 20) | Might +0.2% (w10); Area +1% (w10, max 10); Speed +2% (w10, max 3); Duration +40% (w5, max 6000) |
+| Tonn'omoto | Might 0.0.02 (w10); Area 0.01 (w10, max 10); Speed 0.02 (w10, max 3); Duration 0.4 (w5, max 6.0 seconds;Might 0.01); Area 0.05 (w10, max 10); Speed 0.1 (w10, max 5); Duration 2 (w5, max 12.0 seconds); Amount 2 (w1, max 20) | Might +0.2% (w10); Area +1% (w10, max 10); Speed +2% (w10, max 3); Duration +40% (w5, max 6000) |
+| Tonn'oddeeo | Might 0.0.02 (w10); Area 0.01 (w10, max 10); Speed 0.02 (w10, max 3); Duration 0.4 (w5, max 6.0 seconds;Might 0.01); Area 0.05 (w10, max 10); Speed 0.1 (w10, max 5); Duration 2 (w5, max 12.0 seconds); Amount 2 (w1, max 20) | Might +0.2% (w10); Area +1% (w10, max 10); Speed +2% (w10, max 3); Duration +40% (w5, max 6000) |
+| Tonne | Might 0.0.02 (w10); Area 0.01 (w10, max 10); Speed 0.02 (w10, max 3); Duration 0.4 (w5, max 6.0 seconds;Might 0.01); Area 0.05 (w10, max 10); Speed 0.1 (w10, max 5); Duration 2 (w5, max 12.0 seconds); Amount 2 (w1, max 20) | Might +0.2% (w10); Area +1% (w10, max 10); Speed +2% (w10, max 3); Duration +40% (w5, max 6000) |
+| Unsurpassed | Might 0.0.02 (w10); Area 0.01 (w10, max 10); Speed 0.02 (w10, max 3); Duration 0.4 (w5, max 6.0 seconds;Might 0.01); Area 0.05 (w10, max 10); Speed 0.1 (w10, max 5); Duration 2 (w5, max 12.0 seconds); Amount 2 (w1, max 20) | Might +0.2% (w10); Area +1% (w10, max 10); Speed +2% (w10, max 3); Duration +40% (w5, max 6000) |
+| Miracle of Multiplication | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 5); Duration 1 (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 5); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Santa Javelin | Might 0.003 (w10); Area 0.02 (w10, max 4); Duration 1 (w1, max 10.0 seconds); Amount 1 (w1, max 10); Critical Chance 0.01 (w5, max 1) | Might +0.3% (w10); Area +2% (w10, max 4); Duration +100% (w1, max 10000); Amount +1 (w1, max 10); Critical Chance +1% (w5, max 1) |
+| Seraphic Cry | Might 0.003 (w10); Area 0.02 (w10, max 4); Duration 1 (w1, max 10.0 seconds); Amount 1 (w1, max 10); Crit Chance 0.01 (w5, max 1) | Might +0.3% (w10); Area +2% (w10, max 4); Duration +100% (w1, max 10000); Amount +1 (w1, max 10); Critical Chance +1% (w5, max 1) |
+| Gaze of Gaea | Might 0.0.01 (w10); Area 0.01 (w10, max 10); Duration 1 (w1, max 6.0 seconds); Amount 1 (w1, max 10); Chance 0.01 (w1, max 1) | Might +0.1% (w10); Area +1% (w10, max 10); Amount +1 (w1, max 10); Duration +100% (w1, max 6000); Chance +1% (w1, max 1) |
+| Embrace of Gaea | Might 0.0.01 (w10); Area 0.01 (w10, max 10); Duration 1 (w1, max 6.0 seconds); Amount 1 (w1, max 10); Chance 0.01 (w1, max 1) | Might +0.1% (w10); Area +1% (w10, max 10); Amount +1 (w1, max 10); Duration +100% (w1, max 6000); Chance +1% (w1, max 1) |
+| Magi-Stone | Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10) | Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Kyra-Stones | Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10) | Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Descent into Misery | — | Might +0.5% (w200); Amount +1 (w1, max 10) |
+| Shimmering Sands | — | Might +0.5% (w200); Amount +1 (w1, max 10) |
+| Phas3r | Might 0.003 (w10); Area 0.02 (w10, max 4); Amount 1 (w1, max 30) | Might +0.3% (w10); Area +2% (w10, max 4); Amount +1 (w1, max 10) |
+| Photonstorm | Might 0.003 (w10); Area 0.02 (w10, max 4); Amount 1 (w1, max 30) | Might +0.3% (w10); Area +2% (w10, max 4); Amount +1 (w1, max 10) |
+| Chaos Rune | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Duration +100% (w1, max 5000); Amount +1 (w1, max 20) |
+| Wicked Ruler | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Duration +100% (w1, max 5000); Amount +1 (w1, max 20) |
+| Silver Wind | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Festive Winds | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Argent Flow | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| 108 Bocce | Might 0.01 (w10); Area 0.025 (w10, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10) |
+| 108 Responsive Prayers | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000) |
+| Road to Heaven | — | Might +0.5% (w10) |
+| Four Seasons | Might 0.05 (w10); Area 0.025 (w10, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10) |
+| Godai Shuffle | Might 0.05 (w10); Area 0.025 (w10, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10) |
+| Summon Night | Might 0.01 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 9.0 seconds); Amount 1 (w1, max 5) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 5) |
+| Echo Night | Might 0.01 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 9.0 seconds); Amount 1 (w1, max 5) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 5) |
+| Mirage Robe | Might 0.01 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| J'Odore | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Mille Bolle Blu | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w10, max 9.0 seconds); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 10) |
+| Boo Roo Boolle | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w10, max 9.0 seconds); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 10) |
+| LunarMight | — | Might +0.5% (w10); Duration +100% (w1, max 9000); Area +2.5% (w1, max 2) |
+| LunarSight | — | Might +0.5% (w10); Duration +100% (w1, max 9000); Area +2.5% (w1, max 2) |
+| LunarBight | — | Might +0.5% (w10); Duration +100% (w1, max 9000); Area +2.5% (w1, max 2) |
+| LunarFlight | — | Might +0.5% (w10) |
+| Night Sword | Might 0.05 (w20); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w20); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Muramasa | Might 0.05 (w20); Area 0.025 (w10, max 10); Amount 1 (w1, max 20); Crit Chance 0.025 (w5, max 1) | Might +0.5% (w20); Area +2.5% (w10, max 10); Amount +1 (w1, max 20); Critical Chance +2.5% (w5, max 1) |
+| Scarlet Needle | — | Might +0.5% (w10); Area +2.5% (w5, max 10); Amount +1 (w1, max 10) |
+| Cardinal Rain | — | Might +0.5% (w10); Area +2.5% (w5, max 10); Amount +1 (w1, max 10) |
+| Ashella | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 10) |
+| Bloodlust | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 10) |
+| Incineration | — | Area +2.5% (w10, max 10) |
+| Dust to Dust | — | Area +2.5% (w10, max 10) |
+| Screams from the Void | — | Might +0.5% (w10); Area +2.5% (w10, max 10) |
+| Forbidden Siren | — | Might +0.5% (w10); Area +2.5% (w10, max 10) |
+| Blacken Firmament | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 5) |
+| Damnation | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 5) |
+| FireFall | — | Might +0.5% (w10); Amount +1 (w1, max 20) |
+| FireBall | — | Might +0.5% (w10); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| FireWall | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000) |
+| FireStall | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000) |
+| SpellString | Might 0.01 (w10); Amount 1 (w1, max 20) | Might +0.5% (w10); Amount +1 (w1, max 20) |
+| SpellStream | Might 0.01 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 2.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 2000) |
+| SpellStrike | Might 0.01 (w10); Duration 100ms (w1, max 2.0 seconds) | Might +0.5% (w20); Amount +1 (w1, max 20) |
+| SpellStrom | Might 0.05 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 2.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Eskizzibur | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20) |
+| Legionnaire | Might 0.01 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 2.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Flash Arrow | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 20); Crit Chance 0.025 (w5, max 1) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 20); Critical Chance +2.5% (w5, max 1) |
+| Millionaire | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 20); Crit Chance 0.025 (w5, max 1) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 20); Critical Chance +2.5% (w5, max 1) |
+| Prismatic Missile | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 20); Crit Chance 0.025 (w5, max 1) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 20) |
+| Luminaire | Might 0.01 (w10); Area 0.025 (w10, max 10); Duration 1 (w1, max 2.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Shadow Servant | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20); Chance 0.05 (w10, max 1) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20); Chance +5% (w10, max 1) |
+| Ophion | Might 0.01 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20); Chance 0.05 (w1, max 1) | Might +0.5% (w10); Area +2.5% (w10, max 10); Amount +1 (w1, max 20); Chance +0.5% (w1, max 1) |
+| Party Popper | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Duration 1 (w10, max 2.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Duration +100% (w1, max 2000); Amount +1 (w1, max 20) |
+| Report! | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Emergency Meeting | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Lucky Swipe | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Crossed Wires | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Lifesign Scan | Area 0.025 (w5, max 10); Amount 1 (w1, max 10) | Area +2.5% (w5, max 10); Amount +1 (w1, max 10) |
+| Paranormal Scan | Area 0.025 (w5, max 10); Amount 1 (w1, max 10) | Area +2.5% (w5, max 10); Amount +1 (w1, max 10) |
+| Just Vent | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20); Duration 100ms (w1, max 9 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Unjust Ejection | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20); Duration 100ms (w1, max 9 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Clear Debris | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 9 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Clear Asteroids | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
+| Sharp Tongue | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 10) |
+| Impostongue | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 10) |
+| Science Rocks | Might 0.05 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 9 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Rocket Science | Might 0.05 (w10); Area 0.025 (w10, max 10); Duration 100ms (w1, max 9 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Hats | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 9.0 seconds); Amount 1 (w1, max 20) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 9000); Amount +1 (w1, max 20) |
+| Long Gun | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 5); Speed +5% (w10, max 2); Pierce +1 (w5, max 10); Amount +1 (w1, max 10) |
+| Prototype A | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Pierce 1 (w5, max 10); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Pierce +1 (w5, max 10); Amount +1 (w1, max 10) |
+| Short Gun | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Pierce +1 (w5, max 10); Amount +1 (w1, max 10) |
+| Prototype B | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Pierce 1 (w5, max 10); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Pierce +1 (w5, max 10); Amount +1 (w1, max 10) |
+| Spread Shot | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Pierce +1 (w5, max 10); Amount +1 (w1, max 10) |
+| Prototype C | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Pierce 1 (w5, max 10); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Pierce +1 (w5, max 10); Amount +1 (w1, max 10) |
+| C-U-Laser | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Pronto Beam | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Firearm | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Fire-L3GS | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10); Duration 100ms (w1, max 3.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10); Duration +100% (w1, max 3000) |
+| Sonic Bloom | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10); Pierce 1 (w5, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10); Pierce +1 (w5, max 10) |
+| Wave Beam | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Homing Miss | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Multistage Missiles | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Diver Mines | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10); Duration 1 (w1, max 3.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10); Duration +100% (w1, max 3000) |
+| Atmo-Torpedo | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10); Duration 100ms (w1, max 3.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10); Duration +100% (w1, max 3000) |
+| Blade Crossbow | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10); Pierce 1 (w5, max 10); Duration 1 (w1, max 3.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10); Pierce +1 (w5, max 10); Duration +100% (w1, max 3000) |
+| BFC2000-AD | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10); Duration 100ms (w1, max 3.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10); Duration +100% (w1, max 3000) |
+| Prism Lass | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Time Warp | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10); Duration 100ms (w1, max 3.0 seconds) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10); Duration +100% (w1, max 3000) |
+| Metal Claw | Might 0.05 (w10); Speed 0.05 (w10, max 2); Area 0.025 (w10, max 10); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Big Fuzzy Fist | Might 0.05 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 2); Amount 1 (w1, max 10) | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 2); Amount +1 (w1, max 10) |
+| Alchemy Whip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Vampire Killer | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Wind Whip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Spirit Tornado Tip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Platinum Whip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Cross Crasher Tip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Dragon Water Whip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 5.0 seconds); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Hydrostormer Tip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 5.0 seconds); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Sonic Whip | Might 0.20.05 (w10); Area 0.025 (w5, max 500); Duration 100ms (w1, max 5.0 seconds); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Crissaegrim Tip | Might 0.20.05 (w10); Area 0.025 (w5, max 500); Duration 100ms (w1, max 5.0 seconds); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Jet Black Whip | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Mormegil Tip | Might 0.05 (w10); Area 0.025 (w10, max 10); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Vibhuti Whip | Speed 0.05 (w); Might 0 (w0.05); Area 2 (w0.05); Amount 1 (w) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Daybreaker Tip | Speed 0.05 (w); Might 0 (w0.05); Area 2 (w0.05); Amount 1 (w) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Vanitas Whip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Aurablaster Tip | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 20); Critical Chance 0.025 (w5, max 100) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Shuriken | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20) |
+| Yagyu Shuriken | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20) |
+| Curved Knife | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20); Duration +100% (w1, max 5000) |
+| Bwaka Knife | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20); Duration +100% (w1, max 5000) |
+| Javelin | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20); Duration +100% (w1, max 5000) |
+| Long Inus | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 seconds); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Discus | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Stellar Blade | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Iron Ball | Might 0.05 (w10); Speed 0.05 (w10, max 3); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Wrecking Ball | Might 0.20.05 (w10); Speed 0.05 (w10, max 3); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Silver Revolver | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20) |
+| Jewel Gun | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Pierce 1 (w5, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20) |
+| Hand Grenade | Might 0.025 (w10); Amount 1 (w1, max 10); Area 0.025 (w5, max 5) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| The RPG | Might 0.025 (w10); Amount 1 (w1, max 10); Area 0.025 (w5, max 5) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Wine Glass | Might 0.01 (w10); Area 0.025 (w10, max 10); Speed 0.05 (w10, max 3); Amount 1 (w1, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Meal Ticket | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Raging Fire | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Salamender | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 5.0 seconds) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Ice Fang | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w100, max 5.0 seconds); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Cocytus | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w100, max 5.0 seconds); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Gale Force | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Pneuma Tempestas | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Rock Riot | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Gemma Torpor | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Fulgur | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Tenebris Tonitrus | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Keremet Bubbles | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Keremet Morbus | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Hex | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 1 (w1, max 5.0 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Nightmare | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 Seconds); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Refectio | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Sanctuary | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | — |
+| Mace | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +1% (w5, max 1); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Stamazza | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 5.0 seconds); Chance 0.01 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +1% (w5, max 1); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Star Flail | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Moon Rod | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Alucard Spear | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Thunderbolt Spear | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Trident | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Gungnir-Souris | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Crit Chance 0.025 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Iron Shield | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Dark Iron Shield | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Guardian's Targe | Might 0.20.05 (w10); Area 0.025 (w10); Amount 1 (w1); Duration 1 (w1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Sacred Beasts Tower Shield | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w1, max 5000ms) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Tyrfing | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1); Speed +5% (w10, max 3) |
+| Rune Sword | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Alucart Sworb | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Alucard Swords | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Alucard Shield | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Critical Chance +2.5% (w5, max 1); Duration +100% (w1, max 5000) |
+| Confodere | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Vol Confodere | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Melio Confodere | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Globus | Might 0.0025 (w); Area 0.025 (w); Amount 1 (w); Duration 1 (w) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Nitesco | Might 0.0025 (w); Area 0.025 (w); Amount 1 (w); Duration 1 (w) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Optical Shot | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Acerbatus | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Dextro Custos | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Sinestro Custos | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Centralis Custos | Might 0.20.05 (w10); Area 0.025 (w5, max 5) | Might +0.25% (w10); Area +2.5% (w5, max 5) |
+| Trinum Custodem | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Dominus Anger | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Dominus Hatred | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20) |
+| Dominus Agony | Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10) | Area +2.5% (w5, max 5) |
+| Sonic Dash | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Rapidus Fio | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Luminatio | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 5.0 seconds); Chance 0.01 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Vol Luminatio | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 5.0 seconds); Chance 0.01 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Umbra | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 5.0 seconds); Chance 0.01 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Vol Umbra | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 100ms (w1, max 5.0 seconds); Chance 0.01 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Universitas | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Duration +100% (w1, max 5000) |
+| Pocket Knife | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Pierce 1 (w5, max 20); Critical Chance 0.025 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20); Critical Chance +2.5% (w5, max 1) |
+| Claimh Solais | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Critical Chance 0.025 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Endo Gears | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5000ms) | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Peri Pendulum | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5000ms) | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Myo Lift | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5000ms) | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Epi Head | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5000ms) | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Fleuret | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Dress Sword | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Espada Ropera | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Town Sword | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Lordstar | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Dayblade | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Splashers | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Pursuant Blades | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Flamberge | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Zweihander | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Galatyn | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Punch | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Pressure Point | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Gilded Hand | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Kick | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Triangle Kick | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Saber Machine Gun | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Hecaton Machine Gun | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Divergence | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Super Missile | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20) |
+| Hydra Cannon | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 20) |
+| Hyperion Bazooka | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Eagle Gun | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Pendragon | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Khukuri | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Jetstream | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Twin Dragon | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Gekkabijin | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Bullova | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Falconwind | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Critical Chance +2.5% (w5, max 1) |
+| Sanguine Star | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Blood Chalice | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10) |
+| Glaive | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Feather Spear | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Lohengrin | — | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Spirit Rings | — | Might +0.25% (w10); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Rings of Calamity | Might 0.20.05 (w10); Duration 100ms (w1, max 5000ms); Amount 1 (w1, max 10) | Might +0.25% (w10); Amount +1 (w1, max 10); Duration +100% (w1, max 5000) |
+| Emerald Rapture | Might 0.20.05 (w10); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5000ms) | Might +0.25% (w10); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Emerald Wave | Might 0.20.05 (w10); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5000ms) | Might +0.25% (w10); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Infernolatro | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Duration 1 (w1, max 5.0 seconds) | Might +0.25% (w10); Area +2.5% (w5, max 5); Duration +100% (w1, max 5000) |
+| NaneInferno | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Duration 1 (w1, max 5.0 seconds) | Might +0.25% (w10); Area +2.5% (w5, max 5); Duration +100% (w1, max 5000) |
+| Gros Michel | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 Seconds); Chance 0.025 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000); Critical Chance +2.5% (w5, max 1) |
+| Cavendish | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3); Duration 1 (w1, max 5.0 Seconds); Chance 0.025 (w5, max 1) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 5000) |
+| Fibonacci Spritz | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Royal Flush | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Speed 0.05 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Amount +1 (w1, max 10); Speed +5% (w10, max 3) |
+| Celestial Booster | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.025 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3) |
+| Negative Space | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.025 (w10, max 3) | Might +0.25% (w10); Area +2.5% (w5, max 5); Speed +5% (w10, max 3) |

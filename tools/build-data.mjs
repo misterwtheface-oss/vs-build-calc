@@ -816,6 +816,34 @@ const weapons = rawWeapons.filter(r => r.weapon && r.weapon !== '-').map(r => {
   try { factual = JSON.parse(readFileSync(FACTUAL_FILE, 'utf8')).map; }
   catch { warn(`Datamine merge: ${FACTUAL_FILE} not found — CSV values stand (run tools/gen-factual.mjs --write).`); }
   if (factual) {
+    // Category, level-up text, limit break (Plan v2 increment 1): from the game (gen-factual.mjs: game flags,
+    // tools/level-text.mjs, ParseLimitBreakData formatting). data/overlays/weapon_text_review.json lists the
+    // reviewed description exceptions; weapons with no game record keep the CSV values.
+    const textReview = JSON.parse(readFileSync(join(REPO_ROOT, 'data/overlays/weapon_text_review.json'), 'utf8'));
+    const keepDesc = textReview.keep_app_desc || {}, appendDesc = textReview.append_app_desc || {}, keepLevels = textReview.keep_app_levels || {};
+    const tally = { category: 0, level_ups: 0, limit_break: 0 };
+    for (const w of weapons) {
+      const f = factual[w.name];
+      if (!f) continue;
+      if (f.category && w.category !== f.category) { w.category = f.category; tally.category++; }
+      if (f.level_ups?.length && !keepLevels[w.name]) {
+        const lv = [...f.level_ups], appDesc = w.level_ups[0] || w.description || '';
+        if (keepDesc[w.name]) lv[0] = appDesc;
+        else if (appendDesc[w.name]) lv[0] = [lv[0], appDesc].filter(Boolean).map(s => s.replace(/\.?$/, '.')).join(' ');
+        else if (/^(|-|_+)$/.test(lv[0].trim())) throw new Error(`build-data: ${w.name} has a placeholder game description — add it to weapon_text_review.json`);
+        if (JSON.stringify(lv) !== JSON.stringify(w.level_ups)) tally.level_ups++;
+        w.level_ups = lv;
+        w.description = lv[0];
+      }
+      if (f.limit_break_rows) {
+        if (JSON.stringify(f.limit_break_rows) !== JSON.stringify(w.limit_break)) tally.limit_break++;
+        w.limit_break = f.limit_break_rows;
+      }
+    }
+    for (const n of [...Object.keys(keepDesc), ...Object.keys(appendDesc), ...Object.keys(keepLevels)])
+      if (!weapons.some(w => w.name === n)) warn(`weapon_text_review.json: ${n} is not a weapon`);
+    console.log(`Datamine merge: category ← game on ${tally.category}, level-up text on ${tally.level_ups}, limit break on ${tally.limit_break} weapon(s).`);
+
     let rarityFixed = 0;
     for (const w of weapons) {
       const f = factual[w.name];

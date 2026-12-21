@@ -28581,7 +28581,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/whip_sprite.png?v=502b2d21",
       "category": "Base",
       "method": "Evolution",
-      "description": "Attacks horizontally, passes through enemies.\nSlashes have unlimited pierce and damage all enemies in the area of effect.",
+      "description": "Attacks horizontally, passes through enemies.",
       "level_ups": [
         "Attacks horizontally, passes through enemies.",
         "Fires 1 more projectile.",
@@ -28595,19 +28595,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -28670,32 +28670,32 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/bloody_tear_sprite.png?v=1492d86c",
       "category": "Evolution",
       "method": "Union",
-      "description": "Evolution of the whip. Can deal critical damage and absorb HP.",
+      "description": "Evolved Whip. Can deal critical damage and absorb HP.",
       "level_ups": [
-        "Evolution of the whip. Can deal critical damage and absorb HP."
+        "Evolved Whip. Can deal critical damage and absorb HP."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         },
         {
-          "stat": "Crit Chance",
-          "value": "0.025",
+          "stat": "Critical Chance",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -28796,31 +28796,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2.0 seconds"
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -28906,38 +28906,38 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/fuwalafuwaloo_sprite.png?v=6ae9eb12",
       "category": "Union",
       "method": null,
-      "description": "Union of Vento Sacro and Bloody Tear. Critical hits might generate explosions",
+      "description": "Union of Vento Sacro and Bloody Tear. Critical hits might generate explosions.",
       "level_ups": [
-        "Union of Vento Sacro and Bloody Tear. Critical hits might generate explosions"
+        "Union of Vento Sacro and Bloody Tear. Critical hits might generate explosions."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2.0 seconds"
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -29047,33 +29047,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -29141,40 +29141,40 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/holy_wand_sprite.png?v=b35b6086",
       "category": "Evolution",
       "method": "Union",
-      "description": "Evolution of the Magic Wand. Fires with no delay.",
+      "description": "Evolved Magic Wand. Fires with no delay.",
       "level_ups": [
-        "Evolution of the Magic Wand. Fires with no delay."
+        "Evolved Magic Wand. Fires with no delay."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -29245,44 +29245,50 @@ window.VS_DATA = {
       "description": "Fires a homing projectile.",
       "level_ups": [
         "Fires a homing projectile.",
-        "Pass through 1 more enemy.",
+        "Passes through 1 more enemy.",
         "Cooldown reduced by 0.2 seconds.",
-        "Pass through 1 more enemy.",
-        "Base damage up by 10.",
-        "Pass through 1 more enemy.",
-        "Pass through 1 more enemy.",
-        "Base damage up by 10."
+        "Passes through 1 more enemy.",
+        "Base Damage up by 10.",
+        "Passes through 1 more enemy.",
+        "Passes through 1 more enemy.",
+        "Base Damage up by 10."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
-          "stat": "Duration",
-          "value": "1",
-          "rarity": "1",
-          "max": "5.0 seconds"
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "20"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -29340,33 +29346,39 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Duration",
-          "value": "1",
-          "rarity": "1",
-          "max": "5.0 seconds"
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
         },
         {
-          "stat": "Amount",
-          "value": "1",
+          "stat": "Duration",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -29448,33 +29460,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -29567,33 +29579,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -29688,24 +29700,24 @@ window.VS_DATA = {
         "Fires 1 more projectile.",
         "Base Area up by 10%. Base Damage up by 2.5.",
         "Fires 1 more projectile.",
-        "Fires 1 more projectile. Cooldown reduced by 0.2 seconds."
+        "Fires 1 more projectile. Base Damage up by 2.5."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -29767,21 +29779,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
         }
       ],
       "trans_conditions": "",
@@ -29867,7 +29891,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/axe_sprite.png?v=4015add5",
       "category": "Base",
       "method": "Evolution",
-      "description": "High damage, high area scaling.",
+      "description": "High damage, high Area scaling.",
       "level_ups": [
         "High damage, high Area scaling.",
         "Fires 1 more projectile.",
@@ -29881,33 +29905,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -29998,25 +30022,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -30116,19 +30140,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.20.05",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -30190,31 +30214,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Critical Chance",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -30300,7 +30324,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/cross_sprite.png?v=d3971316",
       "category": "Base",
       "method": "Evolution",
-      "description": "Aims at the nearest enemy, has a boomerang effect.",
+      "description": "Aims at nearest enemy, has boomerang effect.",
       "level_ups": [
         "Aims at nearest enemy, has boomerang effect.",
         "Base Damage up by 10.",
@@ -30314,33 +30338,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "10"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -30416,40 +30434,40 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/heaven_sword_sprite.png?v=491e3e7b",
       "category": "Evolution",
       "method": "Union",
-      "description": "Evolved Cross. Can do critical damage.",
+      "description": "Evolved Cross. Can deal critical damage.",
       "level_ups": [
-        "Evolved Cross. Can do critical damage."
+        "Evolved Cross. Can deal critical damage."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
-          "stat": "Crit Chance",
-          "value": "0.025",
+          "stat": "Critical Chance",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -30531,7 +30549,7 @@ window.VS_DATA = {
         "Cooldown reduced by 3 seconds.",
         "Cooldown reduced by 3 seconds.",
         "Cooldown reduced by 3 seconds.",
-        "Fires 3 more projectile.",
+        "Fires 3 more projectiles.",
         "Cooldown reduced by 3 seconds.",
         "Cooldown reduced by 3 seconds.",
         "Cooldown reduced by 3 seconds. Base Damage up by 70."
@@ -30539,19 +30557,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -30610,31 +30628,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Critical Chance",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -30724,31 +30742,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -30822,38 +30840,38 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/unholy_vespers_sprite.png?v=9a0b21fa",
       "category": "Evolution",
       "method": "Union",
-      "description": "Evolved King Bible. Never Ends.",
+      "description": "Evolved King Bible. Never ends.",
       "level_ups": [
-        "Evolved King Bible. Never Ends."
+        "Evolved King Bible. Never ends."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -30929,39 +30947,39 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
-          "stat": "Duration",
-          "value": "1",
-          "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "20"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -31024,33 +31042,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -31125,25 +31143,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -31238,25 +31256,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -31346,9 +31364,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/aura_blast_sprite.png?v=45f6ed5a",
       "category": "Base",
       "method": "Union",
-      "description": "Generates explosive sideways.",
+      "description": "Generates explosions sideways.",
       "level_ups": [
-        "Generates explosive sideways.",
+        "Generates explosions sideways.",
         "Fires 1 more projectile. Cooldown reduced by 0.2 seconds.",
         "Base Area up by 20%. Base Damage up by 10.",
         "Fires 1 more projectile. Cooldown reduced by 0.2 seconds.",
@@ -31360,19 +31378,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -31440,33 +31458,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
-        },
-        {
-          "stat": "Critical Chance",
-          "value": "0.025",
-          "rarity": "5",
-          "max": "1"
         }
       ],
       "trans_conditions": "",
@@ -31566,13 +31578,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         }
@@ -31658,13 +31670,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         }
@@ -31760,7 +31772,14 @@ window.VS_DATA = {
       "method": "Arcana",
       "description": "Summons frogs that damage enemies as they jump.",
       "level_ups": [
-        "Summons frogs that damage enemies as they jump."
+        "Summons frogs that damage enemies as they jump.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 5.",
+        "Fires 1 more projectile. Cooldown reduced by 0.5 seconds.",
+        "Base Damage up by 5.",
+        "Fires 1 more projectile.",
+        "Cooldown reduced by 0.5 seconds. Base Damage up by 5.",
+        "Fires 1 more projectile. Base Damage up by 5."
       ],
       "limit_break": [
         {
@@ -31861,33 +31880,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
-          "rarity": "100",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -31954,33 +31973,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
-          "rarity": "100",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -32082,25 +32101,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -32196,32 +32215,32 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/la_borra_sprite.png?v=05e9a47a",
       "category": "Evolution",
       "method": "Union",
-      "description": "Evolved Santa water. Damaging zones follow you and grow when they move.",
+      "description": "Evolved Santa Water. Damaging zones follow you and grow when they move.",
       "level_ups": [
-        "Evolved Santa water. Damaging zones follow you and grow when they move."
+        "Evolved Santa Water. Damaging zones follow you and grow when they move."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -32321,21 +32340,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -32393,39 +32412,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "10"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "20"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -32523,31 +32536,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "6.0 seconds"
+          "max": "6000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -32634,31 +32647,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "6.0 seconds"
+          "max": "6000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -32755,13 +32768,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -32819,33 +32832,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -32940,19 +32953,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -33053,19 +33066,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -33163,7 +33176,7 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         }
@@ -33219,19 +33232,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -33321,17 +33334,17 @@ window.VS_DATA = {
       "level_ups": [
         "Erases everything in sight.",
         "Cooldown reduced by 10 seconds.",
-        "25% chance not to erase items.",
+        "25% chance to not erase items.",
         "Cooldown reduced by 10 seconds.",
-        "45% chance not to erase items.",
+        "45% chance to not erase items.",
         "Cooldown reduced by 5 seconds.",
-        "65% chance not to erase items.",
+        "65% chance to not erase items.",
         "Cooldown reduced by 5 seconds."
       ],
       "limit_break": [
         {
           "stat": "Chance",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "1"
         }
@@ -33404,7 +33417,7 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": ""
         }
@@ -33482,27 +33495,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "10"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -33560,7 +33573,7 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -33614,7 +33627,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/peachone_sprite.png?v=28479e79",
       "category": "Base",
       "method": "Union",
-      "description": "Bombards in a circular area.",
+      "description": "Bombards in a circling zone.",
       "level_ups": [
         "Bombards in a circling zone.",
         "Fires 1 more projectile. Base Area up by 40%.",
@@ -33628,31 +33641,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -33723,9 +33736,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/cygnus_sprite.png?v=e8265ad9",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Bombards in a circular area.",
+      "description": "Bombards in a circling zone.",
       "level_ups": [
-        "Bombards in a circular area."
+        "Bombards in a circling zone.",
+        "Fires 1 more projectile. Base Area up by 40%.",
+        "Fires 1 more projectile. Base Damage up by 10.",
+        "Fires 1 more projectile. Cooldown reduced by 0.3 seconds.",
+        "Fires 1 more projectile. Base Area up by 40%.",
+        "Fires 1 more projectile. Base Damage up by 10.",
+        "Fires 1 more projectile. Cooldown reduced by 0.3 seconds.",
+        "Fires 1 more projectile. Base Area up by 40%."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -33790,7 +33810,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/ebony_wings_sprite.png?v=d149177f",
       "category": "Base",
       "method": "Union",
-      "description": "Bombards in a circular area.",
+      "description": "Bombards in a circling zone.",
       "level_ups": [
         "Bombards in a circling zone.",
         "Fires 1 more projectile. Base Area up by 40%.",
@@ -33798,37 +33818,37 @@ window.VS_DATA = {
         "Fires 1 more projectile. Cooldown reduced by 0.3 seconds.",
         "Fires 1 more projectile. Base Area up by 40%.",
         "Fires 1 more projectile. Base Damage up by 10.",
-        "Fires 1 more projectile. Cooldown reduced by 0.3.",
+        "Fires 1 more projectile. Cooldown reduced by 0.3 seconds.",
         "Fires 1 more projectile. Base Area up by 40%."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -33899,9 +33919,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/zhar_ptytsia_sprite.png?v=1df91221",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Bombards in a circular area.",
+      "description": "Bombards in a circling zone.",
       "level_ups": [
-        "Bombards in a circular area."
+        "Bombards in a circling zone.",
+        "Fires 1 more projectile. Base Area up by 40%.",
+        "Fires 1 more projectile. Base Damage up by 10.",
+        "Fires 1 more projectile. Cooldown reduced by 0.3 seconds.",
+        "Fires 1 more projectile. Base Area up by 40%.",
+        "Fires 1 more projectile. Base Damage up by 10.",
+        "Fires 1 more projectile. Cooldown reduced by 0.3 seconds.",
+        "Fires 1 more projectile. Base Area up by 40%."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -33966,9 +33993,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/vandalier_sprite.png?v=cd370a08",
       "category": "Union",
       "method": null,
-      "description": "Union of Peachone and Ebony Wings.",
+      "description": "Union of Ebony Wings and Peachone.",
       "level_ups": [
-        "Union of Ebony Wings and Peachone",
+        "Union of Ebony Wings and Peachone.",
         "Base Area up by 20%.",
         "Cooldown reduced by 0.3 seconds.",
         "Base Area up by 20%.",
@@ -33980,31 +34007,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -34090,33 +34117,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -34195,7 +34222,14 @@ window.VS_DATA = {
       "method": "Arcana",
       "description": "Fires quickly in four fixed directions.",
       "level_ups": [
-        "Fires quickly in four fixed directions."
+        "Fires quickly in four fixed directions.",
+        "Fires 1 more projectile.",
+        "Passes through 2 more enemies.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 5.",
+        "Passes through 2 more enemies.",
+        "Base Damage up by 5. Base Speed up by 50%.",
+        "Passes through 2 more enemies."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -34274,33 +34308,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -34379,7 +34413,14 @@ window.VS_DATA = {
       "method": "Arcana",
       "description": "Fires quickly in four fixed directions.",
       "level_ups": [
-        "Fires quickly in four fixed directions."
+        "Fires quickly in four fixed directions.",
+        "Fires 1 more projectile.",
+        "Passes through 2 more enemies.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 5.",
+        "Passes through 2 more enemies.",
+        "Base Damage up by 5. Base Speed up by 50%.",
+        "Passes through 2 more enemies."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -34451,33 +34492,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
-        },
-        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
         }
       ],
       "trans_conditions": "",
@@ -34549,31 +34590,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10 seconds"
+          "max": "10000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -34642,7 +34683,14 @@ window.VS_DATA = {
       "method": "Arcana",
       "description": "Summons capricious projectiles. Might interact with pickups.",
       "level_ups": [
-        "Summons capricious projectiles. Might interact with pickups."
+        "Summons capricious projectiles. Might interact with pickups.",
+        "Base Speed up by 20%.",
+        "Effect lasts 1.5 seconds longer.",
+        "Base Speed up by 20%.",
+        "Fires 1 more projectile.",
+        "Effect lasts 1.5 seconds longer.",
+        "Base Speed up by 20%.",
+        "Fires 1 more projectile."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -34702,33 +34750,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "15 seconds"
+          "max": "10000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -34826,13 +34874,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -34954,31 +35002,31 @@ window.VS_DATA = {
       "level_ups": [
         "Attacks vertically, passes through enemies.",
         "Base Area up by 100%.",
-        "Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds.",
+        "Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds",
         "Base Area up by 25%. Base Damage up by 10.",
-        "Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds.",
+        "Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds",
         "Base Area up by 25%. Base Damage up by 10.",
-        "Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds.",
+        "Effect lasts 0.5 seconds longer. Cooldown increased by 0.8 seconds",
         "Base Area up by 25%. Base Damage up by 10."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "6.0 seconds"
+          "max": "6000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -35057,21 +35105,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "6.0 seconds"
+          "max": "6000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -35151,27 +35199,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Critical chance",
-          "value": "0.025",
+          "stat": "Critical Chance",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -35231,38 +35279,38 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         },
         {
           "stat": "Critical Chance",
-          "value": "0.025",
-          "rarity": "1",
+          "value": "+2.5%",
+          "rarity": "5",
           "max": "1"
         }
       ],
@@ -35333,7 +35381,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/shadow_pinion_sprite.png?v=f59ad02a",
       "category": "Base",
       "method": "Evolution",
-      "description": "Generating damaging zones when moving, strikes when stopping.",
+      "description": "Generates damaging zones when moving, strikes when stopping.",
       "level_ups": [
         "Generates damaging zones when moving, strikes when stopping.",
         "Fires 1 more projectile.",
@@ -35347,31 +35395,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -35450,31 +35498,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -35551,37 +35599,37 @@ window.VS_DATA = {
       "level_ups": [
         "Generates damaging zones when moving.",
         "Base Area up by 30%.",
-        "Cooldown reduced by 1 second.",
+        "Cooldown reduced by 1 seconds.",
         "Effect lasts 0.5 seconds longer.",
         "Base Area up by 30%.",
-        "Cooldown reduced by 1 second.",
+        "Cooldown reduced by 1 seconds.",
         "Effect lasts 0.5 seconds longer.",
         "Base Damage up by 5."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -35658,31 +35706,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
-          "rarity": "5",
+          "value": "+2.5%",
+          "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -35768,9 +35816,9 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10 seconds"
+          "max": "10000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -35843,9 +35891,9 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10 seconds"
+          "max": "10000"
         }
       ],
       "trans_conditions": "",
@@ -35896,9 +35944,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/laurel_sprite.png?v=f95b3f3b",
       "category": "Base",
       "method": "Evolution",
-      "description": "Shields from damage while active.",
+      "description": "Shields from damage when active.",
       "level_ups": [
-        "Shields from damage while active.",
+        "Shields from damage when active.",
         "Cooldown reduced by 0.5 seconds. Shield invulnerability increased by 0.2 seconds.",
         "Cooldown reduced by 0.5 seconds. Shield invulnerability increased by 0.2 seconds.",
         "Gains 1 additional charge.",
@@ -35965,26 +36013,26 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/crimson_shroud_sprite.png?v=776e135c",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Laurel. Caps incoming damage at 10. Retaliates when losing charges.",
+      "description": "Evolved Laurel. Caps incoming Damage at 10. Retaliates when losing charges.",
       "level_ups": [
-        "Evolved Laurel. Caps incoming damage at 10. Retaliates when losing charges."
+        "Evolved Laurel. Caps incoming Damage at 10. Retaliates when losing charges."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -36030,36 +36078,36 @@ window.VS_DATA = {
         "Fires 1 more projectile. Base Damage up by 20.",
         "Effect lasts 0.2 seconds longer.",
         "Base Damage up by 20.",
-        "Effect lasts 0.2 seconds longer. Base Speed increased by 50%."
+        "Effect lasts 0.2 seconds longer. Base Speed up by 50%."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "6.0 seconds"
+          "max": "6000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -36137,31 +36185,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "6.0 seconds"
+          "max": "6000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -36229,7 +36277,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/cherry_bomb_sprite.png?v=661887ae",
       "category": "Base",
       "method": "Evolution",
-      "description": "Throws a bouncing projectile that explodes after some time.",
+      "description": "Throws a bouncing projectile. Explodes, sometimes.",
       "level_ups": [
         "Throws a bouncing projectile. Explodes, sometimes.",
         "Base Area up by 25%. Base Speed up by 30%.",
@@ -36243,39 +36291,39 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
+          "stat": "Chance",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "1"
+        },
+        {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Chance",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "1"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -36330,38 +36378,38 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/yatta_daikarin_sprite.png?v=220bd80f",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Cherry Bomb. Generates extra explosions that can deal critical Luck based damage.",
+      "description": "Evolved Cherry Bomb. Generates extra explosions that can deal critical Luck-based damage.",
       "level_ups": [
-        "Evolved Cherry Bomb. Generates extra explosions that can deal critical Luck based damage."
+        "Evolved Cherry Bomb. Generates extra explosions that can deal critical Luck-based damage."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -36429,43 +36477,37 @@ window.VS_DATA = {
       "level_ups": [
         "Throws a bouncing projectile. Number of bounces affected by Amount.",
         "Base Area up by 20%.",
-        "Cooldown increased by 0.3 seconds. Base Damage up by 30.",
+        "Cooldown increased by 0.3 seconds Base Damage up by 30.",
         "Base Speed up by 50%.",
-        "Cooldown increased by 0.3 seconds. Base Damage up by 30.",
+        "Cooldown increased by 0.3 seconds Base Damage up by 30.",
         "Base Area up by 20%.",
-        "Cooldown increased by 0.3 seconds. Base Damage up by 30.",
+        "Cooldown increased by 0.3 seconds Base Damage up by 30.",
         "Base Speed up by 50%."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "10"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -36565,19 +36607,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -36644,31 +36686,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -36758,31 +36800,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -36860,31 +36902,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "6.0 seconds"
+          "max": "6000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -36960,31 +37002,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "20",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2 seconds"
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -37072,25 +37114,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -37172,25 +37214,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -37280,25 +37322,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -37389,7 +37431,7 @@ window.VS_DATA = {
       "description": "Throws a flurry of close-range punches.",
       "level_ups": [
         "Throws a flurry of close-range punches.",
-        "Fires 2 more projectile.",
+        "Fires 2 more projectiles.",
         "Base Damage up by 10.",
         "Base Area up by 20%.",
         "Fires 1 more projectile. Cooldown reduced by 0.3 seconds.",
@@ -37400,19 +37442,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -37471,25 +37513,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         }
@@ -37591,7 +37633,7 @@ window.VS_DATA = {
       "name": "Super Candybox II Turbo",
       "icon": "assets/icons/weapons/super_candybox_ii_turbo.png?v=190d84d3",
       "sprite": "assets/icons/weapons/super_candybox_ii_turbo_sprite.png?v=8f296bb4",
-      "category": "Gift",
+      "category": "Evolution",
       "method": null,
       "description": "Gift of Candybox. Allows to choose among a selection of advanced weapons.",
       "level_ups": [
@@ -37618,37 +37660,37 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "May retaliate when losing health.",
       "level_ups": [
-        "\"May retaliate when losing health.\"",
+        "May retaliate when losing health.",
         "Passes through 1 more enemy. Base Speed up by 30%.",
-        "Fires 1 more projectiles. Cooldown reduced by 0.5 seconds.",
-        "Fires 1 more projectiles. Base Damage up by 10.",
+        "Fires 1 more projectile. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile. Base Damage up by 10.",
         "Passes through 2 more enemies. Base Speed up by 30%.",
-        "Fires 1 more projectiles. Cooldown reduced by 0.5 seconds.",
-        "Fires 1 more projectiles. Passes through 3 more enemies.",
-        "Fires 1 more projectiles. Base Damage up by 10."
+        "Fires 1 more projectile. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile. Passes through 3 more enemies.",
+        "Fires 1 more projectile. Base Damage up by 10."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.003",
+          "value": "+0.3%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "4"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -37730,25 +37772,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.003",
+          "value": "+0.3%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "4"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -37835,31 +37877,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "20"
         }
@@ -37942,9 +37984,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/horse_cartridge_sprite.png?v=6fcad98a",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Aims at an enemy in the faced direction. Stockpiles projectiles when enemies are out of range.",
+      "description": "Aims at an enemy opposite of the faced direction. Stockpiles projectiles when enemies are out of range.",
       "level_ups": [
-        "Aims at an enemy in the faced direction. Stockpiles projectiles when enemies are out of range."
+        "Aims at an enemy opposite of the faced direction. Stockpiles projectiles when enemies are out of range.",
+        "Base Area up by 10%. Passes through 3 more enemies.",
+        "Fires 1 more projectile. Base Damage up by 1.",
+        "Fires 1 more projectile. Base Damage up by 1.",
+        "Base Area up by 10%. Passes through 3 more enemies.",
+        "Fires 1 more projectile. Base Damage up by 1.",
+        "Base Damage up by 3.",
+        "Fires 2 more projectiles."
       ],
       "limit_break": [
         {
@@ -38044,22 +38093,22 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/gunastrophe_sprite.png?v=18f78d9f",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Ammo Appalate. Fires unorthodox projectiles at enemies in sight.",
+      "description": "Evolved Ammo Appalate. Fire unorthodox projectiles at enemies in sight.",
       "level_ups": [
-        "Evolved Ammo Appalate. Fires unorthodox projectiles at enemies in sight."
+        "Evolved Ammo Appalate. Fire unorthodox projectiles at enemies in sight."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -38156,19 +38205,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "20",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -38241,7 +38290,7 @@ window.VS_DATA = {
       "name": "Sole Solution",
       "icon": "assets/icons/weapons/sole_solution.png?v=a80fbafc",
       "sprite": "assets/icons/weapons/sole_solution_sprite.png?v=ee4d4867",
-      "category": "Gift",
+      "category": "Evolution",
       "method": null,
       "description": "Gift of Victory Sword. The more enemies are defeated, the stronger it grows.",
       "level_ups": [
@@ -38305,25 +38354,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "20",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2 seconds"
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -38402,25 +38451,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "20",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2 seconds"
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -38506,25 +38555,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         },
         {
-          "stat": "Crit Chance",
-          "value": "0.01",
+          "stat": "Critical Chance",
+          "value": "+1%",
           "rarity": "5",
           "max": "1"
         }
@@ -38580,19 +38629,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -38637,7 +38686,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/glass_fandango_sprite.png?v=0f30874c",
       "category": "Base",
       "method": "Evolution",
-      "description": "Stronger with movement, Orologions, and against frozen enemies",
+      "description": "Stronger with movement, Orologions, and against frozen enemies.",
       "level_ups": [
         "Stronger with movement, Orologions, and against frozen enemies.",
         "Base Area up by 10%. Base Damage up by 2.5.",
@@ -38651,19 +38700,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.003",
+          "value": "+0.3%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "4"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "30"
         }
@@ -38728,19 +38777,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.003",
+          "value": "+0.3%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "4"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "30"
         }
@@ -38858,51 +38907,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0.02",
+          "value": "+0.2%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "0.4",
+          "value": "+40%",
           "rarity": "5",
-          "max": "6.0 seconds;Might 0.01"
-        },
-        {
-          "stat": "Area",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "10"
-        },
-        {
-          "stat": "Speed",
-          "value": "0.1",
-          "rarity": "10",
-          "max": "5"
-        },
-        {
-          "stat": "Duration",
-          "value": "2",
-          "rarity": "5",
-          "max": "12.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "2",
-          "rarity": "1",
-          "max": "20"
+          "max": "6000"
         }
       ],
       "trans_conditions": "Six Evolutions",
@@ -38970,51 +38995,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0.02",
+          "value": "+0.2%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "0.4",
+          "value": "+40%",
           "rarity": "5",
-          "max": "6.0 seconds;Might 0.01"
-        },
-        {
-          "stat": "Area",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "10"
-        },
-        {
-          "stat": "Speed",
-          "value": "0.1",
-          "rarity": "10",
-          "max": "5"
-        },
-        {
-          "stat": "Duration",
-          "value": "2",
-          "rarity": "5",
-          "max": "12.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "2",
-          "rarity": "1",
-          "max": "20"
+          "max": "6000"
         }
       ],
       "trans_conditions": "Six Evolutions",
@@ -39082,51 +39083,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0.02",
+          "value": "+0.2%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "0.4",
+          "value": "+40%",
           "rarity": "5",
-          "max": "6.0 seconds;Might 0.01"
-        },
-        {
-          "stat": "Area",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "10"
-        },
-        {
-          "stat": "Speed",
-          "value": "0.1",
-          "rarity": "10",
-          "max": "5"
-        },
-        {
-          "stat": "Duration",
-          "value": "2",
-          "rarity": "5",
-          "max": "12.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "2",
-          "rarity": "1",
-          "max": "20"
+          "max": "6000"
         }
       ],
       "trans_conditions": "Six Evolutions",
@@ -39194,51 +39171,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0.02",
+          "value": "+0.2%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "0.4",
+          "value": "+40%",
           "rarity": "5",
-          "max": "6.0 seconds;Might 0.01"
-        },
-        {
-          "stat": "Area",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "10"
-        },
-        {
-          "stat": "Speed",
-          "value": "0.1",
-          "rarity": "10",
-          "max": "5"
-        },
-        {
-          "stat": "Duration",
-          "value": "2",
-          "rarity": "5",
-          "max": "12.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "2",
-          "rarity": "1",
-          "max": "20"
+          "max": "6000"
         }
       ],
       "trans_conditions": "Six Evolutions",
@@ -39306,51 +39259,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0.02",
+          "value": "+0.2%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "0.4",
+          "value": "+40%",
           "rarity": "5",
-          "max": "6.0 seconds;Might 0.01"
-        },
-        {
-          "stat": "Area",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "10"
-        },
-        {
-          "stat": "Speed",
-          "value": "0.1",
-          "rarity": "10",
-          "max": "5"
-        },
-        {
-          "stat": "Duration",
-          "value": "2",
-          "rarity": "5",
-          "max": "12.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "2",
-          "rarity": "1",
-          "max": "20"
+          "max": "6000"
         }
       ],
       "trans_conditions": "Six Evolutions",
@@ -39418,51 +39347,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0.02",
+          "value": "+0.2%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "0.4",
+          "value": "+40%",
           "rarity": "5",
-          "max": "6.0 seconds;Might 0.01"
-        },
-        {
-          "stat": "Area",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "10"
-        },
-        {
-          "stat": "Speed",
-          "value": "0.1",
-          "rarity": "10",
-          "max": "5"
-        },
-        {
-          "stat": "Duration",
-          "value": "2",
-          "rarity": "5",
-          "max": "12.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "2",
-          "rarity": "1",
-          "max": "20"
+          "max": "6000"
         }
       ],
       "trans_conditions": "Six Evolutions",
@@ -39525,31 +39430,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "5"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -39609,43 +39514,43 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Duration affects Amount. Can deal critical damage.",
       "level_ups": [
-        "Duration affects amount. Can deal critical damage.",
+        "Duration affects Amount. Can deal critical damage.",
         "Base Area up by 50%.",
         "Fires 1 more projectile. Cooldown reduced by 0.5 seconds.",
         "Base Damage up by 10.",
         "Base Area up by 50%. Cooldown reduced by 0.5 seconds.",
         "Fires 1 more projectile.",
-        "Cooldown reduced by 0.5 seconds. Base damage up by 10.",
-        "Base damage up by 30."
+        "Cooldown reduced by 0.5 seconds. Base Damage up by 10.",
+        "Base Damage up by 30."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.003",
+          "value": "+0.3%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "4"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10.0 seconds"
+          "max": "10000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Critical Chance",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "5",
           "max": "1"
         }
@@ -39749,7 +39654,14 @@ window.VS_DATA = {
       "method": "Arcana",
       "description": "Duration affects Amount. Can deal critical damage.",
       "level_ups": [
-        "Duration affects Amount. Can deal critical damage."
+        "Duration affects Amount. Can deal critical damage.",
+        "Base Area up by 50%.",
+        "Fires 1 more projectile. Cooldown reduced by 0.5 seconds.",
+        "Base Damage up by 10.",
+        "Base Area up by 50%. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile.",
+        "Cooldown reduced by 0.5 seconds. Base Damage up by 10.",
+        "Base Damage up by 30."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -39835,31 +39747,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.003",
+          "value": "+0.3%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "4"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10.0 seconds"
+          "max": "10000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Crit Chance",
-          "value": "0.01",
+          "stat": "Critical Chance",
+          "value": "+1%",
           "rarity": "5",
           "max": "1"
         }
@@ -39975,31 +39887,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0.01",
+          "value": "+0.1%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "1",
-          "rarity": "1",
-          "max": "6.0 seconds"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "6000"
+        },
+        {
           "stat": "Chance",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "1",
           "max": "1"
         }
@@ -40047,38 +39959,38 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/embrace_of_gaea_sprite.png?v=2cc33fb1",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Gaze of Gaea. Damage is increased while invulnerable. Retaliates",
+      "description": "Evolved Gaze of Gaea. Damage is increased while invulnerable. Retaliates.",
       "level_ups": [
-        "Evolved Gaze of Gaea. Damage is increased while invulnerable. Retaliates"
+        "Evolved Gaze of Gaea. Damage is increased while invulnerable. Retaliates."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0.01",
+          "value": "+0.1%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "10",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "1",
-          "rarity": "1",
-          "max": "6.0 seconds"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "6000"
+        },
+        {
           "stat": "Chance",
-          "value": "0.01",
+          "value": "+1%",
           "rarity": "1",
           "max": "1"
         }
@@ -40139,7 +40051,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Deals fixed damage based on Weapon Level.",
       "level_ups": [
-        "\"Deals fixed damage based on Weapon Level.\"",
+        "Deals fixed damage based on Weapon Level.",
         "Fires 1 more projectile.",
         "Base Area up by 10%.",
         "Cooldown reduced by 0.2 seconds. Base Speed up by 20%.",
@@ -40151,21 +40063,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "Max Required",
@@ -40238,21 +40150,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "Max Required",
@@ -40320,11 +40232,32 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/descent_into_misery_sprite.png?v=814f8f18",
       "category": "Base",
       "method": "Union",
-      "description": "Cursed Item. Amount affects Damage. Critical hits or changing movement direction ensure extra attacks.",
+      "description": "Cursed item. Amount affects Damage. Critical hits or changing movement direction ensure extra attacks.",
       "level_ups": [
-        "Cursed Item. Amount affects Damage. Critical hits or changing movement direction ensure extra attacks."
+        "Cursed item. Amount affects Damage. Critical hits or changing movement direction ensure extra attacks.",
+        "Base Damage up by 10. Max Health is reduced by 5%.",
+        "Max Health is reduced by 6%. Adds 1 attack to combo.",
+        "Cooldown reduced by 1 seconds. Max Health is reduced by 7%.",
+        "Critical chance increases by 5%. Adds 1 attack to combo.",
+        "Base Damage up by 10. Max Health is reduced by 8%.",
+        "Max Health is reduced by 9%. Adds 1 attack to combo.",
+        "Cooldown reduced by 1 seconds. Max Health is reduced by 10%.",
+        "Adds 1 attack to combo."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "200",
+          "max": ""
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Shimmering Sands",
       "requirements": [
@@ -40380,7 +40313,20 @@ window.VS_DATA = {
       "level_ups": [
         "Union of Kyra-Stones and Descent Into Misery. Quicksand drags enemies down to hell."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "200",
+          "max": ""
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -40424,21 +40370,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.003",
+          "value": "+0.3%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "4"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "30"
+          "max": "10"
         }
       ],
       "trans_conditions": "Max Required",
@@ -40479,28 +40425,28 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/photonstorm_sprite.png?v=cabbe6ee",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Phas3r. Fires 2 to 5 times more projectiles depending on Luck.",
+      "description": "Evolved Phas3r. Multiplies number of projectiles by up to 5, depending on Luck.",
       "level_ups": [
-        "Evolved Phas3r. Fires 2 to 5 times more projectiles depending on Luck."
+        "Evolved Phas3r. Multiplies number of projectiles by up to 5, depending on Luck."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.003",
+          "value": "+0.3%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.02",
+          "value": "+2%",
           "rarity": "10",
           "max": "4"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "30"
+          "max": "10"
         }
       ],
       "trans_conditions": "",
@@ -40580,31 +40526,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
-          "max": "3"
+          "max": "2"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -40655,31 +40601,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
-          "max": "3"
+          "max": "2"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -40723,7 +40669,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Defeated enemies might drop hearts.",
       "level_ups": [
-        "\"Defeated enemies might drop hearts.\"",
+        "Defeated enemies might drop hearts.",
         "Fires 2 more projectiles.",
         "Base Damage up by 5. Base Speed up by 10%.",
         "Effect lasts 0.3 seconds longer. Base Damage up by 5.",
@@ -40735,31 +40681,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -40856,31 +40802,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -40960,31 +40906,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -41057,7 +41003,7 @@ window.VS_DATA = {
       "method": "Union",
       "description": "Actually it's just 8. Damage affected by the difference between Curse and Luck.",
       "level_ups": [
-        "\"Actually it's just 8. Damages nearby enemies.\"",
+        "Actually it's just 8. Damage affected by the difference between Curse and Luck.",
         "Base Damage up by 4.",
         "Cooldown reduced by 0.1 seconds. Base Damage up by 4.",
         "Base Damage up by 4.",
@@ -41069,13 +41015,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         }
@@ -41133,9 +41079,35 @@ window.VS_DATA = {
       "method": "Union",
       "description": "Actually it's just 16. Damage affected by the difference between Curse and Luck.",
       "level_ups": [
-        "Actually it's just 16. Damage affected by the difference between Curse and Luck."
+        "Actually it's just 16. Damage affected by the difference between Curse and Luck.",
+        "Base Damage up by 4.",
+        "Effect lasts 0.5 seconds longer.",
+        "Base Area up by 20%.",
+        "Base Damage up by 4.",
+        "Effect lasts 0.5 seconds longer.",
+        "Base Area up by 20%.",
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Road to Heaven",
       "requirements": [
@@ -41186,11 +41158,25 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/road_to_heaven_sprite.png?v=5ef92cc7",
       "category": "Union",
       "method": null,
-      "description": "Union of 108 Bocce and 108 Responsive Prayers. Activate 108 times to glimpse enlightenment",
+      "description": "Union of 108 Bocce and 108 Responsive Prayers. Activate 108 times to glimpse enlightenment.",
       "level_ups": [
-        "Union of 108 Bocce and 108 Responsive Prayers. Activate 108 times to glimpse enlightenment"
+        "Union of 108 Bocce and 108 Responsive Prayers. Activate 108 times to glimpse enlightenment.",
+        "Chance to get lucky up by 10%. Curse is reduced by 10%.",
+        "Chance to get lucky up by 10%. Curse is reduced by 10%.",
+        "Chance to get lucky up by 10%. Curse is reduced by 10%.",
+        "Chance to get lucky up by 10%. Curse is reduced by 10%.",
+        "Cooldown reduced by 10 seconds.",
+        "Chance to get lucky up by 20%. Curse is reduced by 20%.",
+        "Chance to get lucky up by 30%. Curse is reduced by 30%."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -41242,22 +41228,22 @@ window.VS_DATA = {
         "Generates 4 explosions. Amount and Duration affect damage instead.",
         "Base Area up by 100%.",
         "Base Area up by 50%.",
-        "Base Area up by 50%. Cooldown increased by 0.5 seconds.",
+        "Base Area up by 50%. Cooldown increased by 0.5 seconds",
         "Base Area up by 50%.",
         "Base Area up by 50%.",
-        "Base Area up by 50%. Cooldown increased by 0.5 seconds.",
+        "Base Area up by 50%. Cooldown increased by 0.5 seconds",
         "Base Area up by 50%."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         }
@@ -41317,13 +41303,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         }
@@ -41376,7 +41362,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Generates damaging zones above the character.",
       "level_ups": [
-        "\"Generates damaging zones above the character.\"",
+        "Generates damaging zones above the character.",
         "Fires 1 more projectile.",
         "Effect lasts 0.3 seconds longer.",
         "Base Damage up by 5.",
@@ -41388,25 +41374,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "5"
         }
@@ -41457,32 +41443,32 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/echo_night_sprite.png?v=ff5cdd2c",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Summon Night. Generates damaging zones below the character.",
+      "description": "Evolved Summon Night. Also generates damaging zones below the character.",
       "level_ups": [
-        "Evolved Summon Night. Generates damaging zones below the character."
+        "Evolved Summon Night. Also generates damaging zones below the character."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "5"
         }
@@ -41535,7 +41521,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Generates freezing static projectiles with a chance to explode.",
       "level_ups": [
-        "\"Generates freezing mines with a chance to explode.\"",
+        "Generates freezing static projectiles with a chance to explode.",
         "Effect lasts 1 seconds longer.",
         "Effect lasts 1 seconds longer. Base Damage up by 10.",
         "10% chance to explode.",
@@ -41547,25 +41533,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -41639,31 +41625,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -41732,7 +41718,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Fires lingering projectiles.",
       "level_ups": [
-        "\"Fires lingering projectiles.\"",
+        "Fires lingering projectiles.",
         "Fires 1 more projectile. Base Area up by 10%.",
         "Cooldown reduced by 0.2 seconds. Base Damage up by 2.5.",
         "Fires 1 more projectile. Base Area up by 10%.",
@@ -41744,31 +41730,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
-          "rarity": "10",
-          "max": "9.0 seconds"
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -41840,31 +41826,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
-          "rarity": "10",
-          "max": "9.0 seconds"
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -41928,8 +41914,34 @@ window.VS_DATA = {
       "category": "Base",
       "method": "Union",
       "description": "Generates a damaging zone that slightly increases Might.",
-      "level_ups": [],
-      "limit_break": [],
+      "level_ups": [
+        "Generates a damaging zone that slightly increases Might.",
+        "Base Damage up by 5.",
+        "Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.5 seconds longer.",
+        "Cooldown reduced by 0.5 seconds.",
+        "Base Damage up by 5."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "1",
+          "max": "2"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "LunarFlight",
       "requirements": [
@@ -41975,9 +41987,35 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/lunarsight_sprite.png?v=bb346649",
       "category": "Base",
       "method": "Union",
-      "description": "Generates damaging zones that occaisonally follow the character.",
-      "level_ups": [],
-      "limit_break": [],
+      "description": "Generates damaging zones that occasionally follow the character.",
+      "level_ups": [
+        "Generates damaging zones that occasionally follow the character.",
+        "Base Damage up by 5.",
+        "Effect lasts 1 seconds longer.",
+        "Base Damage up by 5.",
+        "Effect lasts 1 seconds longer.",
+        "Base Damage up by 10."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "1",
+          "max": "2"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "LunarFlight",
       "requirements": [
@@ -42024,8 +42062,34 @@ window.VS_DATA = {
       "category": "Base",
       "method": "Union",
       "description": "Has a chance to slow down enemies hit.",
-      "level_ups": [],
-      "limit_break": [],
+      "level_ups": [
+        "Has a chance to slow down enemies hit.",
+        "Base Damage up by 5.",
+        "Effect lasts 0.5 seconds longer.",
+        "Base Damage up by 10.",
+        "Effect lasts 0.5 seconds longer.",
+        "Base Damage up by 10."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "1",
+          "max": "2"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "LunarFlight",
       "requirements": [
@@ -42072,8 +42136,17 @@ window.VS_DATA = {
       "category": "Union",
       "method": null,
       "description": "Union of LunarMight, LunarSight, and LunarBight. Become one with the lunar glyphs.",
-      "level_ups": [],
-      "limit_break": [],
+      "level_ups": [
+        "Union of LunarMight, LunarSight, and LunarBight. Become one with the lunar glyphs."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -42130,19 +42203,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "20",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -42235,25 +42308,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "20",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         },
         {
-          "stat": "Crit Chance",
-          "value": "0.025",
+          "stat": "Critical Chance",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -42351,9 +42424,35 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Damaging needles pin the nearest enemy in place.",
       "level_ups": [
-        "Damaging needles pin the nearest enemy in place."
+        "Damaging needles pin the nearest enemy in place.",
+        "Fires 1 more projectile.",
+        "Cooldown reduced by 0.3 seconds.",
+        "Fires 1 more projectile. Base Area up by 15%.",
+        "Effect lasts 0.5 seconds longer. Base Damage up by 1.5.",
+        "Fires 1 more projectile.",
+        "Base Area up by 15%. Cooldown reduced by 0.3 seconds.",
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Cardinal Rain",
       "requirements": [
@@ -42418,7 +42517,26 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Scarlet Needle. Endless rain can hit in any location."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -42479,9 +42597,41 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Can deal critical hits.",
       "level_ups": [
-        "Can deal critical hits."
+        "Can deal critical hits.",
+        "Cooldown reduced by 0.3 seconds. Base Speed up by 10%.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 10.",
+        "Base Speed up by 10%. Critical chance increases by 2.5%.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 10. Base Speed up by 10%.",
+        "Base Damage up by 10."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Bloodlust",
       "requirements": [
@@ -42538,7 +42688,32 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Ashella. Critical damage affected by Amount."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -42598,9 +42773,23 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Erases enemies in the faced direction.",
       "level_ups": [
-        "Erases enemies in the faced direction."
+        "Erases enemies in the faced direction.",
+        "Cooldown reduced by 0.5 seconds.",
+        "Base Area up by 20%.",
+        "Cooldown reduced by 0.5 seconds.",
+        "Base Area up by 20%.",
+        "Cooldown reduced by 0.5 seconds.",
+        "Base Area up by 20%.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Dust to Dust",
       "requirements": [
@@ -42651,7 +42840,14 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Incineration. Infernal ashes blow back, erasing enemies."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -42698,9 +42894,29 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Unleash screams with high knockback. Retaliates.",
       "level_ups": [
-        "Unleash screams with high knockback. Retaliates."
+        "Unleash screams with high knockback. Retaliates.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 5.",
+        "Base Area up by 20%.",
+        "Base Area up by 20%. Base Damage up by 5.",
+        "Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Forbidden Siren",
       "requirements": [
@@ -42746,7 +42962,20 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Screams from the Void. Pulls and defangs enemies."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -42786,11 +43015,43 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/blacken_firmament_sprite.png?v=c22a7794",
       "category": "Base",
       "method": "Evolution",
-      "description": "Erases a random enemy, occaisonally leaving a damaging tear in reality.",
+      "description": "Erases a random enemy, occasionally leaving a damaging tear in reality.",
       "level_ups": [
-        "Erases a random enemy, occaisonally leaving a damaging tear in reality."
+        "Erases a random enemy, occasionally leaving a damaging tear in reality.",
+        "Fires 1 more projectile. Base Area up by 10%.",
+        "Effect lasts 0.5 seconds longer. Base Damage up by 10.",
+        "Fires 1 more projectile. Base Area up by 10%.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Fires 1 more projectile. Base Area up by 10%.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 5.",
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "5"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Damnation",
       "requirements": [
@@ -42856,7 +43117,32 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Blacken Firmament. Draws enemies to ruin."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "5"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -42918,9 +43204,27 @@ window.VS_DATA = {
       "method": "Union",
       "description": "Strikes at the furthest enemy. Damage further multiplied by Might.",
       "level_ups": [
-        "Strikes at the furthest enemy. Damage further multiplied by Might."
+        "Strikes at the furthest enemy. Damage further multiplied by Might.",
+        "Fires 1 more projectile. Base Damage up by 4.",
+        "Fires 1 more projectile.",
+        "Fires 1 more projectile. Base Damage up by 4.",
+        "Fires 1 more projectile.",
+        "Fires 1 more projectile. Base Damage up by 4."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "FireStall",
       "requirements": [
@@ -42964,9 +43268,33 @@ window.VS_DATA = {
       "method": "Union",
       "description": "Generates an expanding damaging zone. Damage multiplied by Area.",
       "level_ups": [
-        "Generates an expanding zone. Damage multiplied by Area."
+        "Generates an expanding damaging zone. Damage multiplied by Area.",
+        "Base Damage up by 5. Base Speed up by 20%.",
+        "Base Area up by 25%. Effect lasts 0.5 seconds longer.",
+        "Cooldown reduced by 0.5 seconds. Base Damage up by 10. Base Speed up by 20%.",
+        "Base Area up by 25%. Effect lasts 0.5 seconds longer.",
+        "Cooldown reduced by 0.5 seconds. Base Damage up by 10. Base Speed up by 20%."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "FireStall",
       "requirements": [
@@ -43012,9 +43340,33 @@ window.VS_DATA = {
       "method": "Union",
       "description": "Generates a directional damaging zone. Greatly affected by Amount.",
       "level_ups": [
-        "Generates a directional damaging zone. Greatly affected by Amount."
+        "Generates a directional damaging zone. Greatly affected by Amount.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 5.",
+        "Fires 2 more projectiles.",
+        "Base Damage up by 5.",
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "FireStall",
       "requirements": [
@@ -43057,11 +43409,30 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/firestall_sprite.png?v=d9f4d1e9",
       "category": "Union",
       "method": null,
-      "description": "Union of FireFall, FireWall, and FireBall. Grows stronger after every singularity.",
+      "description": "Union of Firefall, FireWall, and Fireball. Grows stronger after every singularity.",
       "level_ups": [
-        "Union of FireFall, FireWall, and FireBall. Grows stronger after every singularity."
+        "Union of Firefall, FireWall, and Fireball. Grows stronger after every singularity."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "9000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -43113,7 +43484,7 @@ window.VS_DATA = {
       "method": "Union",
       "description": "Strikes at nearby enemies. Damage multiplied by Speed.",
       "level_ups": [
-        "\"Strikes at nearby enemies. Damage multiplied by Speed.\"",
+        "Strikes at nearby enemies. Damage multiplied by Speed.",
         "Fires 1 more projectile.",
         "Fires 1 more projectile. Base Damage up by 1.",
         "Fires 1 more projectile.",
@@ -43123,13 +43494,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -43182,31 +43553,31 @@ window.VS_DATA = {
       "method": "Union",
       "description": "Generates an expanding damaging zone. Damage multiplied by Area.",
       "level_ups": [
-        "\"Generates an expanding damaging zone. Damage multiplied by Area.\"",
+        "Generates an expanding damaging zone. Damage multiplied by Area.",
         "Base Area up by 20%. Base Damage up by 5.",
-        "Base Area up by 20%. Effect lasts 0.3 seconds longer.",
-        "Base Area up by 20%. Base Damage up by 5.",
-        "Base Area up by 20%. Effect lasts 0.3 seconds longer.",
-        "Base Area up by 20%. Base Damage up by 5."
+        "Base Area up by 40%. Effect lasts 0.5 seconds longer.",
+        "Base Damage up by 5. Base Speed up by 25%.",
+        "Base Area up by 40%. Effect lasts 0.5 seconds longer.",
+        "Base Damage up by 5. Base Speed up by 25%."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2.0 seconds"
+          "max": "2000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -43258,7 +43629,7 @@ window.VS_DATA = {
       "method": "Union",
       "description": "Strikes at the nearest enemy. Damage further multiplied by Might.",
       "level_ups": [
-        "\"Stikes at the nearest enemy. Damage further multiplied by Might.\"",
+        "Strikes at the nearest enemy. Damage further multiplied by Might.",
         "Cooldown reduced by 0.3 seconds.",
         "Base Damage up by 40.",
         "Cooldown reduced by 0.3 seconds.",
@@ -43268,15 +43639,15 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
-          "rarity": "10",
+          "value": "+0.5%",
+          "rarity": "20",
           "max": ""
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
+          "stat": "Amount",
+          "value": "+1",
           "rarity": "1",
-          "max": "2.0 seconds"
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Required",
@@ -43332,25 +43703,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2.0 seconds"
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -43403,7 +43774,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Attacks nearby enemies. Retaliates.",
       "level_ups": [
-        "\"Attacks nearby enemies. Retaliates.\"",
+        "Attacks nearby enemies. Retaliates.",
         "Fires 1 more projectile.",
         "Base Damage up by 5.",
         "Base Area up by 10%. Base Damage up by 5.",
@@ -43415,19 +43786,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -43505,25 +43876,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2.0 seconds"
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -43603,7 +43974,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Can deal critical damage. Amount affects damage instead.",
       "level_ups": [
-        "\"Can deal critical damage. Amount affects damage instead\"",
+        "Can deal critical damage. Amount affects damage instead.",
         "Cooldown reduced by 0.5 seconds. Base Speed up by 25%.",
         "Passes through 7 more enemies. Base Damage up by 10.",
         "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
@@ -43615,31 +43986,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         },
         {
-          "stat": "Crit Chance",
-          "value": "0.025",
+          "stat": "Critical Chance",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -43716,31 +44087,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         },
         {
-          "stat": "Crit Chance",
-          "value": "0.025",
+          "stat": "Critical Chance",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -43832,33 +44203,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Crit Chance",
-          "value": "0.025",
-          "rarity": "5",
-          "max": "1"
         }
       ],
       "trans_conditions": "Max Required",
@@ -43944,25 +44309,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "2.0 seconds"
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -44057,25 +44422,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         },
         {
           "stat": "Chance",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "1"
         }
@@ -44142,9 +44507,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/silver_sliver_sprite.png?v=0dc66bd4",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Counterpart to Shadow Servant and Ophion from Arcana I - Gemini",
+      "description": "Counterpart to Shadow Servant and Ophion from Arcana I - Gemini.",
       "level_ups": [
-        "Counterpart to Shadow Servant and Ophion from Arcana I - Gemini"
+        "Counterpart to Shadow Servant and Ophion from Arcana I - Gemini.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 10.",
+        "Base Damage up by 10.",
+        "Base Area up by 50%.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 10.",
+        "Base Damage up by 10."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -44204,25 +44576,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         },
         {
           "stat": "Chance",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "1",
           "max": "1"
         }
@@ -44308,31 +44680,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Duration",
-          "value": "1",
-          "rarity": "10",
-          "max": "2.0 seconds"
+          "value": "+100%",
+          "rarity": "1",
+          "max": "2000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -44408,9 +44780,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/party_pooper_sprite.png?v=7942646f",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Counterpart to Party Popper from Arcana I - Gemini",
+      "description": "Counterpart to Party Popper from Arcana I - Gemini.",
       "level_ups": [
-        "Counterpart to Party Popper from Arcana I - Gemini"
+        "Counterpart to Party Popper from Arcana I - Gemini.",
+        "Effect lasts 0.5 seconds longer.",
+        "Base Speed up by 20%.",
+        "Base Damage up by 10.",
+        "Effect lasts 0.5 seconds longer.",
+        "Base Speed up by 20%.",
+        "Base Damage up by 10.",
+        "Effect lasts 1 seconds longer."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -44477,10 +44856,10 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Damages enemies and pushes them away.",
       "level_ups": [
-        "\"Damages enemies and pushes them away.\"",
+        "Damages enemies and pushes them away.",
         "Base Damage up by 5.",
         "Knockback factor increased by 10.",
-        "Base damage up by 10.",
+        "Base Damage up by 10.",
         "Knockback factor increased by 10.",
         "Base Damage up by 10.",
         "Knockback factor increased by 10.",
@@ -44489,33 +44868,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "10"
         }
       ],
       "trans_conditions": "Max Required",
@@ -44564,33 +44937,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "10"
         }
       ],
       "trans_conditions": "",
@@ -44630,9 +44997,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/lucky_swipe_sprite.png?v=08d18282",
       "category": "Base",
       "method": "Evolution",
-      "description": "The amount of Luck is affected by Amount and by low Luck.",
+      "description": "The amount of attacks is affected by Amount and by low Luck.",
       "level_ups": [
-        "\"The amount of attacks is affected by Amount and by low luck.\"",
+        "The amount of attacks is affected by Amount and by low Luck.",
         "Base Area up by 25%.",
         "Base Damage up by 5. Base Speed up by 10%.",
         "Fires 1 more projectile. Base Damage up by 5.",
@@ -44644,33 +45011,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "10"
         }
       ],
       "trans_conditions": "Max Required",
@@ -44729,33 +45090,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "10"
         }
       ],
       "trans_conditions": "",
@@ -44809,7 +45164,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Restores HP based on Amount and Recovery.",
       "level_ups": [
-        "\"Restores HP based on Amount and Recovery.\"",
+        "Restores HP based on Amount and Recovery.",
         "Fires 1 more projectile. Cooldown reduced by 2 seconds.",
         "Cooldown reduced by 2 seconds.",
         "Fires 1 more projectile. Cooldown reduced by 2 seconds.",
@@ -44821,13 +45176,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -44895,13 +45250,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -44983,7 +45338,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Destroys or heavily damages enemies. Amount affects how many times it can trigger.",
       "level_ups": [
-        "\"Destroys or heavily damages enemies. Amount affects how many times it can trigger.\"",
+        "Destroys or heavily damages enemies. Amount affects how many times it can trigger.",
         "Vent uses increased by 1.",
         "Base Area up by 50%.",
         "Vent uses increased by 2.",
@@ -44995,27 +45350,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
-          "stat": "Amount",
-          "value": "1",
+          "stat": "Duration",
+          "value": "+100%",
           "rarity": "1",
-          "max": "20"
+          "max": "9000"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
+          "stat": "Amount",
+          "value": "+1",
           "rarity": "1",
-          "max": "9 seconds"
+          "max": "20"
         }
       ],
       "trans_conditions": "Max Required",
@@ -45064,27 +45419,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
-          "stat": "Amount",
-          "value": "1",
+          "stat": "Duration",
+          "value": "+100%",
           "rarity": "1",
-          "max": "20"
+          "max": "9000"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
+          "stat": "Amount",
+          "value": "+1",
           "rarity": "1",
-          "max": "9 seconds"
+          "max": "20"
         }
       ],
       "trans_conditions": "",
@@ -45134,43 +45489,43 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Generates projectile spawning zones that follow the player.",
       "level_ups": [
-        "\"Generates projectile spawning zones that follow the player.\"",
-        "Effects last 0.5 seconds longer. Passes through 2 more enemies.",
+        "Generates projectile spawning zones that follow the player.",
+        "Effect lasts 0.5 seconds longer. Passes through 2 more enemies.",
         "Base Damage up by 2. Base Speed up by 30%.",
-        "Effects last 0.5 seconds longer. Passes through 2 more enemies.",
+        "Effect lasts 0.5 seconds longer. Passes through 2 more enemies.",
         "Base Damage up by 2. Base Speed up by 30%.",
-        "Effects last 0.5 seconds longer. Passes through 2 more enemies.",
+        "Effect lasts 0.5 seconds longer. Passes through 2 more enemies.",
         "Fires 5 more projectiles. Base Damage up by 2.",
         "Fires 5 more projectiles. Passes through 2 more enemies."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -45221,33 +45576,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "10"
         }
       ],
       "trans_conditions": "",
@@ -45289,7 +45638,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Strikes enemies in front of you. Damage multiplied by Recovery.",
       "level_ups": [
-        "\"Licks enemies in front of you. Damage multiplied by Recovery.\"",
+        "Strikes enemies in front of you. Damage multiplied by Recovery.",
         "Fires 1 more projectile. Base Area up by 20%.",
         "Base Damage up by 10.",
         "Fires 1 more projectile. Base Area up by 20%.",
@@ -45301,25 +45650,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -45383,7 +45732,14 @@ window.VS_DATA = {
       "method": "Arcana",
       "description": "Strikes enemies behind you. Damage multiplied by Recovery.",
       "level_ups": [
-        "Strikes enemies behind you. Damage multiplied by Recovery."
+        "Strikes enemies behind you. Damage multiplied by Recovery.",
+        "Fires 1 more projectile. Base Area up by 20%.",
+        "Base Damage up by 10.",
+        "Fires 1 more projectile. Base Area up by 20%.",
+        "Base Damage up by 10.",
+        "Fires 1 more projectile. Base Area up by 20%.",
+        "Base Damage up by 10.",
+        "Base Area up by 20%."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -45448,25 +45804,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -45540,7 +45896,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Generates zones that explode when touched by a player. Amount affects the number of explosion clusters.",
       "level_ups": [
-        "\"Generates zones that explode when touched by a player. Amount affects the number of explosion clusters.\"",
+        "Generates zones that explode when touched by a player. Amount affects the number of explosion clusters.",
         "Fires 1 more projectile. Base Area up by 30%.",
         "Fires 1 more projectile.",
         "Fires 1 more projectile. Base Area up by 30%.",
@@ -45552,25 +45908,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -45634,25 +45990,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -45709,41 +46065,41 @@ window.VS_DATA = {
       "level_ups": [
         "Throws cute bouncing projectiles with random properties.",
         "Base Area up by 10%. Effect lasts 0.4 seconds longer.",
-        "Fires 1 more projectiles. Base Damage up by 5.",
+        "Fires 1 more projectile. Base Damage up by 5.",
         "Base Area up by 10%. Effect lasts 0.4 seconds longer.",
-        "Fires 1 more projectiles. Base Damage up by 5.",
+        "Fires 1 more projectile. Base Damage up by 5.",
         "Base Area up by 10%. Effect lasts 0.4 seconds longer.",
-        "Fires 1 more projectiles. Base Damage up by 5.",
+        "Fires 1 more projectile. Base Damage up by 5.",
         "Base Speed up by 50%."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "9.0 seconds"
+          "max": "9000"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "20"
         }
@@ -45829,25 +46185,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "5"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
-          "stat": "Area",
-          "value": "0.025",
-          "rarity": "10",
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -45917,31 +46279,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -46032,32 +46394,32 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
-          "stat": "Area",
-          "value": "0.025",
-          "rarity": "10",
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "10"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
           "max": "10"
         }
       ],
@@ -46127,31 +46489,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -46243,32 +46605,32 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
-          "stat": "Area",
-          "value": "0.025",
-          "rarity": "10",
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "10"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
           "max": "10"
         }
       ],
@@ -46345,31 +46707,31 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -46461,25 +46823,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -46555,25 +46917,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -46642,10 +47004,10 @@ window.VS_DATA = {
       "description": "Fires spinning projectiles at the nearest enemy.",
       "level_ups": [
         "Fires spinning projectiles at the nearest enemy.",
-        "Fires 1 more projectiles.",
-        "Base Speed up by 30%",
+        "Fires 1 more projectile.",
+        "Base Speed up by 30%.",
         "Base Damage up by 10.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Speed up by 30%.",
         "Base Damage up by 10.",
         "Base Speed up by 40%."
@@ -46653,25 +47015,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "2"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "2"
+        },
+        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -46733,40 +47095,40 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/fire-l3gs_sprite.png?v=cc1dac31",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Firearm. Fires again when destroying a light source or destructible item.",
+      "description": "Evolved Fire Arm. Fires again when destroying a light source or destructible item.",
       "level_ups": [
-        "Evolved Firearm. Fires again when destroying a light source or destructible item."
+        "Evolved Fire Arm. Fires again when destroying a light source or destructible item."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         }
       ],
       "trans_conditions": "",
@@ -46820,41 +47182,41 @@ window.VS_DATA = {
       "level_ups": [
         "Fires growing projectiles in the faced direction.",
         "Base Area up by 50%. Passes through 1 more enemy.",
-        "Fires 1 more projectile. Effect lasts 4 seconds longer.",
+        "Fires 1 more projectile. Effect lasts 0.4 seconds longer.",
         "Base Area up by 50%. Base Damage up by 5.",
         "Cooldown reduced by 0.5 seconds. Passes through 1 more enemy.",
-        "Fires 1 more projectile. Effect lasts 4 seconds longer.",
+        "Fires 1 more projectile. Effect lasts 0.4 seconds longer.",
         "Base Area up by 50%. Base Damage up by 5.",
-        "Effect lasts 4 seconds longer. Cooldown reduced by 0.5 seconds."
+        "Effect lasts 0.4 seconds longer. Cooldown reduced by 0.5 seconds."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "2"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "2"
+        },
+        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
         }
@@ -46934,25 +47296,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -47029,36 +47391,36 @@ window.VS_DATA = {
       "description": "Fires exploding projectiles that home in on enemies.",
       "level_ups": [
         "Fires exploding projectiles that home in on enemies.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Cooldown reduced by 0.2 seconds.",
         "Passes through 1 more enemy.",
         "Base Damage up by 10.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Passes through 1 more enemy.",
         "Base Damage up by 10."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "2"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "2"
+        },
+        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -47126,25 +47488,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -47208,41 +47570,41 @@ window.VS_DATA = {
         "Cooldown reduced by 0.5 seconds. Base Damage up by 10.",
         "Fires 1 more projectile. Base Speed up by 40%.",
         "Base Area up by 30%. Base Damage up by 10.",
-        "Fires 1 more projectile. Effect lasts 5 seconds longer.",
+        "Fires 1 more projectile. Effect lasts 0.5 seconds longer.",
         "Cooldown reduced by 0.5 seconds. Base Damage up by 10.",
-        "Fires 1 more projectile. Effect lasts 5 seconds longer.",
-        "Effect lasts 10 seconds longer. Base Speed up by 20%."
+        "Fires 1 more projectile. Effect lasts 0.5 seconds longer.",
+        "Effect lasts 1 seconds longer. Base Speed up by 20%."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "2"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "2"
+        },
+        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -47301,33 +47663,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         }
       ],
       "trans_conditions": "",
@@ -47383,7 +47745,7 @@ window.VS_DATA = {
       "description": "Fires homing projectiles that spin in place when they hit.",
       "level_ups": [
         "Fires homing projectiles that spin in place when they hit.",
-        "Baase Damage up by 10.",
+        "Base Damage up by 10.",
         "Effect lasts 0.1 seconds longer. Base Speed up by 25%.",
         "Fires 1 more projectile. Cooldown reduced by 0.1 seconds.",
         "Base Damage up by 10.",
@@ -47394,39 +47756,39 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "2"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "2"
+        },
+        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -47483,33 +47845,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         }
       ],
       "trans_conditions": "",
@@ -47562,9 +47924,9 @@ window.VS_DATA = {
       "level_ups": [
         "Has a small chance to freeze enemies.",
         "Fires 1 more projectile.",
-        "Base Damage up by 5.",
+        "Base Damage up by 5. Critical chance increases by 2.5%.",
         "Cooldown reduced by 0.5 seconds.",
-        "Base Damage up by 5.",
+        "Base Damage up by 5. Critical chance increases by 2.5%.",
         "Base Area up by 20%. Base Speed up by 20%.",
         "Cooldown reduced by 0.5 seconds.",
         "Base Damage up by 10."
@@ -47572,25 +47934,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "2"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "2"
+        },
+        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -47659,7 +48021,14 @@ window.VS_DATA = {
       "method": "Arcana",
       "description": "Has a small chance to freeze enemies.",
       "level_ups": [
-        "Has a small chance to freeze enemies."
+        "Has a small chance to freeze enemies.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 5. Critical chance increases by 2.5%.",
+        "Cooldown reduced by 0.5 seconds.",
+        "Base Damage up by 5. Critical chance increases by 2.5%.",
+        "Base Area up by 20%. Base Speed up by 20%.",
+        "Cooldown reduced by 0.5 seconds.",
+        "Base Damage up by 10."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -47729,33 +48098,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "3.0 seconds"
+          "max": "3000"
         }
       ],
       "trans_conditions": "",
@@ -47836,25 +48205,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "2"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "2"
+        },
+        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -47915,25 +48284,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.5%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "10",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "2"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -47990,21 +48359,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -48073,28 +48442,28 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/vampire_killer_sprite.png?v=f104d9d0",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Alchemy Whip. Every 3rd activation fires additional projectiles. Intense sunlught incinerates boss enemies.",
+      "description": "Evolved Alchemy Whip. Every 3rd activation fires additional projectiles. Intense sunlight incinerates boss enemies.",
       "level_ups": [
-        "Evolved Alchemy Whip. Every 3rd activation fires additional projectiles. Intense sunlught incinerates boss enemies."
+        "Evolved Alchemy Whip. Every 3rd activation fires additional projectiles. Intense sunlight incinerates boss enemies."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         }
       ],
       "trans_conditions": "",
@@ -48169,9 +48538,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/wind_whip_sprite.png?v=81d69ac9",
       "category": "Base",
       "method": "Evolution",
-      "description": "Damage affected by growth.",
+      "description": "Damage affected by Growth.",
       "level_ups": [
-        "Damage affected by growth.",
+        "Damage affected by Growth.",
         "Fires 1 more projectile.",
         "Base Damage up by 5.",
         "Base Area up by 20%.",
@@ -48183,21 +48552,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -48267,21 +48636,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         }
       ],
       "trans_conditions": "",
@@ -48357,27 +48726,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -48446,27 +48815,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "",
@@ -48531,42 +48900,42 @@ window.VS_DATA = {
         "Every 7th activation fires a snaking dragon projectile.",
         "Fires 1 more projectile.",
         "Effect lasts 0.3 seconds longer.",
-        "Base area up by 20%.",
-        "Base damage up by 10.",
+        "Base Area up by 20%.",
+        "Base Damage up by 10.",
         "Effect lasts 0.3 seconds longer.",
-        "Base area up by 20%.",
-        "Base damage up by 10."
+        "Base Area up by 20%.",
+        "Base Damage up by 10."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -48643,33 +49012,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -48741,7 +49110,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Chance to instant kill based on curse.",
       "level_ups": [
-        "\"Chance to instant kill based on curse.\"",
+        "Chance to instant kill based on curse.",
         "Base Damage up by 5.",
         "Fires 1 more projectile.",
         "Base Area up by 30%.",
@@ -48753,27 +49122,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
-          "max": "500"
-        },
-        {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -48844,27 +49213,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
-          "max": "500"
-        },
-        {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -48929,32 +49298,32 @@ window.VS_DATA = {
       "description": "Strikes at the nearest enemy and generates a linear damaging zone.",
       "level_ups": [
         "Strikes at the nearest enemy and generates a linear damaging zone.",
-        "Base damage up by 10.",
-        "Fires 2 more projectile.",
-        "Base area up by 30%.",
-        "Base damage up by 10.",
-        "Fires 2 more projectile.",
+        "Base Damage up by 10.",
+        "Fires 2 more projectiles.",
+        "Base Area up by 30%.",
+        "Base Damage up by 10.",
+        "Fires 2 more projectiles.",
         "Cooldown reduced by 1 seconds.",
-        "Fires 2 more projectile."
+        "Fires 2 more projectiles."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
-          "rarity": "10",
-          "max": "10"
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -49030,21 +49399,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
-          "rarity": "10",
-          "max": "10"
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         }
       ],
       "trans_conditions": "",
@@ -49115,7 +49484,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Strikes at the nearest enemy and generates a cluster of explosions.",
       "level_ups": [
-        "\"Strikes at the nearest enemy and generates a cluster of explosions.\"",
+        "Strikes at the nearest enemy and generates a cluster of explosions.",
         "Base Damage up by 10.",
         "Fires 1 more projectile.",
         "Base Damage up by 10.",
@@ -49126,28 +49495,28 @@ window.VS_DATA = {
       ],
       "limit_break": [
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "",
-          "max": ""
-        },
-        {
           "stat": "Might",
-          "value": "0",
-          "rarity": "0.05",
+          "value": "+0.25%",
+          "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "2",
-          "rarity": "0.05",
-          "max": ""
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
-          "rarity": "",
-          "max": ""
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -49215,28 +49584,28 @@ window.VS_DATA = {
       ],
       "limit_break": [
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "",
-          "max": ""
-        },
-        {
           "stat": "Might",
-          "value": "0",
-          "rarity": "0.05",
+          "value": "+0.25%",
+          "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "2",
-          "rarity": "0.05",
-          "max": ""
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
-          "rarity": "",
-          "max": ""
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "",
@@ -49302,29 +49671,29 @@ window.VS_DATA = {
         "Base Area up by 20%.",
         "Cooldown reduced by 0.5 seconds.",
         "Base Damage up by 10.",
-        "Fires 2 more projectiles.Base Area up by 20%.",
+        "Fires 2 more projectiles. Base Area up by 20%.",
         "Cooldown reduced by 0.5 seconds.",
-        "Base Damage up by 10. Base Area up by 20%.",
+        "Base Area up by 20%. Base Damage up by 10.",
         "Fires 2 more projectiles."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -49402,27 +49771,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": "20"
+          "max": "10"
         },
         {
           "stat": "Critical Chance",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
-          "max": "100"
+          "max": "1"
         }
       ],
       "trans_conditions": "",
@@ -49495,14 +49864,45 @@ window.VS_DATA = {
       "level_ups": [
         "Fires projectiles in the faced direction.",
         "Fires 1 more projectile.",
-        "Pass through 1 more enemy.",
-        "Fires 1 more projectile. Base damage up by 5.",
-        "Pass through 1 more enemy.",
+        "Passes through 1 more enemy.",
+        "Fires 1 more projectile. Base Damage up by 5.",
+        "Passes through 1 more enemy.",
         "Fires 1 more projectile.",
-        "Pass through 1 more enemy. Base damage up by 5.",
-        "Fires 2 more projectile."
+        "Passes through 1 more enemy. Base Damage up by 5.",
+        "Fires 2 more projectiles."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Yagyu Shuriken",
       "requirements": [
@@ -49576,7 +49976,38 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Shuriken. Fires with no delay."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -49644,18 +50075,55 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/curved_knife_sprite.png?v=65fb45f0",
       "category": "Base",
       "method": "Evolution",
-      "description": "Fires a spinning projectile at random enemy.",
+      "description": "Fires a spinning projectile at a random enemy.",
       "level_ups": [
-        "Fires a spinning projectile at random enemy.",
+        "Fires a spinning projectile at a random enemy.",
         "Passes through 1 more enemy.",
-        "Effect lasts 0.5 second longer. Base Damage up by 5.",
+        "Effect lasts 0.5 seconds longer. Base Damage up by 5.",
         "Fires 1 more projectile.",
         "Passes through 1 more enemy.",
         "Effect lasts 0.5 seconds longer.",
         "Fires 1 more projectile. Base Damage up by 5.",
         "Passes through 2 more enemies."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Bwaka Knife",
       "requirements": [
@@ -49731,7 +50199,44 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Curved Knife. Projectiles bounce forever until Duration expires."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -49806,48 +50311,48 @@ window.VS_DATA = {
         "Fires a penetrating projectile in a fixed direction.",
         "Passes through 2 more enemies.",
         "Fires 1 more projectile.",
-        "Base damage up by 10.",
+        "Base Damage up by 10.",
         "Passes through 2 more enemies.",
         "Fires 1 more projectile.",
-        "Passes through 2 more enemies. Base damage up by 10.",
+        "Passes through 2 more enemies. Base Damage up by 10.",
         "Fires 1 more projectile. Passes through 2 more enemies."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
-          "stat": "Duration",
-          "value": "1",
-          "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "20"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -49926,39 +50431,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "10"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "20"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -50031,15 +50530,40 @@ window.VS_DATA = {
       "description": "Fires a defensive projectile.",
       "level_ups": [
         "Fires a defensive projectile.",
-        "Base damage up by 5.",
-        "Base area up by 20%. Cooldown reduced by 0.3 seconds.",
+        "Base Damage up by 5.",
+        "Base Area up by 20%. Cooldown reduced by 0.3 seconds.",
         "Fires 1 more projectile.",
-        "Base damage up by 5.",
-        "Base area up by 20%. Cooldown reduced by 0.3 seconds.",
+        "Base Damage up by 5.",
+        "Base Area up by 20%. Cooldown reduced by 0.3 seconds.",
         "Fires 1 more projectile.",
-        "Base damage up by 5."
+        "Base Damage up by 5."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Stellar Blade",
       "requirements": [
@@ -50092,7 +50616,32 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Discus. Travels along walls. Deals critical damage if the user is invulnerable."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -50148,41 +50697,41 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/iron_ball_sprite.png?v=a81f8c0e",
       "category": "Base",
       "method": "Evolution",
-      "description": "Damage affected by Armor.",
+      "description": "Damage affected by Armor",
       "level_ups": [
         "Damage affected by Armor",
-        "Base area up by 25%. Cooldown reduced by 0.2 seconds.",
-        "Base damage up by 10.",
-        "Base area up by 25%. Cooldown reduced by 0.2 seconds.",
-        "Base damage up by 10.",
-        "Base area up by 25%. Cooldown reduced by 0.2 seconds.",
-        "Base damage up by 10.",
-        "Base damage up by 10."
+        "Base Area up by 25%. Cooldown reduced by 0.2 seconds.",
+        "Base Damage up by 10.",
+        "Base Area up by 25%. Cooldown reduced by 0.2 seconds.",
+        "Base Damage up by 10.",
+        "Base Area up by 25%. Cooldown reduced by 0.2 seconds.",
+        "Base Damage up by 10.",
+        "Base Damage up by 10."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -50261,27 +50810,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         }
       ],
       "trans_conditions": "",
@@ -50358,7 +50907,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/silver_revolver_sprite.png?v=741fc7e1",
       "category": "Base",
       "method": "Evolution",
-      "description": "Fires a powerful projectiles, six times.",
+      "description": "Fires a powerful projectile, six times.",
       "level_ups": [
         "Fires a powerful projectile, six times.",
         "Cooldown reduced by 0.5 seconds.",
@@ -50369,7 +50918,38 @@ window.VS_DATA = {
         "Fires 2 more projectiles.",
         "Base Damage up by 20."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Jewel Gun",
       "requirements": [
@@ -50418,38 +50998,38 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/jewel_gun_sprite.png?v=1500871b",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Silver Revolver. Critical hits instantly kill enemies and turn them into Jewels.",
+      "description": "Evolved Silver Revolver. Critical hits instantly kill enemies and turn them into jewels.",
       "level_ups": [
-        "Evolved Silver Revolver. Critical hits instantly kill enemies and turn them into Jewels."
+        "Evolved Silver Revolver. Critical hits instantly kill enemies and turn them into jewels."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "20"
         }
@@ -50508,31 +51088,31 @@ window.VS_DATA = {
       "level_ups": [
         "Fires an exploding projectile.",
         "Fires 1 more projectile.",
-        "Base area up by 20%.",
-        "Base damage up by 10.",
+        "Base Area up by 20%.",
+        "Base Damage up by 10.",
         "Cooldown reduced by 1 seconds.",
-        "Base damage up by 20.",
+        "Base Damage up by 20.",
         "Fires 1 more projectile.",
-        "Base damage up by 20."
+        "Base Damage up by 20."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "10"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
         }
       ],
       "trans_conditions": "Max Required",
@@ -50599,21 +51179,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "10"
-        },
-        {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
         }
       ],
       "trans_conditions": "",
@@ -50685,27 +51265,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.01",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
-          "rarity": "10",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "20"
         }
       ],
       "trans_conditions": "Max Required",
@@ -50763,25 +51343,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         }
@@ -50841,44 +51421,44 @@ window.VS_DATA = {
       "description": "Generates an exploding damaging zone.",
       "level_ups": [
         "Generates an exploding damaging zone.",
-        "Base area up by 20%.Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.3 seconds longer.Base damage up by 10.",
-        "Base area up by 30%.Base damage up by 10.",
-        "Base area up by 20%.Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.3 seconds longer.Base damage up by 10.",
-        "Base area up by 30%.Base damage up by 10.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Base Area up by 30%. Base Damage up by 10.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Base Area up by 30%. Base Damage up by 10.",
         "Fires 3 more projectiles."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -50954,9 +51534,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_raging_fire_sprite.png?v=3fc48240",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Mirrors both Raging Fire and Salamender",
+      "description": "Obtained only through Arcana I - Gemini. Mirrors both Raging Fire and Salamender.",
       "level_ups": [
-        "Mirrors both Raging Fire and Salamender"
+        "Obtained only through Arcana I - Gemini. Mirrors both Raging Fire and Salamender.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Base Area up by 30%. Base Damage up by 10.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Base Area up by 30%. Base Damage up by 10.",
+        "Fires 3 more projectiles."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -51035,33 +51622,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -51138,44 +51725,44 @@ window.VS_DATA = {
       "description": "Generates damaging zones in a straight line.",
       "level_ups": [
         "Generates damaging zones in a straight line.",
-        "Base area up by 15%. Cooldown reduced by 0.5 seconds.",
-        "Fires 1 more projectile. Base damage up by 5.",
-        "Base area up by 15%. Base damage up by 5.",
-        "Base area up by 15%. Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.5 seconds longer. Base damage up by 5.",
-        "Base damage up by 5.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile. Base Damage up by 5.",
+        "Base Area up by 10%. Base Damage up by 5.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.5 seconds longer. Base Damage up by 5.",
+        "Base Damage up by 5.",
         "Fires 1 more projectile."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
-          "rarity": "100",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -51243,9 +51830,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_ice_fang_sprite.png?v=a9fd5eb6",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Mirrors both Ice Fang and Cocytus",
+      "description": "Obtained only through Arcana I - Gemini. Mirrors both Ice Fang and Cocytus.",
       "level_ups": [
-        "Mirrors both Ice Fang and Cocytus"
+        "Obtained only through Arcana I - Gemini. Mirrors both Ice Fang and Cocytus.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile. Base Damage up by 5.",
+        "Base Area up by 10%. Base Damage up by 5.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.5 seconds longer. Base Damage up by 5.",
+        "Base Damage up by 5.",
+        "Fires 1 more projectile."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -51315,33 +51909,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
-          "rarity": "100",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "10"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -51411,43 +52005,43 @@ window.VS_DATA = {
       "level_ups": [
         "Fires light-hitting projectiles backwards.",
         "Base Damage up by 2. Base Speed up by 50%.",
-        "Fires 1 more Projectile. Base Area up by 30%.",
+        "Fires 1 more projectile. Base Area up by 30%.",
         "Base Damage up by 2. Base Speed up by 50%.",
-        "Fires 1 more Projectile. Base Area up by 30%.",
+        "Fires 1 more projectile. Base Area up by 30%.",
         "Base Damage up by 2. Base Speed up by 50%.",
-        "Fires 1 more Projectile. Base Area up by 30%.",
+        "Fires 1 more projectile. Base Area up by 30%.",
         "Base Damage up by 4."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -51515,9 +52109,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_gale_force_sprite.png?v=e65bab3b",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Point symmetries both Gale Force and Pneuma Tempestas upside down",
+      "description": "Obtained only through Arcana I - Gemini. Point symmetries both Gale Force and Pneuma Tempestas upside down.",
       "level_ups": [
-        "Point symmetries both Gale Force and Pneuma Tempestas upside down"
+        "Obtained only through Arcana I - Gemini. Point symmetries both Gale Force and Pneuma Tempestas upside down.",
+        "Base Damage up by 2. Base Speed up by 50%.",
+        "Fires 1 more projectile. Base Area up by 30%.",
+        "Base Damage up by 2. Base Speed up by 50%.",
+        "Fires 1 more projectile. Base Area up by 30%.",
+        "Base Damage up by 2. Base Speed up by 50%.",
+        "Fires 1 more projectile. Base Area up by 30%.",
+        "Base Damage up by 4."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -51573,33 +52174,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -51668,44 +52269,44 @@ window.VS_DATA = {
       "description": "Fires projectiles from a fixed location.",
       "level_ups": [
         "Fires projectiles from a fixed location.",
-        "Base Area up by 20%. Cooldown reduce by 0.5 seconds.",
-        "Effects lasts 0.5 seconds longer. Base damage up by 10.",
-        "Base Area up by 20%. Base damage up by 10.",
-        "Base Area up by 10%. Cooldown reduce by 0.5 seconds.",
-        "Effects lasts 0.3 seconds longer. Base damage up by 10.",
-        "Base Area up by 30%. Base damage up by 10.",
-        "Fires 3 more projectile."
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Base Area up by 20%. Base Damage up by 10.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Base Area up by 30%. Base Damage up by 10.",
+        "Fires 3 more projectiles."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -51775,9 +52376,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_rock_riot_sprite.png?v=41e2f077",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Mirrors both Rock Riot and Gemma Torpor",
+      "description": "Obtained only through Arcana I - Gemini. Mirrors both Rock Riot and Gemma Torpor.",
       "level_ups": [
-        "Mirrors both Rock Riot and Gemma Torpor"
+        "Obtained only through Arcana I - Gemini. Mirrors both Rock Riot and Gemma Torpor.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Base Area up by 20%. Base Damage up by 10.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Base Area up by 30%. Base Damage up by 10.",
+        "Fires 3 more projectiles."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -51840,33 +52448,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -51939,44 +52547,44 @@ window.VS_DATA = {
       "description": "Strikes at fixed locations.",
       "level_ups": [
         "Strikes at fixed locations.",
-        "Base area up by 10%. Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.3 seconds longer. Base damage up by 3.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 3.",
         "Fires 3 more projectiles.",
-        "Base area up by 10%. Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.3 seconds longer. Base damage up by 3.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 3.",
         "Fires 3 more projectiles.",
-        "Base area up by 10%. Cooldown reduced by 0.5 seconds."
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -52048,9 +52656,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_fulgur_sprite.png?v=1f1d047c",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Mirrors Fulgur and doubles Tenebris Tonitrus",
+      "description": "Obtained only through Arcana I - Gemini. Mirrors Fulgur and doubles Tenebris Tonitrus.",
       "level_ups": [
-        "Mirrors Fulgur and doubles Tenebris Tonitrus"
+        "Obtained only through Arcana I - Gemini. Mirrors Fulgur and doubles Tenebris Tonitrus.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 3.",
+        "Fires 3 more projectiles.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 3.",
+        "Fires 3 more projectiles.",
+        "Base Area up by 10%. Cooldown reduced by 0.5 seconds."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -52126,33 +52741,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -52236,33 +52851,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -52334,9 +52949,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_keremet_bubbles_sprite.png?v=074bb0c9",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Copies Keremet Bubbles. Has no effect on Keremet Morbus.",
+      "description": "Obtained only through Arcana I - Gemini. Copies Keremet Bubbles. Has no effect on Keremet Morbus.",
       "level_ups": [
-        "Copies Keremet Bubbles. Has no effect on Keremet Morbus."
+        "Obtained only through Arcana I - Gemini. Copies Keremet Bubbles. Has no effect on Keremet Morbus.",
+        "Effect lasts 0.3 seconds longer. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile. Base Damage up by 2.5.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile. Base Damage up by 2.5.",
+        "Effect lasts 0.3 seconds longer.",
+        "Base Damage up by 2.5. Base Speed up by 20%.",
+        "Fires 1 more projectile. Base Damage up by 2.5."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -52412,33 +53034,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -52529,33 +53151,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "1",
-          "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -52620,9 +53242,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_hex_sprite.png?v=a3a48286",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Mirrors both Hex and Nightmare",
+      "description": "Obtained only through Arcana I - Gemini. Mirrors both Hex and Nightmare.",
       "level_ups": [
-        "Mirrors both Hex and Nightmare"
+        "Obtained only through Arcana I - Gemini. Mirrors both Hex and Nightmare.",
+        "Cooldown reduced by 0.5 seconds. Base Damage up by 5.",
+        "Base Area up by 10%. Base Speed up by 10%.",
+        "Fires 3 more projectiles.",
+        "Cooldown reduced by 0.5 seconds. Base Damage up by 5.",
+        "Base Area up by 10%. Base Speed up by 10%.",
+        "Effect lasts 1 seconds longer.",
+        "Cooldown reduced by 0.5 seconds. Base Damage up by 5."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -52684,46 +53313,34 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/nightmare_sprite.png?v=e586b8dc",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Hex. Also tirggers a negative energy zone that doubles Curse when stepped into.",
+      "description": "Evolved Hex. Also triggers a negative energy zone that doubles Curse when stepped into.",
       "level_ups": [
-        "Evolved Hex. Also tirggers a negative energy zone that doubles Curse when stepped into."
+        "Evolved Hex. Also triggers a negative energy zone that doubles Curse when stepped into."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 Seconds"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "10"
-        },
-        {
-          "stat": "Pierce",
-          "value": "1",
-          "rarity": "5",
-          "max": "20"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -52795,43 +53412,43 @@ window.VS_DATA = {
       "level_ups": [
         "Generates a damaging zone that also provides light healing.",
         "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 5.",
         "Base Area up by 30%. Base Damage up by 10.",
         "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.3 seconds longer. Base Damage up by 10.",
-        "Base Area up by 30%. Base Damage up by 10.",
-        "Fires 3 more projectile."
+        "Effect lasts 0.3 seconds longer. Base Damage up by 5.",
+        "Base Area up by 30%. Base Damage up by 5.",
+        "Base Damage up by 10."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.025",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "100",
-          "max": "5 seconds"
-        },
-        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -52901,9 +53518,16 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_refectio_sprite.png?v=0290beb8",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Point symmetries Refectio. Has no effect on Sanctuary.",
+      "description": "Obtained only through Arcana I - Gemini. Point symmetries Refectio. Has no effect on Sanctuary.",
       "level_ups": [
-        "Point symmetries Refectio. Has no effect on Sanctuary."
+        "Obtained only through Arcana I - Gemini. Point symmetries Refectio. Has no effect on Sanctuary.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 5.",
+        "Base Area up by 30%. Base Damage up by 10.",
+        "Base Area up by 20%. Cooldown reduced by 0.5 seconds.",
+        "Effect lasts 0.3 seconds longer. Base Damage up by 5.",
+        "Base Area up by 30%. Base Damage up by 5.",
+        "Base Damage up by 10."
       ],
       "limit_break": [],
       "trans_conditions": "Gemini (I)",
@@ -53080,14 +53704,51 @@ window.VS_DATA = {
       "level_ups": [
         "Amount affects number of hits.",
         "Effect lasts 0.2 seconds longer.",
-        "Base damage up by 20.",
+        "Base Damage up by 20.",
         "Base Area up by 20%.",
         "Effect lasts 0.2 seconds longer.",
-        "Effect lasts 0.1 seconds longer. Base damage up by 10.",
-        "Base Area up by 10%. Base damage up by 10.",
+        "Effect lasts 0.1 seconds longer. Base Damage up by 10.",
+        "Base Area up by 10%. Base Damage up by 10.",
         "Base Area up by 10%. Effect lasts 0.1 seconds longer."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+1%",
+          "rarity": "5",
+          "max": "1"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Stamazza",
       "requirements": [
@@ -53143,39 +53804,39 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
+          "stat": "Critical Chance",
+          "value": "+1%",
+          "rarity": "5",
+          "max": "1"
+        },
+        {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Chance",
-          "value": "0.01",
-          "rarity": "5",
-          "max": "1"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -53237,9 +53898,40 @@ window.VS_DATA = {
         "Fires 1 more projectile.",
         "Cooldown reduced by 0.5 seconds. Base Speed up by 30%.",
         "Base Area up by 10%. Effect lasts 0.5 seconds longer.",
-        "Fires 1 more projectile."
+        "Base Damage up by 10."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Moon Rod",
       "requirements": [
@@ -53294,7 +53986,38 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Star Flail. Projectiles are shot in the faced direction."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -53346,15 +54069,34 @@ window.VS_DATA = {
       "description": "Executes a spinning attack when changing horizontal direction.",
       "level_ups": [
         "Executes a spinning attack when changing horizontal direction.",
-        "Base area up by 30%. Base damage up by 5.",
+        "Base Area up by 30%. Base Damage up by 5.",
         "Fires 1 more projectile.",
-        "Base damage up by 10.",
-        "Base area up by 30%. Base damage up by 5.",
+        "Base Damage up by 10.",
+        "Base Area up by 30%. Base Damage up by 5.",
         "Fires 1 more projectile.",
-        "Base damage up by 10.",
+        "Base Damage up by 10.",
         "Cooldown reduced by 0.5 seconds."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Thunderbolt Spear",
       "requirements": [
@@ -53402,11 +54144,30 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/thunderbolt_spear_sprite.png?v=e6a47cba",
       "category": "Evolution",
       "method": null,
-      "description": "Evolved Alucard Spear. Every 7th activation triggers a special attack based on speed.",
+      "description": "Evolved Alucard Spear. Every 7th activation triggers a special attack based on Speed.",
       "level_ups": [
-        "Evolved Alucard Spear. Every 7th activation triggers a special attack based on speed."
+        "Evolved Alucard Spear. Every 7th activation triggers a special attack based on Speed."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -53458,10 +54219,10 @@ window.VS_DATA = {
       "description": "Strikes at fixed locations.",
       "level_ups": [
         "Strikes at fixed locations.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Area up by 20%.",
         "Cooldown reduced by 0.2 seconds. Base Damage up by 10.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Area up by 20%.",
         "Cooldown reduced by 0.2 seconds. Base Damage up by 10.",
         "Fires 1 more projectile. Base Damage up by 10."
@@ -53469,19 +54230,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -53540,25 +54301,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
-          "stat": "Crit Chance",
-          "value": "0.025",
+          "stat": "Critical Chance",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -53632,7 +54393,32 @@ window.VS_DATA = {
         "Base Damage up by 5.",
         "Effect lasts 0.5 seconds longer."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Dark Iron Shield",
       "requirements": [
@@ -53698,7 +54484,32 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Iron Shield. Critical hits retaliate with spinning swords."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -53776,27 +54587,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
-          "rarity": "10",
-          "max": ""
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
-          "max": ""
+          "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": ""
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -53860,27 +54671,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5000ms"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -53938,7 +54749,7 @@ window.VS_DATA = {
       "description": "Has boomerang effect, can deal critical damage.",
       "level_ups": [
         "Has boomerang effect, can deal critical damage.",
-        "Base Area up by 20%. Base Speed up by 25%",
+        "Base Area up by 20%. Base Speed up by 25%.",
         "Fires 1 more projectile. Base Damage up by 5.",
         "Cooldown reduced by 0.5 seconds.",
         "Base Area up by 20%. Base Speed up by 25%.",
@@ -53946,7 +54757,38 @@ window.VS_DATA = {
         "Fires 1 more projectile. Cooldown reduced by 0.5 seconds.",
         "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Rune Sword",
       "requirements": [
@@ -54012,7 +54854,32 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Tyrfing. Critical damage also affected by Area, Speed, and Duration."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -54075,15 +54942,34 @@ window.VS_DATA = {
       "description": "Allegedly strikes at the nearest enemy.",
       "level_ups": [
         "Allegedly strikes at the nearest enemy.",
-        "Base damage up by 5.",
+        "Base Damage up by 5.",
         "Fires 1 more projectile.",
-        "Base damage up by 5.",
+        "Base Damage up by 5.",
         "Fires 1 more projectile.",
-        "Base damage up by 5.",
+        "Base Damage up by 5.",
         "Fires 1 more projectile.",
-        "Base damage up by 10."
+        "Base Damage up by 10."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": "Alucard Swords",
       "requirements": [],
@@ -54132,15 +55018,34 @@ window.VS_DATA = {
       "description": "Evolved Alucart Sworb. Apparitions of the sword's true bearer seek out enemies.",
       "level_ups": [
         "Evolved Alucart Sworb. Apparitions of the sword's true bearer seek out enemies.",
-        "Base damage up by 10.",
+        "Base Damage up by 10.",
         "Fires 1 more projectile.",
-        "Base area up by 25%.",
+        "Base Area up by 25%.",
         "Fires 1 more projectile.",
-        "Base damage up by 10.",
+        "Base Damage up by 10.",
         "Fires 1 more projectile.",
-        "Base area up by 25%."
+        "Base Area up by 25%."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Special",
       "trans_result": "Alucard Shield",
       "requirements": [],
@@ -54175,13 +55080,38 @@ window.VS_DATA = {
       "name": "Alucard Shield",
       "icon": "assets/icons/weapons/alucard_shield.png?v=22b655f8",
       "sprite": "assets/icons/weapons/alucard_shield_sprite.png?v=b4b5955c",
-      "category": "Gift",
+      "category": "Evolution",
       "method": null,
-      "description": "Gift of Alucard Swords. Absorbs and triggers all other equipped evolutions. Hovering shield damages enemies.",
+      "description": "Gift of Alucard Sword. Absorbs and triggers all other equipped evolutions. Hovering shield damages enemies.",
       "level_ups": [
-        "Gift of Alucard Swords. Absorbs and triggers all other equipped evolutions. Hovering shield damages enemies."
+        "Gift of Alucard Sword. Absorbs and triggers all other equipped evolutions. Hovering shield damages enemies."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -54229,9 +55159,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/confodere_sprite.png?v=5d25bcab",
       "category": "Base",
       "method": "Evolution",
-      "description": "Attack nearby enemies. Speed affects damage.",
+      "description": "Attacks nearby enemies. Speed affects damage.",
       "level_ups": [
-        "Attack nearby enemies. Speed affects damage.",
+        "Attacks nearby enemies. Speed affects damage.",
         "Cooldown reduced by 0.2 seconds.",
         "Fires 1 more projectile.",
         "Base Damage up by 4.",
@@ -54241,19 +55171,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -54317,9 +55247,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/vol_confodere_sprite.png?v=8cbe4783",
       "category": "Evolution",
       "method": "Evolution",
-      "description": "Attack nearby enemies. Speed affects Damage.",
+      "description": "Attacks nearby enemies. Speed affects damage.",
       "level_ups": [
-        "Attack nearby enemies. Speed affects damage.",
+        "Attacks nearby enemies. Speed affects damage.",
         "Cooldown reduced by 0.2 seconds.",
         "Fires 1 more projectile.",
         "Base Damage up by 4.",
@@ -54329,21 +55259,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -54405,9 +55341,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/melio_confodere_sprite.png?v=11c034ae",
       "category": "Evolution",
       "method": null,
-      "description": "Attack nearby enemies. Speed affects Cooldown and Damage.",
+      "description": "Attacks nearby enemies. Speed affects Cooldown and damage.",
       "level_ups": [
-        "Attack nearby enemies. Speed affects Cooldown and Damage.",
+        "Attacks nearby enemies. Speed affects Cooldown and damage.",
         "Cooldown reduced by 0.2 seconds.",
         "Fires 1 more projectile.",
         "Base Damage up by 4.",
@@ -54417,21 +55353,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
         }
       ],
       "trans_conditions": "",
@@ -54507,27 +55449,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0025",
-          "rarity": "",
+          "value": "+0.25%",
+          "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
-          "rarity": "",
-          "max": ""
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
-          "rarity": "",
-          "max": ""
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
-          "rarity": "",
-          "max": ""
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -54589,9 +55537,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/speculo_globus_sprite.png?v=b0fc6e0c",
       "category": "Counterpart",
       "method": "Arcana",
-      "description": "Fires two bouncing projectiles. Amount affects Duration.",
+      "description": "Obtained only through Arcana I - Gemini. Fires two bouncing projectiles. Amount affects Duration.",
       "level_ups": [
-        "Fires two bouncing projectiles. Amount affects Duration.",
+        "Obtained only through Arcana I - Gemini. Fires two bouncing projectiles. Amount affects Duration.",
         "Base Damage up by 3. Base Speed up by 50%.",
         "Effect lasts 0.3 seconds longer. Base Damage up by 3.",
         "Base Area up by 25%. Base Speed up by 50%.",
@@ -54659,27 +55607,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.0025",
-          "rarity": "",
+          "value": "+0.25%",
+          "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
-          "rarity": "",
-          "max": ""
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
-          "rarity": "",
-          "max": ""
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
         },
         {
           "stat": "Duration",
-          "value": "1",
-          "rarity": "",
-          "max": ""
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -54753,25 +55701,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         }
@@ -54829,25 +55777,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         }
@@ -54912,19 +55860,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -54998,19 +55946,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -55075,13 +56023,13 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         }
@@ -55142,11 +56090,30 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/trinum_custodem_sprite.png?v=93893767",
       "category": "Union",
       "method": null,
-      "description": "Union of Dextro Custos, Sinestro Custos, and Centralis Custos.",
+      "description": "Union of Dextro Custos, Sinistro Custos, and Centralis Custos.",
       "level_ups": [
-        "Union of Dextro Custos, Sinestro Custos, and Centralis Custos."
+        "Union of Dextro Custos, Sinistro Custos, and Centralis Custos."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -55210,16 +56177,47 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/dominus_anger_sprite.png?v=7ddae870",
       "category": "Base",
       "method": "Union",
-      "description": "Fires a penetrating projectile. Drains health.",
+      "description": "Fires a penetrating projectile. Drains Health.",
       "level_ups": [
-        "Fires a penetrating projectile. Drains health.",
+        "Fires a penetrating projectile. Drains Health.",
         "Base Speed up by 50%.",
         "Base Damage up by 20.",
         "Fires 2 more projectiles.",
         "Base Damage up by 20.",
-        "Cooldown reduced by 1 second."
+        "Cooldown reduced by 1 seconds."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Power of Sire",
       "requirements": [
@@ -55280,7 +56278,7 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/dominus_hatred_sprite.png?v=e0a12f81",
       "category": "Base",
       "method": "Union",
-      "description": "Fires projectiles from above. Drains health.",
+      "description": "Fires projectiles from above. Drains Health.",
       "level_ups": [
         "Fires projectiles from above. Drains Health.",
         "Passes through 1 more enemy. Base Speed up by 50%.",
@@ -55289,7 +56287,38 @@ window.VS_DATA = {
         "Fires 2 more projectiles. Passes through 4 more enemies.",
         "Cooldown reduced by 1 seconds. Passes through 5 more enemies."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Power of Sire",
       "requirements": [
@@ -55355,21 +56384,9 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
-        },
-        {
-          "stat": "Speed",
-          "value": "0.05",
-          "rarity": "10",
-          "max": "3"
-        },
-        {
-          "stat": "Amount",
-          "value": "1",
-          "rarity": "1",
-          "max": "10"
         }
       ],
       "trans_conditions": "Max Required",
@@ -55425,9 +56442,9 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/power_of_sire_sprite.png?v=ae3547e4",
       "category": "Union",
       "method": null,
-      "description": "Union of Dominus Anger, Dominus Hatred and Dominus Agony. Deals critical damage to anything in sight. Drains health.",
+      "description": "Union of Dominus Anger, Dominus Hatred, and Dominus Agony. Deals critical damage to anything in sight. Drains health.",
       "level_ups": [
-        "Union of Dominus Anger, Dominus Hatred and Dominus Agony. Deals critical damage to anything in sight. Drains health."
+        "Union of Dominus Anger, Dominus Hatred, and Dominus Agony. Deals critical damage to anything in sight. Drains health."
       ],
       "limit_break": [],
       "trans_conditions": "",
@@ -55489,18 +56506,43 @@ window.VS_DATA = {
       "sprite": "assets/icons/weapons/sonic_dash_sprite.png?v=37c31b5c",
       "category": "Base",
       "method": "Evolution",
-      "description": "Increases Move Speed by 10% per level and damages nearby enemies. Area and speed increases damage.",
+      "description": "Increases Move Speed by 10% per level and damages nearby enemies. Area and Speed increase damage.",
       "level_ups": [
-        "Increases Move Speed by 10% per level and damages nearby enemies. Area and speed increases damage.",
+        "Increases Move Speed by 10% per level and damages nearby enemies. Area and Speed increase damage.",
         "Cooldown reduced by 0.5 seconds.",
         "Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.5 seconds longer. Base damage up by 2.5.",
+        "Effect lasts 0.5 seconds longer. Base Damage up by 2.5.",
         "Cooldown reduced by 0.5 seconds.",
         "Cooldown reduced by 0.5 seconds.",
-        "Effect lasts 0.5 seconds longer. Base damage up by 2.5.",
+        "Effect lasts 0.5 seconds longer. Base Damage up by 2.5.",
         "Effect lasts 0.5 seconds longer."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Required",
       "trans_result": "Rapidus Fio",
       "requirements": [
@@ -55566,7 +56608,32 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Sonic Dash. Also triggers a single shield charge."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -55628,7 +56695,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Fires spinning projectiles made of light.",
       "level_ups": [
-        "Fires spinning projects made of light.",
+        "Fires spinning projectiles made of light.",
         "Base Damage up by 2.",
         "Base Area up by 20%.",
         "Base Speed up by 20%.",
@@ -55638,39 +56705,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Chance",
-          "value": "0.01",
-          "rarity": "5",
-          "max": "1"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -55732,39 +56793,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Chance",
-          "value": "0.01",
-          "rarity": "5",
-          "max": "1"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -55821,7 +56876,7 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Fires spinning projectiles made of darkness.",
       "level_ups": [
-        "Fires spinning projects made of darkness.",
+        "Fires spinning projectiles made of darkness.",
         "Base Damage up by 2.",
         "Base Area up by 20%.",
         "Base Speed up by 20%.",
@@ -55831,39 +56886,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Chance",
-          "value": "0.01",
-          "rarity": "5",
-          "max": "1"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -55925,39 +56974,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "100ms",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
-        },
-        {
-          "stat": "Chance",
-          "value": "0.01",
-          "rarity": "5",
-          "max": "1"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -56010,13 +57053,32 @@ window.VS_DATA = {
       "name": "Universitas",
       "icon": "assets/icons/weapons/universitas.png?v=22a35efb",
       "sprite": "assets/icons/weapons/universitas_sprite.png?v=313af96d",
-      "category": "Gift",
+      "category": "Evolution",
       "method": null,
       "description": "Gift of Vol Luminatio and Vol Umbra. Meteors rain down on enemies at fixed intervals.",
       "level_ups": [
         "Gift of Vol Luminatio and Vol Umbra. Meteors rain down on enemies at fixed intervals."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -56229,47 +57291,47 @@ window.VS_DATA = {
       "level_ups": [
         "Throws a short-lived knife in the faced direction.",
         "Fires 1 more projectile.",
-        "Passes throuch 1 more enemy. Base Damage up by 5.",
-        "Fires 1 more projectile.",
+        "Passes through 1 more enemy. Base Damage up by 5.",
+        "Cooldown reduced by 0.2 seconds.",
         "Passes through 1 more enemy. Base Damage up by 5.",
         "Fires 1 more projectile.",
         "Cooldown reduced by 0.2 seconds.",
-        "Passes through 1 more enemy. Base Damage up by 5."
+        "Fires 1 more projectile. Base Damage up by 5."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Pierce",
-          "value": "1",
+          "value": "+1",
           "rarity": "5",
           "max": "20"
         },
         {
           "stat": "Critical Chance",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -56344,25 +57406,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Critical Chance",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -56447,27 +57509,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5000ms"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -56537,27 +57599,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5000ms"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -56627,27 +57689,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5000ms"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -56717,27 +57779,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5000ms"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -57236,8 +58298,8 @@ window.VS_DATA = {
       "method": "Evolution",
       "description": "Speed affects damage. Can glimmer the \"Crystalline Carve\" tech.",
       "level_ups": [
-        "\"Speed affects damage. Can glimmer the \"Crystalline Carve\" tech.\"",
-        "Fires 1 more projectiles.",
+        "Speed affects damage. Can glimmer the \"Crystalline Carve\" tech.",
+        "Fires 1 more projectile.",
         "Base Damage up by 3.",
         "Cooldown reduced by 0.5 seconds.",
         "Base Damage up by 3.",
@@ -57246,19 +58308,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -57319,28 +58381,28 @@ window.VS_DATA = {
       "description": "Evolved Fleuret. Can glimmer the \"Shocking Rush\" tech.",
       "level_ups": [
         "Evolved Fleuret. Can glimmer the \"Shocking Rush\" tech.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Area up by 20%.",
         "Base Damage up by 6.",
         "Base Area up by 20%.",
-        "Fires 1 more projectiles."
+        "Fires 1 more projectile."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -57405,19 +58467,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -57482,7 +58544,26 @@ window.VS_DATA = {
         "Base Damage up by 3.",
         "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Lordstar",
       "requirements": [
@@ -57541,7 +58622,26 @@ window.VS_DATA = {
         "Base Damage up by 3.",
         "Fires 2 more projectiles."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Dayblade",
       "requirements": [
@@ -57595,7 +58695,26 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Lordstar. Can glimmer the \"Life Sprinkler\" tech."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -57654,7 +58773,32 @@ window.VS_DATA = {
         "Effect lasts 0.5 seconds longer. Cooldown reduced by 0.3 seconds.",
         "Effect lasts 0.5 seconds longer. Cooldown reduced by 0.3 seconds."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Pursuant Blades",
       "requirements": [
@@ -57715,7 +58859,32 @@ window.VS_DATA = {
         "Base Speed up by 25%.",
         "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -57774,19 +58943,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -57854,28 +59023,28 @@ window.VS_DATA = {
       "description": "Evolved Flamberge. Can glimmer the \"Absetzen\" tech.",
       "level_ups": [
         "Evolved Flamberge. Can glimmer the \"Absetzen\" tech.",
-        "Critical chance increased by 4%.",
+        "Critical chance increases by 4%.",
         "Base Damage up by 5.",
         "Fires 1 more projectile.",
         "Base Damage up by 5.",
-        "Critical chance increased by 4%."
+        "Critical chance increases by 4%."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -57947,19 +59116,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -58031,7 +59200,26 @@ window.VS_DATA = {
         "Cooldown reduced by 0.4 seconds.",
         "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Pressure Point",
       "requirements": [
@@ -58102,12 +59290,31 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Punch. Can glimmer the \"Shenlong Firefist\" tech.",
         "Base Damage up by 5.",
-        "Base Area up by 10%, Cooldown reduced by 0.2 seconds.",
+        "Base Area up by 10%. Cooldown reduced by 0.2 seconds.",
         "Fires 1 more projectile.",
-        "Base Area up by 10%, Cooldown reduced by 0.2 seconds.",
+        "Base Area up by 10%. Cooldown reduced by 0.2 seconds.",
         "Base Damage up by 5."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Gilded Hand",
       "requirements": [
@@ -58178,7 +59385,26 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Pressure Point. Can glimmer the \"Guanyin\" tech."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -58247,14 +59473,33 @@ window.VS_DATA = {
       "level_ups": [
         "Deal more damage when at full health. Can glimmer the \"Thunder Kick\" tech.",
         "Fires 1 more projectile.",
-        "Base damage up by 2.",
-        "Base Area up by 10%. Base damage up by 2.",
+        "Base Damage up by 2.",
+        "Base Area up by 10%. Base Damage up by 2.",
         "Fires 1 more projectile.",
-        "Base Area up by 10%. Base damage up by 2.",
-        "Base damage up by 2.",
+        "Base Area up by 10%. Base Damage up by 2.",
+        "Base Damage up by 2.",
         "Cooldown reduced by 0.5 seconds."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Triangle Kick",
       "requirements": [
@@ -58326,27 +59571,27 @@ window.VS_DATA = {
         "Cooldown reduced by 0.5 seconds.",
         "Base Damage up by 2.",
         "Base Damage up by 2.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Damage up by 2.",
         "Base Damage up by 2.",
-        "Fires 1 more projectiles."
+        "Fires 1 more projectile."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         }
@@ -58416,13 +59661,44 @@ window.VS_DATA = {
       "description": "Fires in the faced direction. Can glimmer the \"Shockwave\" tech.",
       "level_ups": [
         "Fires in the faced direction. Can glimmer the \"Shockwave\" tech.",
-        "Fires 1 more projectile. Cooldown reduced by 0.5 seconds",
+        "Fires 1 more projectile. Cooldown increased by 0.5 seconds",
         "Projectiles last 12ms longer.",
         "Base Damage up by 0.5.",
         "Projectiles last 12ms longer.",
-        "Fires 1 more projectile. Cooldown reduced by 0.5 seconds"
+        "Fires 1 more projectile. Cooldown increased by 0.5 seconds"
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Hecaton Machine Gun",
       "requirements": [
@@ -58492,12 +59768,43 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Saber Machine Gun. Can glimmer the \"Bombarding Fire\" tech.",
         "Projectiles last 25ms longer.",
-        "Fires 1 more projectiles. Cooldown increased by 0.5 seconds",
+        "Fires 1 more projectile. Cooldown increased by 0.5 seconds",
         "Base Damage up by 1.",
-        "Fires 1 more projectiles. Cooldown increased by 0.5 seconds",
+        "Fires 1 more projectile. Cooldown increased by 0.5 seconds",
         "Passes through 1 more enemy."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Divergence",
       "requirements": [
@@ -58567,7 +59874,38 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Hecaton Machine Gun. Can Glimmer the \"Sunlight Shower\" tech."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -58635,12 +59973,43 @@ window.VS_DATA = {
       "level_ups": [
         "Fires exploding projectiles. Can glimmer the \"Ballistic Missiles\" tech.",
         "Base Damage up by 5.",
-        "Pass through 1 more enemy.",
+        "Passes through 1 more enemy.",
         "Base Speed up by 10%.",
         "Base Damage up by 5.",
         "Cooldown reduced by 0.3 seconds."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Hydra Cannon",
       "requirements": [
@@ -58702,12 +60071,43 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Super Missile. Can glimmer the \"Artificial Hailstorm\" tech.",
         "Base Damage up by 5.",
-        "Pass through 2 more enemies.",
+        "Passes through 2 more enemies.",
         "Base Speed up by 20%.",
         "Base Damage up by 5.",
         "Cooldown reduced by 0.5 seconds."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "20"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Hyperion Bazooka",
       "requirements": [
@@ -58770,7 +60170,32 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Hydra Cannon. Can glimmer the \"Cosmic Rave\" tech."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -58842,7 +60267,32 @@ window.VS_DATA = {
         "Fires 1 more projectile. Base Damage up by 2.5.",
         "Fires 1 more projectile. Cooldown reduced by 0.3 seconds."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Pendragon",
       "requirements": [
@@ -58905,14 +60355,39 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Eagle Gun. Can glimmer the \"Bounding Shot\" tech.",
         "Base Damage up by 5.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Damage up by 5.",
         "Base Damage up by 5.",
         "Base Damage up by 5.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Damage up by 5."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -58972,14 +60447,51 @@ window.VS_DATA = {
       "level_ups": [
         "Shadow clones strike nearby enemies. Can glimmer the \"Moonfall Slash\" tech.",
         "Base Area up by 25%.",
-        "Effect lasts 0.1 seconds longer. Cooldown reduced by 0.1 seconds.",
+        "Effect lasts 0.1 seconds longer. Cooldown reduced by 0.3 seconds.",
         "Fires 1 more projectile.",
         "Base Damage up by 10.",
         "Fires 1 more projectile.",
-        "Effect lasts 0.1 seconds longer. Cooldown reduced by 0.1 seconds.",
+        "Effect lasts 0.1 seconds longer. Cooldown reduced by 0.3 seconds.",
         "Base Area up by 25%."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Jetstream",
       "requirements": [
@@ -59049,9 +60561,46 @@ window.VS_DATA = {
         "Cooldown reduced by 0.5 seconds.",
         "Base Area up by 25%.",
         "Cooldown reduced by 0.5 seconds.",
-        "Base Area up by 25%."
+        "Base Damage up by 2.5."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -59122,7 +60671,32 @@ window.VS_DATA = {
         "Base Damage up by 5.",
         "Base Damage up by 5."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Gekkabijin",
       "requirements": [
@@ -59187,13 +60761,38 @@ window.VS_DATA = {
         "Evolved Twin Dragon. Can glimmer the \"Scattered Petals\" tech.",
         "Cooldown reduced by 0.5 seconds.",
         "Base Damage up by 5.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Damage up by 5.",
         "Base Damage up by 5.",
         "Cooldown reduced by 0.5 seconds.",
-        "Fires 1 more projectiles."
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -59270,7 +60869,32 @@ window.VS_DATA = {
         "Cooldown reduced by 0.2 seconds. Base Damage up by 5.",
         "Effect lasts 0.5 seconds longer. Base Damage up by 5."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Falconwind",
       "requirements": [
@@ -59344,7 +60968,32 @@ window.VS_DATA = {
         "Critical damage increases by an additional 100%.",
         "Effect lasts 0.5 seconds longer."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Critical Chance",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "1"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -59414,15 +61063,34 @@ window.VS_DATA = {
       "description": "Strikes at the nearest enemies. Can glimmer the \"Blood Rage\" tech: damage x2, area x2.",
       "level_ups": [
         "Strikes at the nearest enemies. Can glimmer the \"Blood Rage\" tech: damage x2, area x2.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Damage up by 4.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Cooldown reduced by 1 seconds.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Damage up by 4.",
-        "Fires 1 more projectiles."
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Blood Chalice",
       "requirements": [
@@ -59478,15 +61146,34 @@ window.VS_DATA = {
       "description": "Evolved Sanguine Star. Can glimmer the \"Scarlet Harbinger\" tech: damage affected by Greed, might steal hearts.",
       "level_ups": [
         "Evolved Sanguine Star. Can glimmer the \"Scarlet Harbinger\" tech: damage affected by Greed, might steal hearts.",
-        "Fires 2 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Area up by 10%. Base Damage up by 2.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Cooldown reduced by 0.5 seconds.",
-        "Fires 2 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Area up by 10%. Base Damage up by 2.",
-        "Fires 1 more projectiles."
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -59549,7 +61236,32 @@ window.VS_DATA = {
         "Fires 1 more projectile.",
         "Base Damage up by 3."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Feather Spear",
       "requirements": [
@@ -59610,13 +61322,38 @@ window.VS_DATA = {
       "description": "Evolved Glaive. Can glimmer the \"Stardust\" tech.",
       "level_ups": [
         "Evolved Glaive. Can glimmer the \"Stardust\" tech.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Area up by 10%.",
         "Base Damage up by 6.",
         "Base Area up by 10%.",
-        "Fires 1 more projectiles."
+        "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "Max Weapon",
       "trans_result": "Lohengrin",
       "requirements": [
@@ -59678,7 +61415,32 @@ window.VS_DATA = {
       "level_ups": [
         "Evolved Feather Spear. Can glimmer the \"Triumvirate\" tech: damage x3."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "5",
+          "max": "5"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        }
+      ],
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
@@ -59745,7 +61507,26 @@ window.VS_DATA = {
         "Base Damage up by 5.",
         "Fires 1 more projectile."
       ],
-      "limit_break": [],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.25%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
+        }
+      ],
       "trans_conditions": "Special",
       "trans_result": "Rings of Calamity",
       "requirements": [],
@@ -59834,21 +61615,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
-          "stat": "Duration",
-          "value": "100ms",
-          "rarity": "1",
-          "max": "5000ms"
-        },
-        {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -59946,27 +61727,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5000ms"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Weapon",
@@ -60024,27 +61805,27 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5000ms"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -60121,33 +61902,33 @@ window.VS_DATA = {
       "description": "Creates a zone of flames in the faced direction. Empowered by enemy kills.",
       "level_ups": [
         "Creates a zone of flames in the faced direction. Empowered by enemy kills.",
-        "Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds.",
+        "Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds",
         "Base Damage up by 5.",
-        "Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds.",
+        "Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds",
         "Base Damage up by 5.",
         "Base Area up by 20%.",
-        "Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds.",
+        "Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds",
         "Base Damage up by 5.",
-        "Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds."
+        "Effect lasts 0.5 seconds longer. Cooldown increased by 1 seconds"
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         }
       ],
       "trans_conditions": "Max Required",
@@ -60213,21 +61994,21 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 seconds"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -60291,49 +62072,49 @@ window.VS_DATA = {
       "description": "Flings curving bananas. 1 in 6 chance to critically hit and explode.",
       "level_ups": [
         "Flings curving bananas. 1 in 6 chance to critically hit and explode.",
-        "Fires 1 more projectiles.",
+        "Fires 1 more projectile.",
         "Base Speed up by 20%.",
         "Base Damage up by 5.",
-        "Fires 1 more projectiles. Cooldown reduced by 0.1 seconds.",
+        "Fires 1 more projectile. Cooldown reduced by 0.1 seconds.",
         "Base Speed up by 20%.",
         "Base Damage up by 5.",
         "Base Speed up by 20%.",
-        "Fires 1 more projectiles. Cooldown reduced by 0.1 seconds."
+        "Fires 1 more projectile. Cooldown reduced by 0.1 seconds."
       ],
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 Seconds"
+          "max": "5000"
         },
         {
-          "stat": "Chance",
-          "value": "0.025",
+          "stat": "Critical Chance",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "1"
         }
@@ -60424,39 +62205,33 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         },
         {
           "stat": "Duration",
-          "value": "1",
+          "value": "+100%",
           "rarity": "1",
-          "max": "5.0 Seconds"
-        },
-        {
-          "stat": "Chance",
-          "value": "0.025",
-          "rarity": "5",
-          "max": "1"
+          "max": "5000"
         }
       ],
       "trans_conditions": "",
@@ -60544,25 +62319,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         }
@@ -60622,25 +62397,25 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Amount",
-          "value": "1",
+          "value": "+1",
           "rarity": "1",
           "max": "10"
         },
         {
           "stat": "Speed",
-          "value": "0.05",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         }
@@ -60706,19 +62481,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.025",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         }
@@ -60779,19 +62554,19 @@ window.VS_DATA = {
       "limit_break": [
         {
           "stat": "Might",
-          "value": "0.20.05",
+          "value": "+0.25%",
           "rarity": "10",
           "max": ""
         },
         {
           "stat": "Area",
-          "value": "0.025",
+          "value": "+2.5%",
           "rarity": "5",
           "max": "5"
         },
         {
           "stat": "Speed",
-          "value": "0.025",
+          "value": "+5%",
           "rarity": "10",
           "max": "3"
         }
@@ -62436,7 +64211,9 @@ window.VS_DATA = {
       "category": "Special",
       "method": "Hidden",
       "description": "",
-      "level_ups": [],
+      "level_ups": [
+        ""
+      ],
       "limit_break": [],
       "trans_conditions": "Shaft",
       "trans_result": null,
@@ -62592,7 +64369,9 @@ window.VS_DATA = {
       "category": "Special",
       "method": "Hidden",
       "description": "",
-      "level_ups": [],
+      "level_ups": [
+        ""
+      ],
       "limit_break": [],
       "trans_conditions": "Gros Michel",
       "trans_result": null,
@@ -62619,10 +64398,19 @@ window.VS_DATA = {
       "name": "Sossoldi",
       "icon": "assets/icons/weapons/sossoldi.png?v=0703b066",
       "sprite": "",
-      "category": "Special",
+      "category": "Gift",
       "method": "Hidden",
-      "description": "",
-      "level_ups": [],
+      "description": "Projectiles improve based on amount of coins collected in the current run.",
+      "level_ups": [
+        "Projectiles improve based on amount of coins collected in the current run.",
+        "Fires 1 more projectile.",
+        "Fires 1 more projectile.",
+        "Fires 1 more projectile.",
+        "Passes through 2 more enemies.",
+        "Fires 1 more projectile.",
+        "Fires 1 more projectile.",
+        "Passes through 2 more enemies."
+      ],
       "limit_break": [],
       "trans_conditions": "Outer Saboteur",
       "trans_result": null,

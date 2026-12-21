@@ -1,0 +1,43 @@
+{
+  "_doc": "Weapon text where build-data does not take the game-generated value as-is (tools/level-text.mjs via weapons.factual.json). Everything else copies the game exactly, slips included (user 2026-12-21). keep_app_desc = level-1 description stays the CSV text; append_app_desc = game description + the CSV text after it; keep_app_levels = the whole level_ups list stays CSV. Each entry names why.",
+  "keep_app_desc": {
+    "Ukoback": "user 2026-12-21: familiars keep the app's behaviour/attack explanation; game text is a one-liner",
+    "Bitterfly": "user 2026-12-21: familiar",
+    "Alleged Ghost": "user 2026-12-21: familiar",
+    "Imp": "user 2026-12-21: familiar",
+    "Wood Rod": "user 2026-12-21: familiar",
+    "Pumpkin": "user 2026-12-21: familiar",
+    "Faerie": "user 2026-12-21: familiar",
+    "Sacred Cardinal": "user 2026-12-21: familiar",
+    "Sacred Dragon": "user 2026-12-21: familiar",
+    "Sacred Tiger": "user 2026-12-21: familiar",
+    "Sacred Turtle": "user 2026-12-21: familiar",
+    "Sorbetto": "game description empty",
+    "Sarabande of Healing": "game description empty",
+    "Game Killer": "game description empty",
+    "Heart of Fire": "game description empty",
+    "Out of Bounds": "game description empty",
+    "Divine Bloodline": "game description empty",
+    "Blood Astronomia": "game description empty",
+    "Wandering the Jet Black": "game description empty",
+    "Insatiable": "game description empty",
+    "Acquazzone": "game description empty",
+    "Bananastrophe": "game description empty",
+    "Shaft Orb": "game description is a '-' placeholder",
+    "Neutron Bomb": "game text 'This one doesn't bounce.' is a joke line on the pickup record, not a description"
+  },
+  "append_app_desc": {
+    "Speculo Raging Fire": "user 2026-12-21: game line + what it mirrors",
+    "Speculo Ice Fang": "user 2026-12-21: Gemini counterpart",
+    "Speculo Gale Force": "user 2026-12-21: Gemini counterpart",
+    "Speculo Rock Riot": "user 2026-12-21: Gemini counterpart",
+    "Speculo Fulgur": "user 2026-12-21: Gemini counterpart",
+    "Speculo Keremet Bubbles": "user 2026-12-21: Gemini counterpart",
+    "Speculo Hex": "user 2026-12-21: Gemini counterpart",
+    "Speculo Refectio": "user 2026-12-21: Gemini counterpart",
+    "Speculo Globus": "user 2026-12-21: Gemini counterpart"
+  },
+  "keep_app_levels": {
+    "Penshin Fatcha": "form-swap weapon: game has one level record; the app's second line explains that bonuses carry over between forms (evolution loose end, MIGRATION_PLAN NEXT 4)"
+  }
+}
