@@ -64552,6 +64552,343 @@ window.VS_DATA = {
       ],
       "conflict": [],
       "arcana": []
+    },
+    {
+      "name": "Garneton",
+      "icon": "assets/icons/weapons/garneton.png?v=bbc43378",
+      "sprite": "",
+      "category": "Base",
+      "method": "Evolution",
+      "description": "Fires a volley of bouncy cannonballs.",
+      "level_ups": [
+        "Fires a volley of bouncy cannonballs.",
+        "Fires 1 more projectile.",
+        "Base Area up by 20%. Base Damage up by 10.",
+        "Base Area up by 20%. Passes through 1 more enemy.",
+        "Fires 1 more projectile.",
+        "Base Area up by 20%. Base Damage up by 10.",
+        "Base Area up by 20%. Passes through 1 more enemy.",
+        "Cooldown reduced by 1 seconds."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
+        }
+      ],
+      "trans_conditions": "Max Required",
+      "trans_result": "Carnagon Heart",
+      "requirements": [
+        "Spinach"
+      ],
+      "final_state": "Carnagon Heart",
+      "ode_category": null,
+      "arcana_ratings": {},
+      "rarity": 60,
+      "affinity_groups": [],
+      "affinity": [],
+      "conflict": [],
+      "arcana": []
+    },
+    {
+      "name": "Carnagon Heart",
+      "icon": "assets/icons/weapons/carnagon_heart.png?v=1e168b50",
+      "sprite": "",
+      "category": "Evolution",
+      "method": null,
+      "description": "Evolved Garneton. Cannonballs pierce enemies and explode.",
+      "level_ups": [
+        "Evolved Garneton. Cannonballs pierce enemies and explode."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
+        }
+      ],
+      "trans_conditions": "",
+      "trans_result": null,
+      "requirements": [],
+      "final_state": "Carnagon Heart",
+      "ode_category": null,
+      "arcana_ratings": {},
+      "rarity": 0,
+      "affinity_groups": [],
+      "affinity": [],
+      "conflict": [],
+      "arcana": []
+    },
+    {
+      "name": "Mart-Hello",
+      "icon": "assets/icons/weapons/mart-hello.png?v=2de63d8b",
+      "sprite": "",
+      "category": "Base",
+      "method": "Evolution",
+      "description": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy. Can deal Luck-based critical damage.",
+      "level_ups": [
+        "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy. Can deal Luck-based critical damage.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 10.",
+        "Projectiles bounce 1 more time. Base Damage up by 10.",
+        "Fires 1 more projectile.",
+        "Base Damage up by 10.",
+        "Projectiles bounce 1 more time. Base Damage up by 10.",
+        "Fires 1 more projectile."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Pierce",
+          "value": "+1",
+          "rarity": "5",
+          "max": "10"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
+        }
+      ],
+      "trans_conditions": "Max Required",
+      "trans_result": "Hammer-Dah",
+      "requirements": [
+        "Parm Aegis"
+      ],
+      "final_state": "Hammer-Dah",
+      "ode_category": null,
+      "arcana_ratings": {},
+      "rarity": 100,
+      "affinity_groups": [],
+      "affinity": [],
+      "conflict": [],
+      "arcana": []
+    },
+    {
+      "name": "Hammer-Dah",
+      "icon": "assets/icons/weapons/hammer-dah.png?v=0fd2b36a",
+      "sprite": "",
+      "category": "Evolution",
+      "method": null,
+      "description": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable.",
+      "level_ups": [
+        "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
+        }
+      ],
+      "trans_conditions": "",
+      "trans_result": null,
+      "requirements": [],
+      "final_state": "Hammer-Dah",
+      "ode_category": null,
+      "arcana_ratings": {},
+      "rarity": 0,
+      "affinity_groups": [],
+      "affinity": [],
+      "conflict": [],
+      "arcana": []
+    },
+    {
+      "name": "Vergamena",
+      "icon": "assets/icons/weapons/vergamena.png?v=41bd464e",
+      "sprite": "",
+      "category": "Base",
+      "method": null,
+      "description": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration.",
+      "level_ups": [
+        "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration.",
+        "Effect lasts 0.5 seconds longer. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile. Base Damage up by 10.",
+        "Base Area up by 15%. Base Speed up by 40%.",
+        "Fires 1 more projectile. Base Damage up by 10.",
+        "Effect lasts 0.5 seconds longer. Cooldown reduced by 0.5 seconds.",
+        "Fires 1 more projectile. Base Damage up by 10.",
+        "Base Area up by 15%. Base Speed up by 40%."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "6000"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
+        }
+      ],
+      "trans_conditions": "",
+      "trans_result": null,
+      "requirements": [],
+      "final_state": "Vergamena",
+      "ode_category": null,
+      "arcana_ratings": {},
+      "rarity": 20,
+      "affinity_groups": [],
+      "affinity": [],
+      "conflict": [],
+      "arcana": []
+    },
+    {
+      "name": "One Disserting Angel",
+      "icon": "assets/icons/weapons/one_disserting_angel.png?v=b66ee1cd",
+      "sprite": "",
+      "category": "Evolution",
+      "method": null,
+      "description": "Evolved Vergamena. Generates absolutely terrifying damaging zones.",
+      "level_ups": [
+        "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+      ],
+      "limit_break": [
+        {
+          "stat": "Might",
+          "value": "+0.5%",
+          "rarity": "10",
+          "max": ""
+        },
+        {
+          "stat": "Area",
+          "value": "+2.5%",
+          "rarity": "10",
+          "max": "10"
+        },
+        {
+          "stat": "Speed",
+          "value": "+5%",
+          "rarity": "10",
+          "max": "3"
+        },
+        {
+          "stat": "Duration",
+          "value": "+100%",
+          "rarity": "1",
+          "max": "6000"
+        },
+        {
+          "stat": "Amount",
+          "value": "+1",
+          "rarity": "1",
+          "max": "20"
+        }
+      ],
+      "trans_conditions": "",
+      "trans_result": null,
+      "requirements": [],
+      "final_state": "One Disserting Angel",
+      "ode_category": null,
+      "arcana_ratings": {},
+      "rarity": 0,
+      "affinity_groups": [],
+      "affinity": [],
+      "conflict": [],
+      "arcana": []
     }
   ],
   "passives": [

@@ -1,0 +1,74 @@
+{
+ "Carnagon Heart": {
+  "wid": "EX_CANNON2",
+  "texture": "tps_lossless_icons",
+  "frame": "ex_cannon2.png",
+  "rect": [
+   250,
+   268,
+   16,
+   16
+  ],
+  "datamine": "1.17.127"
+ },
+ "Garneton": {
+  "wid": "EX_CANNON1",
+  "texture": "tps_lossless_icons",
+  "frame": "ex_cannon1.png",
+  "rect": [
+   0,
+   128,
+   16,
+   16
+  ],
+  "datamine": "1.17.127"
+ },
+ "Hammer-Dah": {
+  "wid": "EX_HAMMER2",
+  "texture": "tps_lossless_icons",
+  "frame": "ex_hammer2.png",
+  "rect": [
+   40,
+   354,
+   18,
+   18
+  ],
+  "datamine": "1.17.127"
+ },
+ "Mart-Hello": {
+  "wid": "EX_HAMMER1",
+  "texture": "tps_lossless_icons",
+  "frame": "ex_hammer1.png",
+  "rect": [
+   60,
+   371,
+   18,
+   18
+  ],
+  "datamine": "1.17.127"
+ },
+ "One Disserting Angel": {
+  "wid": "EX_VERGAMENA2",
+  "texture": "tps_lossless_icons",
+  "frame": "ex_vergamena2A.png",
+  "rect": [
+   430,
+   282,
+   16,
+   16
+  ],
+  "datamine": "1.17.127"
+ },
+ "Vergamena": {
+  "wid": "EX_VERGAMENA1",
+  "texture": "tps_lossless_icons",
+  "frame": "ex_vergamena1.png",
+  "rect": [
+   412,
+   282,
+   16,
+   16
+  ],
+  "datamine": "1.17.127"
+ }
+}

@@ -13,6 +13,8 @@
 //        existsSync would miss on Windows. Missing/miscased .png = FAIL; a missing character
 //        _sprite.gif is only a WARN (charSpriteHTML falls back gif -> static -> icon, no broken image).
 //
+// --staged: section [3] reads the staged data.js (pre-commit hook: assets ship in the same commit as the data).
+//
 // Exit code is non-zero if anything FAILS, so it can gate a push (or a git pre-push hook). This does
 // NOT replace the manual on-device check — it's the fast automated floor beneath it.
 
@@ -70,7 +72,11 @@ try {
 // existence only if git is unavailable.
 console.log('\n[3] icon asset references (data.js)');
 try {
-  const js = readFileSync(join(ROOT, 'data/data.js'), 'utf8');
+  // --staged (pre-commit hook): check the data.js being committed against the index, so an icon is
+  // committed in the same commit as the data that needs it.
+  const js = process.argv.includes('--staged')
+    ? execSync('git show :data/data.js', { cwd: ROOT, maxBuffer: 64 << 20 }).toString()
+    : readFileSync(join(ROOT, 'data/data.js'), 'utf8');
   // Paths sit inside JSON strings, so match up to the closing quote. Filenames are sanitized to
   // lowercase/underscores but a few include & (e.g. charlotte_&_jonathan_sprite.gif).
   const refs = [...new Set(js.match(/assets\/icons\/[^"]+?\.(?:png|gif)/g) || [])];

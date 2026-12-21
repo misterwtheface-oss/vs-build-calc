@@ -6,5 +6,9 @@ S="$(git rev-parse --show-toplevel)/../tools/app/stamp_cache.py"
 [ -f "$S" ] || { echo "pre-commit: $S not found (A-cache-bust)"; exit 1; }
 python "$S" . || { echo "pre-commit: stamp_cache failed"; exit 1; }
 git add index.html
+# Assets ship with the code that needs them: every icon the staged data.js references must be in this commit.
+if git diff --cached --name-only | grep -q '^data/data.js$'; then
+  node tools/preflight.mjs --staged || { echo "pre-commit: stage the icons data.js needs (git add assets/icons/...)"; exit 1; }
+fi
 [ -f sw.js ] && git add sw.js
 exit 0
