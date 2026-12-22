@@ -13,6 +13,13 @@
  * Arcana: the app shows the card, not the Collection tile (SetArcana draws a tps_props numeral on frameG/frameH,
  * PROCEDURAL_MAP § Collection tile frame), so an arcana tile is the bare ArcanaData texture + frameName card
  * (randomazzo, 56x80) at CARD_SCALE, matched by name (game "<numeral> - <name>", app "<name> (<numeral>)").
+ * Characters: the app's sprite_static + sprite_gif = the game's walk animation (L3 CharacterController.SetupAnimation,
+ * PROCEDURAL_MAP § Character walk animation): frames = skin spriteName with "01.png" -> 01..walkingFrames on its
+ * textureName sheet, fps = walkFrameRate ?? 8, looping; drawn on their pivots at CHAR_SCALE. The still is frame 01 on
+ * the same canvas. App name -> CharacterData id via the game's character names (I2 characterLang prefix + charName +
+ * surname, "(Variant)" stripped), name_aliases.json "character_aliases" where the names differ; the skin is the one
+ * named by the app's "(Prefix)"/suffix (I2 skinLang) or, failing that, the one whose startingWeapon is the app
+ * character's starting weapon. The select-screen card (icon) is not on this route yet.
  *
  *   node tools/icons-from-game.mjs --manifest [--write] every app weapon, passive, arcana -> data/generated/icon_manifest.json
  *                                                       (report only without --write; unresolved listed, nothing
@@ -28,6 +35,7 @@ import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { locTerms } from './loc-terms.mjs';
 
 const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATAMINE_ROOT = process.env.VS_DATAMINE_ROOT || join(REPO_ROOT, '..');
@@ -38,6 +46,7 @@ const UI_SHEET = 'UI';
 const FRAME_UNITS = 84, ICON_UNITS_PER_PX = 2 * 1.6, PX_PER_UNIT = 2.5;   // prefab, SetIconSizes, our output
 const FRAME_PX = FRAME_UNITS * PX_PER_UNIT, ICON_SCALE = Math.round(ICON_UNITS_PER_PX * PX_PER_UNIT);   // 210, 8
 const CARD_SCALE = 4;   // arcana card 56x80 -> 224x320, the size of most existing card files
+const CHAR_SCALE = 4;   // character sprites: the old sprite files were the game sprite at 4x
 
 const args = process.argv.slice(2);
 if (!args.length) { console.error('usage: node tools/icons-from-game.mjs --manifest [--write] | --render [dir] | --apply [dir]'); process.exit(2); }
@@ -50,13 +59,17 @@ const datamine = readFileSync(join(DATAMINE_ROOT, '_vs_extract/_export/VERSION.t
 const stripPng = s => s.replace(/\.png$/, '');
 const rel = p => p.replace(/\\/g, '/');
 
+// Sheets: Resources/spritesheets first, else the one <texture>.png (with its .meta) under BundledAssets or
+// App/Art/Sprites (character sheets live there; Texture2D/ holds meta-less duplicates and is not searched).
+let sheetIndex;
 function findSheet(texture) {
   const base = join(ASSETS, 'Resources/spritesheets', texture + '.png');
   if (existsSync(base)) return base;
-  const hits = readdirSync(join(ASSETS, 'BundledAssets'), { recursive: true })
-    .filter(p => p.replace(/\\/g, '/').split('/').pop() === texture + '.png');
+  sheetIndex ??= ['BundledAssets', 'App/Art/Sprites'].flatMap(d => readdirSync(join(ASSETS, d), { recursive: true })
+    .filter(p => p.endsWith('.png.meta')).map(p => join(ASSETS, d, p.slice(0, -5))));
+  const hits = sheetIndex.filter(p => rel(p).split('/').pop() === texture + '.png');
   if (hits.length !== 1) throw new Error(`sheet ${texture}.png: ${hits.length} matches`);
-  return join(ASSETS, 'BundledAssets', hits[0]);
+  return hits[0];
 }
 
 function appData() {
@@ -118,6 +131,70 @@ function buildManifest() {
     return { id: hit[0], source: 'ArcanaData', texture: r.texture, sprite: stripPng(r.frameName),
       frame: null, frame_from: 'card (no frame)', scale: CARD_SCALE };
   });
+  // Characters (rule in the header): app name -> CharacterData id + skin -> walk frames.
+  const OUT_DIR = join(DATAMINE_ROOT, '_vs_extract/OUTPUT');
+  const charFiles = [join(base, 'CHARACTER_DATA.json'),
+    ...readdirSync(base).filter(f => /^characterData_.*\.json$/.test(f)).map(f => join(base, f)),
+    ...readdirSync(join(OUT_DIR, 'dlc')).flatMap(d => readdirSync(join(OUT_DIR, 'dlc', d))
+      .filter(f => /^characterData_.*\.json$/.test(f)).map(f => join(OUT_DIR, 'dlc', d, f)))];
+  const chars = {};
+  for (const f of charFiles) for (const [id, v] of Object.entries(readJson(f))) {
+    const e = Array.isArray(v) ? v[0] : v;
+    if (e && !chars[id]) chars[id] = e;
+  }
+  const loc = locTerms(join(OUT_DIR, 'I2Languages.asset'));
+  const norm = s => (s ?? '').normalize('NFC').toLowerCase().replace(/[’]/g, "'").replace(/["()]/g, '').replace(/\s+/g, ' ').trim();
+  const byFull = {}, byBase = {};
+  for (const [id, e] of Object.entries(chars)) {
+    const L = loc.character?.[id] ?? {};
+    const [p, c, s] = [L.prefix ?? e.prefix, L.charName ?? e.charName, L.surname ?? e.surname];
+    (byFull[norm([p, c, s].filter(Boolean).join(' '))] ??= new Set()).add(id);
+    (byBase[norm([c, s].filter(Boolean).join(' '))] ??= new Set()).add(id);
+  }
+  const charAliases = readJson(join(REPO_ROOT, 'data/overlays/name_aliases.json')).character_aliases ?? {};
+  const pad2 = n => String(n).padStart(2, '0');
+  for (const c of D.characters) add('character', { ...c, icon: c.sprite_static }, () => {
+    const pre = c.name.match(/^\(([^)]*)\)\s*/)?.[1], suf = c.name.match(/\s\(([^)]*)\)$/)?.[1];
+    const solo = / - Solo\b/.test(c.name) ? 'solo' : null;   // app "X - Solo (W)" = the skin I2 suffixes "(solo)"
+    const bare = c.name.replace(/^\([^)]*\)\s*/, '').replace(/\s\([^)]*\)$/, '').replace(/ - Solo$/, '');
+    let [id, skinType] = (charAliases[c.name] ?? '').split('/');
+    if (!id) {
+      const hit = [...(byFull[norm(c.name)] ?? byFull[norm(bare)] ?? byBase[norm(bare)] ?? [])];
+      if (hit.length !== 1) return { error: `CharacterData name match ${hit.length}${hit.length ? ` (${hit.join(', ')})` : ''}` };
+      id = hit[0];
+    }
+    const rec = chars[id];
+    if (!rec) return { error: `alias ${id}: no CharacterData` };
+    const skins = rec.skins ?? [];
+    if (!skinType) {
+      // 1) skins the app name tags (skin name / suffix / I2 prefix+suffix), narrowed by starting weapon if several;
+      // 2) else the skin with the app's starting weapon, among skins whose visible tags the app name carries.
+      const tags = [pre, suf, solo].filter(Boolean).map(norm);
+      const shown = s => [s.suffix, loc.skin?.[s.skinType]?.prefix, loc.skin?.[s.skinType]?.suffix].map(norm).filter(Boolean);
+      // A skin's weapon may be the "(Solo)" copy of the app's weapon (Para Kooleo forms: EX_PENSHIN_STATICn).
+      const wname = c.starting_weapons?.[0], wid = bridge[wname]?.wid;
+      const sameWeapon = s => !!s.startingWeapon && (s.startingWeapon === wid
+        || weaponsAll[s.startingWeapon]?.real_name?.replace(/ \(Solo\)$/, '') === wname);
+      const visible = s => shown(s).every(n => tags.includes(n));
+      const alt = skins.filter(s => s.skinType !== 'DEFAULT' && visible(s));
+      let hit = alt.filter(s => [norm(s.name), ...shown(s)].some(n => n && tags.includes(n)));
+      if (hit.length > 1) hit = hit.filter(sameWeapon);
+      if (!hit.length && wname) hit = alt.filter(sameWeapon);
+      if (hit.length > 1) return { error: `${id}: skins ${hit.map(s => s.skinType).join(', ')}` };
+      skinType = hit[0]?.skinType;
+    }
+    const skin = skinType ? skins.find(s => s.skinType === skinType) : null;
+    if (skinType && !skin) return { error: `${id}: no skin ${skinType}` };
+    const sd = skin ?? rec;
+    const texture = sd.textureName ?? rec.textureName, spriteName = sd.spriteName ?? rec.spriteName;
+    const n = sd.walkingFrames ?? rec.walkingFrames ?? 0;
+    const frames = n > 0 ? Array.from({ length: n }, (_, i) => stripPng(spriteName.replace('01.png', '')) + pad2(i + 1))
+      : [stripPng(spriteName)];
+    // no walk frame on the sheet (spriteName without "01.png") -> the game keeps the static spriteName sprite
+    return { id, skin: skin?.skinType ?? 'DEFAULT', source: 'CharacterData', texture, sprite: frames[0], frames, still: stripPng(spriteName),
+      fps: sd.walkFrameRate ?? 8, scale: CHAR_SCALE, frame: null, frame_from: `walk ${frames.length}f`,
+      gif: c.sprite_gif?.split('?')[0] };
+  });
   const doc = { _comment: 'GENERATED by tools/icons-from-game.mjs --manifest — do not edit. App icon -> game sprite + '
     + 'Collection frame (L3 CollectionItemUI.SetData/SetItem). Render: --render.', datamine,
     _unresolved: unresolved, tiles: out };
@@ -142,14 +219,19 @@ function render(dir) {
       .trim().split('\n').map(l => JSON.parse(l));
   };
   const tiles = Object.values(doc.tiles);
-  const base = t => ({ icon: { sheet: findSheet(t.texture), sprite: t.sprite },
-    frame: t.frame ? { sheet: ui, sprite: t.frame } : null });
   const size = t => t.frame ? { frame_size: FRAME_PX, icon_scale: ICON_SCALE } : { icon_scale: t.scale ?? 1 };
-  // review only: a native-size pass scored against the current file separates new art from the geometry change
-  const cmp = run(tiles.map((t, i) => ({ ...base(t), out: join(tmp, `${i}.png`),
-    compare: existsSync(join(REPO_ROOT, t.file)) ? join(REPO_ROOT, t.file) : undefined })));
-  tiles.forEach((t, i) => { t.diff = cmp[i].diff; });
-  const res = run(tiles.map(t => ({ ...base(t), out: join(dir, t.file), ...size(t) })));
+  // each tile is scored against the current app file (review page: same / changed / new)
+  const compare = t => existsSync(join(REPO_ROOT, t.file)) ? join(REPO_ROOT, t.file) : undefined;
+  const job = t => t.frames
+    ? { frames: t.frames.map(sprite => ({ sheet: findSheet(t.texture), sprite })), fps: t.fps, icon_scale: t.scale,
+        skip_missing: true, ignore_case: true, fallback: { sheet: findSheet(t.texture), sprite: t.still },
+        out: join(dir, t.gif), still: join(dir, t.file), compare: compare(t) }
+    : { icon: { sheet: findSheet(t.texture), sprite: t.sprite }, frame: t.frame ? { sheet: ui, sprite: t.frame } : null,
+        out: join(dir, t.file), ...size(t), compare: compare(t) };
+  const res = run(tiles.map(job));
+  tiles.forEach((t, i) => { t.diff = res[i].diff; });
+  // SpriteManager.GetAnimationFrames skips a frame name the sheet lacks (LogWarning), so the walk does too
+  for (const r of res) if (r.skipped?.length) console.log(`  skipped missing frames ${r.skipped.join(', ')} (${rel(r.out)})`);
   console.log(`rendered ${res.length} tiles -> ${rel(dir)}`);
   reviewPage(dir, doc);
 }
@@ -160,9 +242,9 @@ function render(dir) {
 function reviewPage(dir, doc) {
   const uri = p => existsSync(p) ? `data:image/png;base64,${readFileSync(p).toString('base64')}` : '';
   const esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
-  const STATUS = [['art', 'Picture changes (game art differs from the current file)'],
-    ['size', 'Old file had a different size or crop'], ['same', 'Same picture (only the game geometry changes)']];
-  const status = t => t.diff === 0 ? 'same' : t.diff == null ? 'size' : 'art';
+  const STATUS = [['art', 'Changes (differs from the current app file)'], ['new', 'New (no current app file)'],
+    ['same', 'Unchanged (identical to the current app file)']];
+  const status = t => t.diff === 0 ? 'same' : t.diff == null ? 'new' : 'art';
   const card = t => `<figure><div class="pair"><img src="${uri(join(REPO_ROOT, t.file))}" alt=""><img src="${uri(join(dir, t.file))}" alt=""></div>`
     + `<figcaption>${esc(t.name)}<small>${esc(t.frame ?? t.kind)} · ${esc(t.frame_from)}</small></figcaption></figure>`;
   const section = ([key, label]) => {
@@ -198,12 +280,14 @@ function apply(dir) {
   const doc = readJson(MANIFEST);
   let n = 0;
   for (const t of Object.values(doc.tiles)) {
-    const src = join(dir, t.file);
-    if (!existsSync(src)) throw new Error(`${t.name}: no rendered tile at ${rel(src)} (run --render first)`);
-    copyFileSync(src, join(REPO_ROOT, t.file));
-    n++;
+    for (const f of [t.file, t.gif].filter(Boolean)) {
+      const src = join(dir, f);
+      if (!existsSync(src)) throw new Error(`${t.name}: no rendered tile at ${rel(src)} (run --render first)`);
+      copyFileSync(src, join(REPO_ROOT, f));
+      n++;
+    }
   }
-  console.log(`applied ${n} tiles from ${rel(dir)}`);
+  console.log(`applied ${n} files from ${rel(dir)}`);
 }
 
 if (args[0] === '--manifest') buildManifest();

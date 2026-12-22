@@ -1,6 +1,15 @@
 {
   "_comment": "Curated app-name -> WID dispositions for the datamine join (MIGRATION_PLAN.md Phase 1). \"aliases\" force an app display-name to a specific WID (overrides auto-matching). \"app_only\" are app editorial/pickup entries with NO datamine weapon-stats (excluded from the factual pipeline, no warning). \"collision_overrides\" pin an ambiguous shared real_name to a chosen WID.",
   "aliases": {},
+  "_character_aliases": "App character name -> CharacterData id (or id/SKINTYPE) where the game's names differ or also match hidden follower records; read by tools/icons-from-game.mjs.",
+  "character_aliases": {
+    "Mask of the Red Death": "NOSTRO",
+    "Bats Bats Bats": "BATSBATSBATS",
+    "Jamon Jato": "JAMANJATO",
+    "Lucia Zero": "FB_LUCIA",
+    "Stella & Loretta Lecarde": "TP_STELLA_AND_LORETTA",
+    "Loretta & Stella Lecarde": "TP_LORETTA_AND_STELLA"
+  },
   "collision_overrides": {},
   "app_only": [
     "Barrier",

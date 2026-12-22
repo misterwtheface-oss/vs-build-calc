@@ -18,6 +18,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { locTerms } from './loc-terms.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO = join(__dirname, '..');
@@ -27,34 +28,8 @@ const OUT_CORPUS = join(REPO, 'data/generated/loc_names.json');
 const OUT_REPORT = join(REPO, 'LOC_NAME_VALIDATION.md');   // local-only (gitignored)
 const doWrite = process.argv.includes('--write');
 
-// ── Parse I2Languages: for each `- Term: <ns>/{ID}<field>` grab the FIRST Languages entry (English).
-const lines = readFileSync(I2, 'utf8').split('\n');
-const termRe = /^\s*- Term:\s*([a-zA-Z]+)Lang\/\{([^}]+)\}([a-zA-Z]+)\s*$/;
-function unquote(v) {
-  v = v.trim();
-  if (v.length >= 2 && v[0] === v[v.length - 1] && (v[0] === "'" || v[0] === '"')) {
-    const q = v[0]; v = v.slice(1, -1);
-    if (q === "'") v = v.replace(/''/g, "'");
-  }
-  return v;
-}
-// terms[ns][id][field] = english
-const terms = {};
-for (let i = 0; i < lines.length; i++) {
-  const m = termRe.exec(lines[i]);
-  if (!m) continue;
-  const [, ns, id, field] = m;
-  let j = i + 1;
-  while (j < lines.length && !lines[j].includes('Languages:') && !termRe.test(lines[j])) j++;
-  if (j < lines.length && lines[j].includes('Languages:')) {
-    let k = j + 1;
-    while (k < lines.length && !lines[k].trimStart().startsWith('- ')) k++;
-    if (k < lines.length) {
-      (terms[ns] ??= {})[id] ??= {};
-      terms[ns][id][field] = unquote(lines[k].trimStart().slice(2));
-    }
-  }
-}
+// terms[ns][id][field] = english (shared parser: tools/loc-terms.mjs)
+const terms = locTerms(I2);
 const nameSet = ns => new Set(Object.values(terms[ns] || {}).map(o => o.name).filter(Boolean));
 // Loc arcana names carry a numeral PREFIX ("I - Gemini"); the app uses a suffix ("Gemini (I)").
 // Strip the leading "<numeral> - " so both reduce to the bare name.

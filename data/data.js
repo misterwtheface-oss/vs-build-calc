@@ -4,8 +4,8 @@ window.VS_DATA = {
     {
       "name": "Antonio Belpaese",
       "icon": "assets/icons/characters/antonio_belpaese.png?v=4e1c26d8",
-      "sprite_static": "assets/icons/characters/antonio_belpaese_sprite.png?v=2ebb96e2",
-      "sprite_gif": "assets/icons/characters/antonio_belpaese_sprite.gif?v=01ada0e2",
+      "sprite_static": "assets/icons/characters/antonio_belpaese_sprite.png?v=96b99890",
+      "sprite_gif": "assets/icons/characters/antonio_belpaese_sprite.gif?v=9864942b",
       "base_name": "Antonio Belpaese",
       "starting_weapons": [
         "Whip"
@@ -73,8 +73,8 @@ window.VS_DATA = {
     {
       "name": "Imelda Belpaese",
       "icon": "assets/icons/characters/imelda_belpaese.png?v=d0b17761",
-      "sprite_static": "assets/icons/characters/imelda_belpaese_sprite.png?v=31a6508f",
-      "sprite_gif": "assets/icons/characters/imelda_belpaese_sprite.gif?v=938c6d91",
+      "sprite_static": "assets/icons/characters/imelda_belpaese_sprite.png?v=07536534",
+      "sprite_gif": "assets/icons/characters/imelda_belpaese_sprite.gif?v=a39a1947",
       "base_name": "Imelda Belpaese",
       "starting_weapons": [
         "Magic Wand"
@@ -133,8 +133,8 @@ window.VS_DATA = {
     {
       "name": "(Unblinded) Imelda Belpaese",
       "icon": "assets/icons/characters/unblinded_imelda_belpaese.png?v=247d454c",
-      "sprite_static": "assets/icons/characters/unblinded_imelda_belpaese_sprite.png?v=a572241b",
-      "sprite_gif": "assets/icons/characters/unblinded_imelda_belpaese_sprite.gif?v=bb8fe4ad",
+      "sprite_static": "assets/icons/characters/unblinded_imelda_belpaese_sprite.png?v=3d7910c6",
+      "sprite_gif": "assets/icons/characters/unblinded_imelda_belpaese_sprite.gif?v=1c4ca14b",
       "base_name": "Imelda Belpaese",
       "starting_weapons": [
         "Magic Wand",
@@ -202,8 +202,8 @@ window.VS_DATA = {
     {
       "name": "Pasqualina Belpaese",
       "icon": "assets/icons/characters/pasqualina_belpaese.png?v=fd499446",
-      "sprite_static": "assets/icons/characters/pasqualina_belpaese_sprite.png?v=89ef6eed",
-      "sprite_gif": "assets/icons/characters/pasqualina_belpaese_sprite.gif?v=2db7d6c5",
+      "sprite_static": "assets/icons/characters/pasqualina_belpaese_sprite.png?v=3cc50ef3",
+      "sprite_gif": "assets/icons/characters/pasqualina_belpaese_sprite.gif?v=2e70fc38",
       "base_name": "Pasqualina Belpaese",
       "starting_weapons": [
         "Runetracer"
@@ -262,8 +262,8 @@ window.VS_DATA = {
     {
       "name": "Gennaro Belpaese",
       "icon": "assets/icons/characters/gennaro_belpaese.png?v=2f449dda",
-      "sprite_static": "assets/icons/characters/gennaro_belpaese_sprite.png?v=2e463d54",
-      "sprite_gif": "assets/icons/characters/gennaro_belpaese_sprite.gif?v=e226e698",
+      "sprite_static": "assets/icons/characters/gennaro_belpaese_sprite.png?v=42562943",
+      "sprite_gif": "assets/icons/characters/gennaro_belpaese_sprite.gif?v=8c63c59b",
       "base_name": "Gennaro Belpaese",
       "starting_weapons": [
         "Knife"
@@ -322,8 +322,8 @@ window.VS_DATA = {
     {
       "name": "Arca Ladonna",
       "icon": "assets/icons/characters/arca_ladonna.png?v=85de07b0",
-      "sprite_static": "assets/icons/characters/arca_ladonna_sprite.png?v=ccee664c",
-      "sprite_gif": "assets/icons/characters/arca_ladonna_sprite.gif?v=adf494f9",
+      "sprite_static": "assets/icons/characters/arca_ladonna_sprite.png?v=df4794ad",
+      "sprite_gif": "assets/icons/characters/arca_ladonna_sprite.gif?v=22c80061",
       "base_name": "Arca Ladonna",
       "starting_weapons": [
         "Fire Wand"
@@ -389,8 +389,8 @@ window.VS_DATA = {
     {
       "name": "Porta Ladonna",
       "icon": "assets/icons/characters/porta_ladonna.png?v=7f708e15",
-      "sprite_static": "assets/icons/characters/porta_ladonna_sprite.png?v=698456ee",
-      "sprite_gif": "assets/icons/characters/porta_ladonna_sprite.gif?v=eb2ecd0d",
+      "sprite_static": "assets/icons/characters/porta_ladonna_sprite.png?v=d940fffa",
+      "sprite_gif": "assets/icons/characters/porta_ladonna_sprite.gif?v=df7ccdcc",
       "base_name": "Porta Ladonna",
       "starting_weapons": [
         "Lightning Ring"
@@ -458,8 +458,8 @@ window.VS_DATA = {
     {
       "name": "Lama Ladonna",
       "icon": "assets/icons/characters/lama_ladonna.png?v=f91b7378",
-      "sprite_static": "assets/icons/characters/lama_ladonna_sprite.png?v=aa3199e8",
-      "sprite_gif": "assets/icons/characters/lama_ladonna_sprite.gif?v=08f64e0f",
+      "sprite_static": "assets/icons/characters/lama_ladonna_sprite.png?v=bae54cb3",
+      "sprite_gif": "assets/icons/characters/lama_ladonna_sprite.gif?v=d816a267",
       "base_name": "Lama Ladonna",
       "starting_weapons": [
         "Axe"
@@ -541,8 +541,8 @@ window.VS_DATA = {
     {
       "name": "Poe Ratcho",
       "icon": "assets/icons/characters/poe_ratcho.png?v=176743e0",
-      "sprite_static": "assets/icons/characters/poe_ratcho_sprite.png?v=d65154a6",
-      "sprite_gif": "assets/icons/characters/poe_ratcho_sprite.gif?v=69bab0a8",
+      "sprite_static": "assets/icons/characters/poe_ratcho_sprite.png?v=d5f7fbad",
+      "sprite_gif": "assets/icons/characters/poe_ratcho_sprite.gif?v=389a139f",
       "base_name": "Poe Ratcho",
       "starting_weapons": [
         "Garlic"
@@ -596,8 +596,8 @@ window.VS_DATA = {
     {
       "name": "(Retired) Poe Ratcho",
       "icon": "assets/icons/characters/retired_poe_ratcho.png?v=ddb6b8dd",
-      "sprite_static": "assets/icons/characters/retired_poe_ratcho_sprite.png?v=d2530331",
-      "sprite_gif": "assets/icons/characters/retired_poe_ratcho_sprite.gif?v=d849ff1c",
+      "sprite_static": "assets/icons/characters/retired_poe_ratcho_sprite.png?v=0dafc6d4",
+      "sprite_gif": "assets/icons/characters/retired_poe_ratcho_sprite.gif?v=eb5eded7",
       "base_name": "Poe Ratcho",
       "starting_weapons": [
         "Garlic",
@@ -654,8 +654,8 @@ window.VS_DATA = {
     {
       "name": "Suor Clerici",
       "icon": "assets/icons/characters/suor_clerici.png?v=b0b3d85d",
-      "sprite_static": "assets/icons/characters/suor_clerici_sprite.png?v=c8cbd130",
-      "sprite_gif": "assets/icons/characters/suor_clerici_sprite.gif?v=6ec6ec43",
+      "sprite_static": "assets/icons/characters/suor_clerici_sprite.png?v=291fe3f9",
+      "sprite_gif": "assets/icons/characters/suor_clerici_sprite.gif?v=9c0eea0d",
       "base_name": "Suor Clerici",
       "starting_weapons": [
         "Santa Water"
@@ -725,8 +725,8 @@ window.VS_DATA = {
     {
       "name": "Dommario",
       "icon": "assets/icons/characters/dommario.png?v=066f031f",
-      "sprite_static": "assets/icons/characters/dommario_sprite.png?v=1f91ba68",
-      "sprite_gif": "assets/icons/characters/dommario_sprite.gif?v=1a5f7873",
+      "sprite_static": "assets/icons/characters/dommario_sprite.png?v=24c33cb4",
+      "sprite_gif": "assets/icons/characters/dommario_sprite.gif?v=d6d142b4",
       "base_name": "Dommario",
       "starting_weapons": [
         "King Bible"
@@ -782,8 +782,8 @@ window.VS_DATA = {
     {
       "name": "Krochi Freetto",
       "icon": "assets/icons/characters/krochi_freetto.png?v=4a77fba6",
-      "sprite_static": "assets/icons/characters/krochi_freetto_sprite.png?v=1030d97e",
-      "sprite_gif": "assets/icons/characters/krochi_freetto_sprite.gif?v=92f71009",
+      "sprite_static": "assets/icons/characters/krochi_freetto_sprite.png?v=f3e34b3a",
+      "sprite_gif": "assets/icons/characters/krochi_freetto_sprite.gif?v=852d2d00",
       "base_name": "Krochi Freetto",
       "starting_weapons": [
         "Cross"
@@ -844,8 +844,8 @@ window.VS_DATA = {
     {
       "name": "Christine Davain",
       "icon": "assets/icons/characters/christine_davain.png?v=2ffc1520",
-      "sprite_static": "assets/icons/characters/christine_davain_sprite.png?v=3c8f068d",
-      "sprite_gif": "assets/icons/characters/christine_davain_sprite.gif?v=24055bd4",
+      "sprite_static": "assets/icons/characters/christine_davain_sprite.png?v=e4f7ad18",
+      "sprite_gif": "assets/icons/characters/christine_davain_sprite.gif?v=be2d0e72",
       "base_name": "Christine Davain",
       "starting_weapons": [
         "Pentagram"
@@ -909,8 +909,8 @@ window.VS_DATA = {
     {
       "name": "Pugnala Provola",
       "icon": "assets/icons/characters/pugnala_provola.png?v=fd89ff14",
-      "sprite_static": "assets/icons/characters/pugnala_provola_sprite.png?v=f21c6d1b",
-      "sprite_gif": "assets/icons/characters/pugnala_provola_sprite.gif?v=186294ab",
+      "sprite_static": "assets/icons/characters/pugnala_provola_sprite.png?v=a384338d",
+      "sprite_gif": "assets/icons/characters/pugnala_provola_sprite.gif?v=048987aa",
       "base_name": "Pugnala Provola",
       "starting_weapons": [
         "Phiera Der Tuphello",
@@ -977,8 +977,8 @@ window.VS_DATA = {
     {
       "name": "Giovanna Grana",
       "icon": "assets/icons/characters/giovanna_grana.png?v=477b2c75",
-      "sprite_static": "assets/icons/characters/giovanna_grana_sprite.png?v=67385660",
-      "sprite_gif": "assets/icons/characters/giovanna_grana_sprite.gif?v=9a732ef3",
+      "sprite_static": "assets/icons/characters/giovanna_grana_sprite.png?v=33f6a139",
+      "sprite_gif": "assets/icons/characters/giovanna_grana_sprite.gif?v=d6dfcf90",
       "base_name": "Giovanna Grana",
       "starting_weapons": [
         "Gatti Amari"
@@ -1044,8 +1044,8 @@ window.VS_DATA = {
     {
       "name": "Poppea Pecorina",
       "icon": "assets/icons/characters/poppea_pecorina.png?v=07bc1448",
-      "sprite_static": "assets/icons/characters/poppea_pecorina_sprite.png?v=75c4ac2b",
-      "sprite_gif": "assets/icons/characters/poppea_pecorina_sprite.gif?v=d90b1abf",
+      "sprite_static": "assets/icons/characters/poppea_pecorina_sprite.png?v=5cc39d31",
+      "sprite_gif": "assets/icons/characters/poppea_pecorina_sprite.gif?v=d1d5b82d",
       "base_name": "Poppea Pecorina",
       "starting_weapons": [
         "Song of Mana"
@@ -1111,8 +1111,8 @@ window.VS_DATA = {
     {
       "name": "Concetta Caciotta",
       "icon": "assets/icons/characters/concetta_caciotta.png?v=179bae5f",
-      "sprite_static": "assets/icons/characters/concetta_caciotta_sprite.png?v=8afb133b",
-      "sprite_gif": "assets/icons/characters/concetta_caciotta_sprite.gif?v=e025881e",
+      "sprite_static": "assets/icons/characters/concetta_caciotta_sprite.png?v=92562a9c",
+      "sprite_gif": "assets/icons/characters/concetta_caciotta_sprite.gif?v=b6923879",
       "base_name": "Concetta Caciotta",
       "starting_weapons": [
         "Shadow Pinion"
@@ -1180,8 +1180,8 @@ window.VS_DATA = {
     {
       "name": "Mortaccio",
       "icon": "assets/icons/characters/mortaccio.png?v=e91f554b",
-      "sprite_static": "assets/icons/characters/mortaccio_sprite.png?v=9631c46e",
-      "sprite_gif": "assets/icons/characters/mortaccio_sprite.gif?v=040d64ec",
+      "sprite_static": "assets/icons/characters/mortaccio_sprite.png?v=a35fe191",
+      "sprite_gif": "assets/icons/characters/mortaccio_sprite.gif?v=5122508c",
       "base_name": "Mortaccio",
       "starting_weapons": [
         "Bone"
@@ -1267,8 +1267,8 @@ window.VS_DATA = {
     {
       "name": "Yatta Cavallo",
       "icon": "assets/icons/characters/yatta_cavallo.png?v=1a4372b4",
-      "sprite_static": "assets/icons/characters/yatta_cavallo_sprite.png?v=d08a6e6b",
-      "sprite_gif": "assets/icons/characters/yatta_cavallo_sprite.gif?v=2ec91fdd",
+      "sprite_static": "assets/icons/characters/yatta_cavallo_sprite.png?v=aa1ae6c6",
+      "sprite_gif": "assets/icons/characters/yatta_cavallo_sprite.gif?v=4bfb6afd",
       "base_name": "Yatta Cavallo",
       "starting_weapons": [
         "Cherry Bomb"
@@ -1362,8 +1362,8 @@ window.VS_DATA = {
     {
       "name": "Bianca Ramba",
       "icon": "assets/icons/characters/bianca_ramba.png?v=3b4c2693",
-      "sprite_static": "assets/icons/characters/bianca_ramba_sprite.png?v=ffab86ad",
-      "sprite_gif": "assets/icons/characters/bianca_ramba_sprite.gif?v=7694cebd",
+      "sprite_static": "assets/icons/characters/bianca_ramba_sprite.png?v=b72a0b55",
+      "sprite_gif": "assets/icons/characters/bianca_ramba_sprite.gif?v=89542da2",
       "base_name": "Bianca Ramba",
       "starting_weapons": [
         "Carréllo"
@@ -1431,8 +1431,8 @@ window.VS_DATA = {
     {
       "name": "O'Sole Meeo",
       "icon": "assets/icons/characters/osole_meeo.png?v=e4ffbb24",
-      "sprite_static": "assets/icons/characters/osole_meeo_sprite.png?v=b8c4a72f",
-      "sprite_gif": "assets/icons/characters/osole_meeo_sprite.gif?v=7bb29d99",
+      "sprite_static": "assets/icons/characters/osole_meeo_sprite.png?v=6df17f46",
+      "sprite_gif": "assets/icons/characters/osole_meeo_sprite.gif?v=3b80df85",
       "base_name": "O'Sole Meeo",
       "starting_weapons": [
         "Celestial Dusting"
@@ -1518,8 +1518,8 @@ window.VS_DATA = {
     {
       "name": "Sir Ambrojoe",
       "icon": "assets/icons/characters/sir_ambrojoe.png?v=2644259c",
-      "sprite_static": "assets/icons/characters/sir_ambrojoe_sprite.png?v=b639df4c",
-      "sprite_gif": "assets/icons/characters/sir_ambrojoe_sprite.gif?v=317bdeec",
+      "sprite_static": "assets/icons/characters/sir_ambrojoe_sprite.png?v=7392465b",
+      "sprite_gif": "assets/icons/characters/sir_ambrojoe_sprite.gif?v=0eb15541",
       "base_name": "Sir Ambrojoe",
       "starting_weapons": [
         "La Robba"
@@ -1597,8 +1597,8 @@ window.VS_DATA = {
     {
       "name": "Iguana Gallo Valletto",
       "icon": "assets/icons/characters/iguana_gallo_valletto.png?v=6b9a0595",
-      "sprite_static": "assets/icons/characters/iguana_gallo_valletto_sprite.png?v=a2f965dc",
-      "sprite_gif": "assets/icons/characters/iguana_gallo_valletto_sprite.gif?v=cfdf30e5",
+      "sprite_static": "assets/icons/characters/iguana_gallo_valletto_sprite.png?v=b9bc1564",
+      "sprite_gif": "assets/icons/characters/iguana_gallo_valletto_sprite.gif?v=ba112c71",
       "base_name": "Iguana Gallo Valletto",
       "starting_weapons": [
         "Clock Lancet"
@@ -1668,8 +1668,8 @@ window.VS_DATA = {
     {
       "name": "Divano Thelma",
       "icon": "assets/icons/characters/divano_thelma.png?v=876c3866",
-      "sprite_static": "assets/icons/characters/divano_thelma_sprite.png?v=706c5482",
-      "sprite_gif": "assets/icons/characters/divano_thelma_sprite.gif?v=06fe6c20",
+      "sprite_static": "assets/icons/characters/divano_thelma_sprite.png?v=81d95d6a",
+      "sprite_gif": "assets/icons/characters/divano_thelma_sprite.gif?v=abba0323",
       "base_name": "Divano Thelma",
       "starting_weapons": [
         "Laurel"
@@ -1739,8 +1739,8 @@ window.VS_DATA = {
     {
       "name": "Zi'Assunta Belpaese",
       "icon": "assets/icons/characters/ziassunta_belpaese.png?v=e1a7e35f",
-      "sprite_static": "assets/icons/characters/ziassunta_belpaese_sprite.png?v=a5370640",
-      "sprite_gif": "assets/icons/characters/ziassunta_belpaese_sprite.gif?v=af62a6d5",
+      "sprite_static": "assets/icons/characters/ziassunta_belpaese_sprite.png?v=9110b5c3",
+      "sprite_gif": "assets/icons/characters/ziassunta_belpaese_sprite.gif?v=7f565e17",
       "base_name": "Zi'Assunta Belpaese",
       "starting_weapons": [
         "Vento Sacro"
@@ -1832,8 +1832,8 @@ window.VS_DATA = {
     {
       "name": "Queen Sigma",
       "icon": "assets/icons/characters/queen_sigma.png?v=41fc83b0",
-      "sprite_static": "assets/icons/characters/queen_sigma_sprite.png?v=e75661d7",
-      "sprite_gif": "assets/icons/characters/queen_sigma_sprite.gif?v=ce850108",
+      "sprite_static": "assets/icons/characters/queen_sigma_sprite.png?v=52025c6f",
+      "sprite_gif": "assets/icons/characters/queen_sigma_sprite.gif?v=50caa659",
       "base_name": "Queen Sigma",
       "starting_weapons": [
         "Victory Sword"
@@ -1925,8 +1925,8 @@ window.VS_DATA = {
     {
       "name": "Bat Robbert",
       "icon": "assets/icons/characters/bat_robbert.png?v=6bf9639d",
-      "sprite_static": "assets/icons/characters/bat_robbert_sprite.png?v=0459b142",
-      "sprite_gif": "assets/icons/characters/bat_robbert_sprite.gif?v=2596469a",
+      "sprite_static": "assets/icons/characters/bat_robbert_sprite.png?v=e44ea0b6",
+      "sprite_gif": "assets/icons/characters/bat_robbert_sprite.gif?v=8b3b9f29",
       "base_name": "Bat Robbert",
       "starting_weapons": [
         "Pako Battiliar"
@@ -2002,8 +2002,8 @@ window.VS_DATA = {
     {
       "name": "Zi'Appunta Belpaese",
       "icon": "assets/icons/characters/ziappunta_belpaese.png?v=37fbfd6d",
-      "sprite_static": "assets/icons/characters/ziappunta_belpaese_sprite.png?v=db8c2b90",
-      "sprite_gif": "assets/icons/characters/ziappunta_belpaese_sprite.gif?v=a3cbbac1",
+      "sprite_static": "assets/icons/characters/ziappunta_belpaese_sprite.png?v=eda3dea1",
+      "sprite_gif": "assets/icons/characters/ziappunta_belpaese_sprite.gif?v=3d686ee6",
       "base_name": "Zi'Appunta Belpaese",
       "starting_weapons": [
         "Ammo Appalate"
@@ -2072,8 +2072,8 @@ window.VS_DATA = {
     {
       "name": "Big Troubler",
       "icon": "assets/icons/characters/big_troubler.png?v=0a719005",
-      "sprite_static": "assets/icons/characters/big_troubler_sprite.png?v=f83647df",
-      "sprite_gif": "assets/icons/characters/big_troubler_sprite.gif?v=fb447246",
+      "sprite_static": "assets/icons/characters/big_troubler_sprite.png?v=26eb9533",
+      "sprite_gif": "assets/icons/characters/big_troubler_sprite.gif?v=e565d15f",
       "base_name": "Big Troubler",
       "starting_weapons": [
         "Unearthly Bolt"
@@ -2136,8 +2136,8 @@ window.VS_DATA = {
     {
       "name": "She-Moon Eeta",
       "icon": "assets/icons/characters/she-moon_eeta.png?v=2fb8c140",
-      "sprite_static": "assets/icons/characters/she-moon_eeta_sprite.png?v=00f3d22b",
-      "sprite_gif": "assets/icons/characters/she-moon_eeta_sprite.gif?v=80c85f21",
+      "sprite_static": "assets/icons/characters/she-moon_eeta_sprite.png?v=6e3da87f",
+      "sprite_gif": "assets/icons/characters/she-moon_eeta_sprite.gif?v=d8a3c6d0",
       "base_name": "She-Moon Eeta",
       "starting_weapons": [
         "Glass Fandango"
@@ -2198,8 +2198,8 @@ window.VS_DATA = {
     {
       "name": "She-Moon Eeta (Reborn)",
       "icon": "assets/icons/characters/she-moon_eeta_reborn.png?v=0eae536e",
-      "sprite_static": "assets/icons/characters/she-moon_eeta_reborn_sprite.png?v=4ce6bd0c",
-      "sprite_gif": "assets/icons/characters/she-moon_eeta_reborn_sprite.gif?v=a5a2fa25",
+      "sprite_static": "assets/icons/characters/she-moon_eeta_reborn_sprite.png?v=9915f247",
+      "sprite_gif": "assets/icons/characters/she-moon_eeta_reborn_sprite.gif?v=ff1b76e0",
       "base_name": "She-Moon Eeta",
       "starting_weapons": [
         "Glass Fandango",
@@ -2270,8 +2270,8 @@ window.VS_DATA = {
     {
       "name": "Para Kooleo (Penshin Fatcha)",
       "icon": "assets/icons/characters/para_kooleo_penshin_fatcha.png?v=64e4e860",
-      "sprite_static": "assets/icons/characters/para_kooleo_penshin_fatcha_sprite.png?v=0c8eccf7",
-      "sprite_gif": "assets/icons/characters/para_kooleo_penshin_fatcha_sprite.gif?v=d2963432",
+      "sprite_static": "assets/icons/characters/para_kooleo_penshin_fatcha_sprite.png?v=d71d2c4c",
+      "sprite_gif": "assets/icons/characters/para_kooleo_penshin_fatcha_sprite.gif?v=90a0df41",
       "base_name": "Para Kooleo",
       "starting_weapons": [
         "Penshin Fatcha",
@@ -2335,8 +2335,8 @@ window.VS_DATA = {
     {
       "name": "Para Kooleo (Tonno Subito)",
       "icon": "assets/icons/characters/para_kooleo_tonno_subito.png?v=2d88722e",
-      "sprite_static": "assets/icons/characters/para_kooleo_tonno_subito_sprite.png?v=1d9a56d2",
-      "sprite_gif": "assets/icons/characters/para_kooleo_tonno_subito_sprite.gif?v=4ea47047",
+      "sprite_static": "assets/icons/characters/para_kooleo_tonno_subito_sprite.png?v=a3ad6b4a",
+      "sprite_gif": "assets/icons/characters/para_kooleo_tonno_subito_sprite.gif?v=2814782f",
       "base_name": "Para Kooleo",
       "starting_weapons": [
         "Tonno Subito"
@@ -2397,8 +2397,8 @@ window.VS_DATA = {
     {
       "name": "Para Kooleo (Tonnado)",
       "icon": "assets/icons/characters/para_kooleo_tonnado.png?v=d60dfaf2",
-      "sprite_static": "assets/icons/characters/para_kooleo_tonnado_sprite.png?v=8fc78466",
-      "sprite_gif": "assets/icons/characters/para_kooleo_tonnado_sprite.gif?v=27b2186b",
+      "sprite_static": "assets/icons/characters/para_kooleo_tonnado_sprite.png?v=5179419f",
+      "sprite_gif": "assets/icons/characters/para_kooleo_tonnado_sprite.gif?v=d942d2a9",
       "base_name": "Para Kooleo",
       "starting_weapons": [
         "Tonnado"
@@ -2459,8 +2459,8 @@ window.VS_DATA = {
     {
       "name": "Para Kooleo (Tonn'omoto)",
       "icon": "assets/icons/characters/para_kooleo_tonnomoto.png?v=8eec7bb0",
-      "sprite_static": "assets/icons/characters/para_kooleo_tonnomoto_sprite.png?v=84737c4a",
-      "sprite_gif": "assets/icons/characters/para_kooleo_tonnomoto_sprite.gif?v=0fa7c809",
+      "sprite_static": "assets/icons/characters/para_kooleo_tonnomoto_sprite.png?v=c14c06fc",
+      "sprite_gif": "assets/icons/characters/para_kooleo_tonnomoto_sprite.gif?v=5a27b8dd",
       "base_name": "Para Kooleo",
       "starting_weapons": [
         "Tonn'omoto"
@@ -2521,8 +2521,8 @@ window.VS_DATA = {
     {
       "name": "Para Kooleo (Tonn'oddeeo)",
       "icon": "assets/icons/characters/para_kooleo_tonnoddeeo.png?v=25d76133",
-      "sprite_static": "assets/icons/characters/para_kooleo_tonnoddeeo_sprite.png?v=2c4360d5",
-      "sprite_gif": "assets/icons/characters/para_kooleo_tonnoddeeo_sprite.gif?v=eb1bfccd",
+      "sprite_static": "assets/icons/characters/para_kooleo_tonnoddeeo_sprite.png?v=9e88e93d",
+      "sprite_gif": "assets/icons/characters/para_kooleo_tonnoddeeo_sprite.gif?v=09bdc1b5",
       "base_name": "Para Kooleo",
       "starting_weapons": [
         "Tonn'oddeeo"
@@ -2583,8 +2583,8 @@ window.VS_DATA = {
     {
       "name": "Para Kooleo (Tonne)",
       "icon": "assets/icons/characters/para_kooleo_tonne.png?v=31f01ee1",
-      "sprite_static": "assets/icons/characters/para_kooleo_tonne_sprite.png?v=c6c8fc5c",
-      "sprite_gif": "assets/icons/characters/para_kooleo_tonne_sprite.gif?v=09caa35c",
+      "sprite_static": "assets/icons/characters/para_kooleo_tonne_sprite.png?v=9fd8ce5c",
+      "sprite_gif": "assets/icons/characters/para_kooleo_tonne_sprite.gif?v=391158cf",
       "base_name": "Para Kooleo",
       "starting_weapons": [
         "Tonne"
@@ -2645,8 +2645,8 @@ window.VS_DATA = {
     {
       "name": "Para Kooleo (Unsurpassed)",
       "icon": "assets/icons/characters/para_kooleo_unsurpassed.png?v=9baf1076",
-      "sprite_static": "assets/icons/characters/para_kooleo_unsurpassed_sprite.png?v=e4699a60",
-      "sprite_gif": "assets/icons/characters/para_kooleo_unsurpassed_sprite.gif?v=f33e54d2",
+      "sprite_static": "assets/icons/characters/para_kooleo_unsurpassed_sprite.png?v=d4642281",
+      "sprite_gif": "assets/icons/characters/para_kooleo_unsurpassed_sprite.gif?v=997fdd80",
       "base_name": "Para Kooleo",
       "starting_weapons": [
         "Unsurpassed"
@@ -2707,8 +2707,8 @@ window.VS_DATA = {
     {
       "name": "Santa Ladonna",
       "icon": "assets/icons/characters/santa_ladonna.png?v=539b8b81",
-      "sprite_static": "assets/icons/characters/santa_ladonna_sprite.png?v=eb8222b6",
-      "sprite_gif": "assets/icons/characters/santa_ladonna_sprite.gif?v=4671c602",
+      "sprite_static": "assets/icons/characters/santa_ladonna_sprite.png?v=6a60f71c",
+      "sprite_gif": "assets/icons/characters/santa_ladonna_sprite.gif?v=c1cff366",
       "base_name": "Santa Ladonna",
       "starting_weapons": [
         "Santa Javelin"
@@ -2803,8 +2803,8 @@ window.VS_DATA = {
     {
       "name": "Gazebo",
       "icon": "assets/icons/characters/gazebo.png?v=0ac2be20",
-      "sprite_static": "assets/icons/characters/gazebo_sprite.png?v=4107a16b",
-      "sprite_gif": "assets/icons/characters/gazebo_sprite.gif?v=07888060",
+      "sprite_static": "assets/icons/characters/gazebo_sprite.png?v=904e5fee",
+      "sprite_gif": "assets/icons/characters/gazebo_sprite.gif?v=a3cd6e5a",
       "base_name": "Gazebo",
       "starting_weapons": [
         "Gaze of Gaea"
@@ -3030,8 +3030,8 @@ window.VS_DATA = {
     {
       "name": "Chula-Reh",
       "icon": "assets/icons/characters/chula-reh.png?v=bf4839fc",
-      "sprite_static": "assets/icons/characters/chula-reh_sprite.png?v=bd280e7c",
-      "sprite_gif": "assets/icons/characters/chula-reh_sprite.gif?v=3e4038ea",
+      "sprite_static": "assets/icons/characters/chula-reh_sprite.png?v=b6bda2d6",
+      "sprite_gif": "assets/icons/characters/chula-reh_sprite.gif?v=283450c6",
       "base_name": "Chula-Reh",
       "starting_weapons": [
         "Magi-Stone"
@@ -3111,8 +3111,8 @@ window.VS_DATA = {
     {
       "name": "Space Dude",
       "icon": "assets/icons/characters/space_dude.png?v=d104b0f4",
-      "sprite_static": "assets/icons/characters/space_dude_sprite.png?v=9833d141",
-      "sprite_gif": "assets/icons/characters/space_dude_sprite.gif?v=30d0ce1d",
+      "sprite_static": "assets/icons/characters/space_dude_sprite.png?v=a97b4e98",
+      "sprite_gif": "assets/icons/characters/space_dude_sprite.gif?v=4c5697eb",
       "base_name": "Space Dude",
       "starting_weapons": [
         "Phas3r"
@@ -3164,8 +3164,8 @@ window.VS_DATA = {
     {
       "name": "Exdash Exiviiq",
       "icon": "assets/icons/characters/exdash_exiviiq.png?v=9d965872",
-      "sprite_static": "assets/icons/characters/exdash_exiviiq_sprite.png?v=88c7f125",
-      "sprite_gif": "assets/icons/characters/exdash_exiviiq_sprite.gif?v=cd0ce2bc",
+      "sprite_static": "assets/icons/characters/exdash_exiviiq_sprite.png?v=cef721cb",
+      "sprite_gif": "assets/icons/characters/exdash_exiviiq_sprite.gif?v=fe0bc42e",
       "base_name": "Exdash Exiviiq",
       "starting_weapons": [
         "Ebony Wings"
@@ -3231,8 +3231,8 @@ window.VS_DATA = {
     {
       "name": "Toastie",
       "icon": "assets/icons/characters/toastie.png?v=f0898eba",
-      "sprite_static": "assets/icons/characters/toastie_sprite.png?v=3a9c824f",
-      "sprite_gif": "assets/icons/characters/toastie_sprite.gif?v=9025eaa6",
+      "sprite_static": "assets/icons/characters/toastie_sprite.png?v=1f2be1e7",
+      "sprite_gif": "assets/icons/characters/toastie_sprite.gif?v=7c0cc92a",
       "base_name": "Toastie",
       "starting_weapons": [
         "Peachone"
@@ -3319,8 +3319,8 @@ window.VS_DATA = {
     {
       "name": "Smith IV",
       "icon": "assets/icons/characters/smith_iv.png?v=825512f7",
-      "sprite_static": "assets/icons/characters/smith_iv_sprite.png?v=a763812d",
-      "sprite_gif": "assets/icons/characters/smith_iv_sprite.gif?v=4509e377",
+      "sprite_static": "assets/icons/characters/smith_iv_sprite.png?v=9f244ad9",
+      "sprite_gif": "assets/icons/characters/smith_iv_sprite.gif?v=b1dbae17",
       "base_name": "Smith IV",
       "starting_weapons": [
         "Vandalier"
@@ -3435,8 +3435,8 @@ window.VS_DATA = {
     {
       "name": "Random (Aren Gijus)",
       "icon": "assets/icons/characters/random_aren_gijus.png?v=472cb234",
-      "sprite_static": "assets/icons/characters/random_sprite.png?v=bffbba7a",
-      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=e3b3ca00",
+      "sprite_static": "assets/icons/characters/random_sprite.png?v=2e54d4e4",
+      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=3502109a",
       "base_name": "Random",
       "starting_weapons": [],
       "hidden_items": [],
@@ -3568,8 +3568,8 @@ window.VS_DATA = {
     {
       "name": "Random (Titto)",
       "icon": "assets/icons/characters/random_titto.png?v=472cb234",
-      "sprite_static": "assets/icons/characters/random_sprite.png?v=bffbba7a",
-      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=e3b3ca00",
+      "sprite_static": "assets/icons/characters/random_sprite.png?v=2e54d4e4",
+      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=3502109a",
       "base_name": "Random",
       "starting_weapons": [],
       "hidden_items": [],
@@ -3701,8 +3701,8 @@ window.VS_DATA = {
     {
       "name": "Random (Chalanda)",
       "icon": "assets/icons/characters/random_chalanda.png?v=472cb234",
-      "sprite_static": "assets/icons/characters/random_sprite.png?v=bffbba7a",
-      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=e3b3ca00",
+      "sprite_static": "assets/icons/characters/random_sprite.png?v=2e54d4e4",
+      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=3502109a",
       "base_name": "Random",
       "starting_weapons": [],
       "hidden_items": [],
@@ -3834,8 +3834,8 @@ window.VS_DATA = {
     {
       "name": "Random (SHAtsung)",
       "icon": "assets/icons/characters/random_shatsung.png?v=472cb234",
-      "sprite_static": "assets/icons/characters/random_sprite.png?v=bffbba7a",
-      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=e3b3ca00",
+      "sprite_static": "assets/icons/characters/random_sprite.png?v=2e54d4e4",
+      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=3502109a",
       "base_name": "Random",
       "starting_weapons": [],
       "hidden_items": [],
@@ -3967,8 +3967,8 @@ window.VS_DATA = {
     {
       "name": "Random (Marionello)",
       "icon": "assets/icons/characters/random_marionello.png?v=472cb234",
-      "sprite_static": "assets/icons/characters/random_sprite.png?v=bffbba7a",
-      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=e3b3ca00",
+      "sprite_static": "assets/icons/characters/random_sprite.png?v=2e54d4e4",
+      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=3502109a",
       "base_name": "Random",
       "starting_weapons": [],
       "hidden_items": [],
@@ -4100,8 +4100,8 @@ window.VS_DATA = {
     {
       "name": "Random (Birky)",
       "icon": "assets/icons/characters/random_birky.png?v=472cb234",
-      "sprite_static": "assets/icons/characters/random_sprite.png?v=bffbba7a",
-      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=e3b3ca00",
+      "sprite_static": "assets/icons/characters/random_sprite.png?v=2e54d4e4",
+      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=3502109a",
       "base_name": "Random",
       "starting_weapons": [],
       "hidden_items": [],
@@ -4233,8 +4233,8 @@ window.VS_DATA = {
     {
       "name": "Random (Zylaz)",
       "icon": "assets/icons/characters/random_zylaz.png?v=472cb234",
-      "sprite_static": "assets/icons/characters/random_sprite.png?v=bffbba7a",
-      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=e3b3ca00",
+      "sprite_static": "assets/icons/characters/random_sprite.png?v=2e54d4e4",
+      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=3502109a",
       "base_name": "Random",
       "starting_weapons": [],
       "hidden_items": [],
@@ -4366,8 +4366,8 @@ window.VS_DATA = {
     {
       "name": "Random (Mi Kujino)",
       "icon": "assets/icons/characters/random_mi_kujino.png?v=472cb234",
-      "sprite_static": "assets/icons/characters/random_sprite.png?v=bffbba7a",
-      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=e3b3ca00",
+      "sprite_static": "assets/icons/characters/random_sprite.png?v=2e54d4e4",
+      "sprite_gif": "assets/icons/characters/random_sprite.gif?v=3502109a",
       "base_name": "Random",
       "starting_weapons": [],
       "hidden_items": [],
@@ -4499,8 +4499,8 @@ window.VS_DATA = {
     {
       "name": "Boon Marrabbio",
       "icon": "assets/icons/characters/boon_marrabbio.png?v=a2396dbe",
-      "sprite_static": "assets/icons/characters/boon_marrabbio_sprite.png?v=7777c973",
-      "sprite_gif": "assets/icons/characters/boon_marrabbio_sprite.gif?v=af8937a8",
+      "sprite_static": "assets/icons/characters/boon_marrabbio_sprite.png?v=549d47fe",
+      "sprite_gif": "assets/icons/characters/boon_marrabbio_sprite.gif?v=dab83128",
       "base_name": "Boon Marrabbio",
       "starting_weapons": [
         "Thousand Edge"
@@ -4566,8 +4566,8 @@ window.VS_DATA = {
     {
       "name": "Avatar Infernas",
       "icon": "assets/icons/characters/avatar_infernas.png?v=515b6680",
-      "sprite_static": "assets/icons/characters/avatar_infernas_sprite.png?v=32c91c5b",
-      "sprite_gif": "assets/icons/characters/avatar_infernas_sprite.gif?v=e1423d1e",
+      "sprite_static": "assets/icons/characters/avatar_infernas_sprite.png?v=14932772",
+      "sprite_gif": "assets/icons/characters/avatar_infernas_sprite.gif?v=7fd851a8",
       "base_name": "Avatar Infernas",
       "starting_weapons": [
         "Flames of Misspell"
@@ -4663,8 +4663,8 @@ window.VS_DATA = {
     {
       "name": "Minnah Mannarah",
       "icon": "assets/icons/characters/minnah_mannarah.png?v=8282135c",
-      "sprite_static": "assets/icons/characters/minnah_mannarah_sprite.png?v=9dc34ae3",
-      "sprite_gif": "assets/icons/characters/minnah_mannarah_sprite.gif?v=3cc8e94e",
+      "sprite_static": "assets/icons/characters/minnah_mannarah_sprite.png?v=2e70d38d",
+      "sprite_gif": "assets/icons/characters/minnah_mannarah_sprite.gif?v=4d90c7fb",
       "base_name": "Minnah Mannarah",
       "starting_weapons": [
         "Bloody Tear"
@@ -4738,8 +4738,8 @@ window.VS_DATA = {
     {
       "name": "Leda",
       "icon": "assets/icons/characters/leda.png?v=93241d59",
-      "sprite_static": "assets/icons/characters/leda_sprite.png?v=383c1494",
-      "sprite_gif": "assets/icons/characters/leda_sprite.gif?v=34f2efde",
+      "sprite_static": "assets/icons/characters/leda_sprite.png?v=8ca69690",
+      "sprite_gif": "assets/icons/characters/leda_sprite.gif?v=1cf8941f",
       "base_name": "Leda",
       "starting_weapons": [
         "Holy Wand"
@@ -4805,8 +4805,8 @@ window.VS_DATA = {
     {
       "name": "Cosmo Pavone",
       "icon": "assets/icons/characters/cosmo_pavone.png?v=bc418fb3",
-      "sprite_static": "assets/icons/characters/cosmo_pavone_sprite.png?v=5b84f195",
-      "sprite_gif": "assets/icons/characters/cosmo_pavone_sprite.gif?v=6a31c539",
+      "sprite_static": "assets/icons/characters/cosmo_pavone_sprite.png?v=c5746a11",
+      "sprite_gif": "assets/icons/characters/cosmo_pavone_sprite.gif?v=9163a0ab",
       "base_name": "Cosmo Pavone",
       "starting_weapons": [
         "Peachone",
@@ -4894,8 +4894,8 @@ window.VS_DATA = {
     {
       "name": "Peppino",
       "icon": "assets/icons/characters/peppino.png?v=88d19b23",
-      "sprite_static": "assets/icons/characters/peppino_sprite.png?v=7daaa226",
-      "sprite_gif": "assets/icons/characters/peppino_sprite.gif",
+      "sprite_static": "assets/icons/characters/peppino_sprite.png?v=d0718b14",
+      "sprite_gif": "assets/icons/characters/peppino_sprite.gif?v=efea0fe2",
       "base_name": "Peppino",
       "starting_weapons": [
         "Soul Eater"
@@ -4965,8 +4965,8 @@ window.VS_DATA = {
     {
       "name": "Big Trouser",
       "icon": "assets/icons/characters/big_trouser.png?v=025334c1",
-      "sprite_static": "assets/icons/characters/big_trouser_sprite.png?v=e2fcc65b",
-      "sprite_gif": "assets/icons/characters/big_trouser_sprite.gif?v=2ddf85ec",
+      "sprite_static": "assets/icons/characters/big_trouser_sprite.png?v=b396beb6",
+      "sprite_gif": "assets/icons/characters/big_trouser_sprite.gif?v=dda3065d",
       "base_name": "Big Trouser",
       "starting_weapons": [
         "Candybox"
@@ -5034,8 +5034,8 @@ window.VS_DATA = {
     {
       "name": "missingN▯",
       "icon": "assets/icons/characters/missingno.png?v=94f68c81",
-      "sprite_static": "assets/icons/characters/missingno_sprite.png?v=9e2b146e",
-      "sprite_gif": "assets/icons/characters/missingno_sprite.gif?v=39d045d1",
+      "sprite_static": "assets/icons/characters/missingno_sprite.png?v=5079cbb5",
+      "sprite_gif": "assets/icons/characters/missingno_sprite.gif?v=8ee7c9b0",
       "base_name": "missingN▯",
       "starting_weapons": [
         "Death Spiral"
@@ -5078,8 +5078,8 @@ window.VS_DATA = {
     {
       "name": "Gains Boros",
       "icon": "assets/icons/characters/gains_boros.png?v=98859113",
-      "sprite_static": "assets/icons/characters/gains_boros_sprite.png?v=20291b5b",
-      "sprite_gif": "assets/icons/characters/gains_boros_sprite.gif?v=8c60c7fc",
+      "sprite_static": "assets/icons/characters/gains_boros_sprite.png?v=d5b2e068",
+      "sprite_gif": "assets/icons/characters/gains_boros_sprite.gif?v=48f342c2",
       "base_name": "Gains Boros",
       "starting_weapons": [
         "Heaven Sword"
@@ -5138,8 +5138,8 @@ window.VS_DATA = {
     {
       "name": "Gyorunton",
       "icon": "assets/icons/characters/gyorunton.png?v=2bddc880",
-      "sprite_static": "assets/icons/characters/gyorunton_sprite.png?v=0361ed98",
-      "sprite_gif": "assets/icons/characters/gyorunton_sprite.gif?v=4c58022a",
+      "sprite_static": "assets/icons/characters/gyorunton_sprite.png?v=47b9d7fb",
+      "sprite_gif": "assets/icons/characters/gyorunton_sprite.gif?v=27708174",
       "base_name": "Gyorunton",
       "starting_weapons": [
         "Bracelet"
@@ -5211,8 +5211,8 @@ window.VS_DATA = {
     {
       "name": "Mask of the Red Death",
       "icon": "assets/icons/characters/mask_of_the_red_death.png?v=6de1cdf7",
-      "sprite_static": "assets/icons/characters/mask_of_the_red_death_sprite.png?v=ab6bec34",
-      "sprite_gif": "assets/icons/characters/mask_of_the_red_death_sprite.gif?v=27a2d1a0",
+      "sprite_static": "assets/icons/characters/mask_of_the_red_death_sprite.png?v=fbf7fa48",
+      "sprite_gif": "assets/icons/characters/mask_of_the_red_death_sprite.gif?v=62f36759",
       "base_name": "Mask of the Red Death",
       "starting_weapons": [
         "Death Spiral"
@@ -5273,8 +5273,8 @@ window.VS_DATA = {
     {
       "name": "Bats Bats Bats",
       "icon": "assets/icons/characters/bats_bats_bats.png?v=7249e59c",
-      "sprite_static": "assets/icons/characters/bats_bats_bats_sprite.png?v=b4af6f51",
-      "sprite_gif": "assets/icons/characters/bats_bats_bats_sprite.gif?v=c3180b46",
+      "sprite_static": "assets/icons/characters/bats_bats_bats_sprite.png?v=616e2db7",
+      "sprite_gif": "assets/icons/characters/bats_bats_bats_sprite.gif?v=6af0a679",
       "base_name": "Bats Bats Bats",
       "starting_weapons": [
         "Mazo Familiar"
@@ -5343,8 +5343,8 @@ window.VS_DATA = {
     {
       "name": "Rose De Infernas",
       "icon": "assets/icons/characters/rose_de_infernas.png?v=45f0c07a",
-      "sprite_static": "assets/icons/characters/rose_de_infernas_sprite.png?v=bfb64506",
-      "sprite_gif": "assets/icons/characters/rose_de_infernas_sprite.gif?v=f914535f",
+      "sprite_static": "assets/icons/characters/rose_de_infernas_sprite.png?v=17759e45",
+      "sprite_gif": "assets/icons/characters/rose_de_infernas_sprite.gif?v=e6a6d380",
       "base_name": "Rose De Infernas",
       "starting_weapons": [
         "Fuwalafuwaloo"
@@ -5428,8 +5428,8 @@ window.VS_DATA = {
     {
       "name": "Torino",
       "icon": "assets/icons/characters/torino.png?v=7260ecb1",
-      "sprite_static": "assets/icons/characters/torino_sprite.png?v=780c8245",
-      "sprite_gif": "assets/icons/characters/torino_sprite.gif?v=0707f3b2",
+      "sprite_static": "assets/icons/characters/torino_sprite.png?v=ad2a4dd0",
+      "sprite_gif": "assets/icons/characters/torino_sprite.gif?v=27547323",
       "base_name": "Torino",
       "starting_weapons": [
         "Eskizzibur"
@@ -5565,8 +5565,8 @@ window.VS_DATA = {
     {
       "name": "Scorej-Oni",
       "icon": "assets/icons/characters/scorej-oni.png?v=eca31fcb",
-      "sprite_static": "assets/icons/characters/scorej-oni_sprite.png?v=8a9a787a",
-      "sprite_gif": "assets/icons/characters/scorej-oni_sprite.gif?v=7da8fc9a",
+      "sprite_static": "assets/icons/characters/scorej-oni_sprite.png?v=821a88de",
+      "sprite_gif": "assets/icons/characters/scorej-oni_sprite.gif?v=7af14b5c",
       "base_name": "Scorej-Oni",
       "starting_weapons": [
         "Lightning Ring"
@@ -5639,8 +5639,8 @@ window.VS_DATA = {
     {
       "name": "Gyoruntin",
       "icon": "assets/icons/characters/gyoruntin.png?v=87643060",
-      "sprite_static": "assets/icons/characters/gyoruntin_sprite.png?v=b95fc75b",
-      "sprite_gif": "assets/icons/characters/gyoruntin_sprite.gif?v=24a2e224",
+      "sprite_static": "assets/icons/characters/gyoruntin_sprite.png?v=a759eb10",
+      "sprite_gif": "assets/icons/characters/gyoruntin_sprite.gif?v=54e67c03",
       "base_name": "Gyoruntin",
       "starting_weapons": [
         "NO FUTURE"
@@ -5710,8 +5710,8 @@ window.VS_DATA = {
     {
       "name": "Secretino Dagsson",
       "icon": "assets/icons/characters/secretino_dagsson.png?v=ca545857",
-      "sprite_static": "assets/icons/characters/secretino_dagsson_sprite.png?v=175fcf03",
-      "sprite_gif": "assets/icons/characters/secretino_dagsson_sprite.gif?v=79f72b1d",
+      "sprite_static": "assets/icons/characters/secretino_dagsson_sprite.png?v=b1e5e9db",
+      "sprite_gif": "assets/icons/characters/secretino_dagsson_sprite.gif?v=6f2fce6d",
       "base_name": "Secretino Dagsson",
       "starting_weapons": [
         "Kyra-Stones"
@@ -5772,8 +5772,8 @@ window.VS_DATA = {
     {
       "name": "Space Dette",
       "icon": "assets/icons/characters/space_dette.png?v=513ae866",
-      "sprite_static": "assets/icons/characters/space_dette_sprite.png?v=c53c6792",
-      "sprite_gif": "assets/icons/characters/space_dette_sprite.gif?v=301bf67d",
+      "sprite_static": "assets/icons/characters/space_dette_sprite.png?v=4d6e24e0",
+      "sprite_gif": "assets/icons/characters/space_dette_sprite.gif?v=6299342b",
       "base_name": "Space Dette",
       "starting_weapons": [
         "Photonstorm"
@@ -5834,8 +5834,8 @@ window.VS_DATA = {
     {
       "name": "Miang Moonspell",
       "icon": "assets/icons/characters/miang_moonspell.png?v=12c9a074",
-      "sprite_static": "assets/icons/characters/miang_moonspell_sprite.png?v=a1e21607",
-      "sprite_gif": "assets/icons/characters/miang_moonspell_sprite.gif?v=b4a0d45f",
+      "sprite_static": "assets/icons/characters/miang_moonspell_sprite.png?v=8cea44ed",
+      "sprite_gif": "assets/icons/characters/miang_moonspell_sprite.gif?v=cf94a65e",
       "base_name": "Miang Moonspell",
       "starting_weapons": [
         "Silver Wind"
@@ -5957,8 +5957,8 @@ window.VS_DATA = {
     {
       "name": "Menya Moonspell",
       "icon": "assets/icons/characters/menya_moonspell.png?v=b50358e4",
-      "sprite_static": "assets/icons/characters/menya_moonspell_sprite.png?v=63f123ce",
-      "sprite_gif": "assets/icons/characters/menya_moonspell_sprite.gif?v=937df7cf",
+      "sprite_static": "assets/icons/characters/menya_moonspell_sprite.png?v=8ed79bf0",
+      "sprite_gif": "assets/icons/characters/menya_moonspell_sprite.gif?v=44e553cd",
       "base_name": "Menya Moonspell",
       "starting_weapons": [
         "Four Seasons"
@@ -6078,8 +6078,8 @@ window.VS_DATA = {
     {
       "name": "Syuuto Moonspell",
       "icon": "assets/icons/characters/syuuto_moonspell.png?v=2190340d",
-      "sprite_static": "assets/icons/characters/syuuto_moonspell_sprite.png?v=ed663924",
-      "sprite_gif": "assets/icons/characters/syuuto_moonspell_sprite.gif?v=378dc4a5",
+      "sprite_static": "assets/icons/characters/syuuto_moonspell_sprite.png?v=593dd0ad",
+      "sprite_gif": "assets/icons/characters/syuuto_moonspell_sprite.gif?v=18911bf7",
       "base_name": "Syuuto Moonspell",
       "starting_weapons": [
         "Summon Night",
@@ -6215,8 +6215,8 @@ window.VS_DATA = {
     {
       "name": "Babi-Onna",
       "icon": "assets/icons/characters/babi-onna.png?v=5741adf3",
-      "sprite_static": "assets/icons/characters/babi-onna_sprite.png?v=0661ba8e",
-      "sprite_gif": "assets/icons/characters/babi-onna_sprite.gif?v=b501c8b9",
+      "sprite_static": "assets/icons/characters/babi-onna_sprite.png?v=a505b4a0",
+      "sprite_gif": "assets/icons/characters/babi-onna_sprite.gif?v=29952087",
       "base_name": "Babi-Onna",
       "starting_weapons": [
         "Mirage Robe"
@@ -6270,8 +6270,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Miang Moonspell",
       "icon": "assets/icons/characters/megalo_miang_moonspell.png?v=f7e82cd9",
-      "sprite_static": "assets/icons/characters/megalo_miang_moonspell_sprite.png?v=b418759a",
-      "sprite_gif": "assets/icons/characters/megalo_miang_moonspell_sprite.gif?v=009e35d7",
+      "sprite_static": "assets/icons/characters/megalo_miang_moonspell_sprite.png?v=180fa4a8",
+      "sprite_gif": "assets/icons/characters/megalo_miang_moonspell_sprite.gif?v=62596a88",
       "base_name": "Megalo Miang Moonspell",
       "starting_weapons": [
         "Argent Flow"
@@ -6347,8 +6347,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Menya Moonspell",
       "icon": "assets/icons/characters/megalo_menya_moonspell.png?v=e64fa435",
-      "sprite_static": "assets/icons/characters/megalo_menya_moonspell_sprite.png?v=be02cfe1",
-      "sprite_gif": "assets/icons/characters/megalo_menya_moonspell_sprite.gif?v=952c6384",
+      "sprite_static": "assets/icons/characters/megalo_menya_moonspell_sprite.png?v=ff8052a9",
+      "sprite_gif": "assets/icons/characters/megalo_menya_moonspell_sprite.gif?v=e134b709",
       "base_name": "Megalo Menya Moonspell",
       "starting_weapons": [
         "108 Bocce"
@@ -6415,8 +6415,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Syuuto Moonspell",
       "icon": "assets/icons/characters/megalo_syuuto_moonspell.png?v=76baf7c2",
-      "sprite_static": "assets/icons/characters/megalo_syuuto_moonspell_sprite.png?v=34ffd2aa",
-      "sprite_gif": "assets/icons/characters/megalo_syuuto_moonspell_sprite.gif?v=80feab22",
+      "sprite_static": "assets/icons/characters/megalo_syuuto_moonspell_sprite.png?v=2a2c21fa",
+      "sprite_gif": "assets/icons/characters/megalo_syuuto_moonspell_sprite.gif?v=2c4c4baf",
       "base_name": "Megalo Syuuto Moonspell",
       "starting_weapons": [
         "Night Sword"
@@ -6490,8 +6490,8 @@ window.VS_DATA = {
     {
       "name": "McCoy-Oni",
       "icon": "assets/icons/characters/mccoy-oni.png?v=0a262f67",
-      "sprite_static": "assets/icons/characters/mccoy-oni_sprite.png?v=da5014d6",
-      "sprite_gif": "assets/icons/characters/mccoy-oni_sprite.gif?v=425d5e3f",
+      "sprite_static": "assets/icons/characters/mccoy-oni_sprite.png?v=3473003a",
+      "sprite_gif": "assets/icons/characters/mccoy-oni_sprite.gif?v=aa1a6300",
       "base_name": "McCoy-Oni",
       "starting_weapons": [
         "108 Bocce"
@@ -6567,8 +6567,8 @@ window.VS_DATA = {
     {
       "name": "Gav'Et-Oni",
       "icon": "assets/icons/characters/gavet-oni.png?v=2b126b58",
-      "sprite_static": "assets/icons/characters/gavet-oni_sprite.png?v=d83f1cfe",
-      "sprite_gif": "assets/icons/characters/gavet-oni_sprite.gif?v=11f567b1",
+      "sprite_static": "assets/icons/characters/gavet-oni_sprite.png?v=580bfc73",
+      "sprite_gif": "assets/icons/characters/gavet-oni_sprite.gif?v=e9c0aa39",
       "base_name": "Gav'Et-Oni",
       "starting_weapons": [
         "Mille Bolle Blu"
@@ -6634,8 +6634,8 @@ window.VS_DATA = {
     {
       "name": "Spiritoso",
       "icon": "assets/icons/characters/spiritoso.png?v=d98996eb",
-      "sprite_static": "assets/icons/characters/spiritoso_sprite.png?v=ae2c3bbd",
-      "sprite_gif": "assets/icons/characters/spiritoso_sprite.gif?v=e912969f",
+      "sprite_static": "assets/icons/characters/spiritoso_sprite.png?v=0617011f",
+      "sprite_gif": "assets/icons/characters/spiritoso_sprite.gif?v=85c08ab3",
       "base_name": "Spiritoso",
       "starting_weapons": [
         "LunarMight"
@@ -6706,8 +6706,8 @@ window.VS_DATA = {
     {
       "name": "Spiritosa",
       "icon": "assets/icons/characters/spiritosa.png?v=b878d62c",
-      "sprite_static": "assets/icons/characters/spiritosa_sprite.png?v=a4401e93",
-      "sprite_gif": "assets/icons/characters/spiritosa_sprite.gif?v=53b021f7",
+      "sprite_static": "assets/icons/characters/spiritosa_sprite.png?v=8c8a4e02",
+      "sprite_gif": "assets/icons/characters/spiritosa_sprite.gif?v=31c0b0cd",
       "base_name": "Spiritosa",
       "starting_weapons": [],
       "hidden_items": [],
@@ -6758,8 +6758,8 @@ window.VS_DATA = {
     {
       "name": "Gekkojin (LunarMight)",
       "icon": "assets/icons/characters/gekkojin_lunarmight.png?v=b9b69bfa",
-      "sprite_static": "assets/icons/characters/gekkojin_sprite.png?v=cf37ce4b",
-      "sprite_gif": "assets/icons/characters/gekkojin_sprite.gif",
+      "sprite_static": "assets/icons/characters/gekkojin_sprite.png?v=60ea7462",
+      "sprite_gif": "assets/icons/characters/gekkojin_sprite.gif?v=4423af4f",
       "base_name": "Gekkojin",
       "starting_weapons": [
         "LunarMight",
@@ -6821,8 +6821,8 @@ window.VS_DATA = {
     {
       "name": "Gekkojin (LunarSight)",
       "icon": "assets/icons/characters/gekkojin_lunarsight.png?v=eda14251",
-      "sprite_static": "assets/icons/characters/gekkojin_sprite.png?v=cf37ce4b",
-      "sprite_gif": "assets/icons/characters/gekkojin_sprite.gif",
+      "sprite_static": "assets/icons/characters/gekkojin_sprite.png?v=60ea7462",
+      "sprite_gif": "assets/icons/characters/gekkojin_sprite.gif?v=4423af4f",
       "base_name": "Gekkojin",
       "starting_weapons": [
         "LunarSight",
@@ -6884,8 +6884,8 @@ window.VS_DATA = {
     {
       "name": "Gekkojin (LunarBight)",
       "icon": "assets/icons/characters/gekkojin_lunarbight.png?v=7d627778",
-      "sprite_static": "assets/icons/characters/gekkojin_sprite.png?v=cf37ce4b",
-      "sprite_gif": "assets/icons/characters/gekkojin_sprite.gif",
+      "sprite_static": "assets/icons/characters/gekkojin_sprite.png?v=60ea7462",
+      "sprite_gif": "assets/icons/characters/gekkojin_sprite.gif?v=4423af4f",
       "base_name": "Gekkojin",
       "starting_weapons": [
         "LunarBight",
@@ -6947,8 +6947,8 @@ window.VS_DATA = {
     {
       "name": "Malice Bloodmoon",
       "icon": "assets/icons/characters/malice_bloodmoon.png?v=7c826c16",
-      "sprite_static": "assets/icons/characters/malice_bloodmoon_sprite.png?v=c5a200b1",
-      "sprite_gif": "assets/icons/characters/malice_bloodmoon_sprite.gif?v=5455546a",
+      "sprite_static": "assets/icons/characters/malice_bloodmoon_sprite.png?v=88de6ab7",
+      "sprite_gif": "assets/icons/characters/malice_bloodmoon_sprite.gif?v=bf685582",
       "base_name": "Malice Bloodmoon",
       "starting_weapons": [
         "Scarlet Needle"
@@ -7026,8 +7026,8 @@ window.VS_DATA = {
     {
       "name": "Calogero Bloodmoon",
       "icon": "assets/icons/characters/calogero_bloodmoon.png?v=a47301b1",
-      "sprite_static": "assets/icons/characters/calogero_bloodmoon_sprite.png?v=e40c64f3",
-      "sprite_gif": "assets/icons/characters/calogero_bloodmoon_sprite.gif?v=72a1a39e",
+      "sprite_static": "assets/icons/characters/calogero_bloodmoon_sprite.png?v=892f9043",
+      "sprite_gif": "assets/icons/characters/calogero_bloodmoon_sprite.gif?v=13dec189",
       "base_name": "Calogero Bloodmoon",
       "starting_weapons": [
         "Ashella"
@@ -7148,8 +7148,8 @@ window.VS_DATA = {
     {
       "name": "Ashtart",
       "icon": "assets/icons/characters/ashtart.png?v=589f4e9c",
-      "sprite_static": "assets/icons/characters/ashtart_sprite.png?v=52428678",
-      "sprite_gif": "assets/icons/characters/ashtart_sprite.gif?v=b5ca45ca",
+      "sprite_static": "assets/icons/characters/ashtart_sprite.png?v=b968be1c",
+      "sprite_gif": "assets/icons/characters/ashtart_sprite.gif?v=90a87845",
       "base_name": "Ashtart",
       "starting_weapons": [
         "Incineration"
@@ -7220,8 +7220,8 @@ window.VS_DATA = {
     {
       "name": "Sargon (FireFall)",
       "icon": "assets/icons/characters/sargon_firefall.png?v=4a85024c",
-      "sprite_static": "assets/icons/characters/sargon_sprite.png?v=c0f72e63",
-      "sprite_gif": "assets/icons/characters/sargon_sprite.gif?v=eace2418",
+      "sprite_static": "assets/icons/characters/sargon_sprite.png?v=99ca3860",
+      "sprite_gif": "assets/icons/characters/sargon_sprite.gif?v=6edbfe60",
       "base_name": "Sargon",
       "starting_weapons": [
         "FireFall"
@@ -7335,8 +7335,8 @@ window.VS_DATA = {
     {
       "name": "Sargon (FireBall)",
       "icon": "assets/icons/characters/sargon_fireball.png?v=3940ca22",
-      "sprite_static": "assets/icons/characters/sargon_sprite.png?v=c0f72e63",
-      "sprite_gif": "assets/icons/characters/sargon_sprite.gif?v=eace2418",
+      "sprite_static": "assets/icons/characters/sargon_sprite.png?v=99ca3860",
+      "sprite_gif": "assets/icons/characters/sargon_sprite.gif?v=6edbfe60",
       "base_name": "Sargon",
       "starting_weapons": [
         "FireBall"
@@ -7450,8 +7450,8 @@ window.VS_DATA = {
     {
       "name": "Sargon (FireWall)",
       "icon": "assets/icons/characters/sargon_firewall.png?v=23af0bfa",
-      "sprite_static": "assets/icons/characters/sargon_sprite.png?v=c0f72e63",
-      "sprite_gif": "assets/icons/characters/sargon_sprite.gif?v=eace2418",
+      "sprite_static": "assets/icons/characters/sargon_sprite.png?v=99ca3860",
+      "sprite_gif": "assets/icons/characters/sargon_sprite.gif?v=6edbfe60",
       "base_name": "Sargon",
       "starting_weapons": [
         "FireWall"
@@ -7565,8 +7565,8 @@ window.VS_DATA = {
     {
       "name": "Nameless Fool",
       "icon": "assets/icons/characters/nameless_fool.png?v=81357a5d",
-      "sprite_static": "assets/icons/characters/nameless_fool_sprite.png?v=4b45c06f",
-      "sprite_gif": "assets/icons/characters/nameless_fool_sprite.gif?v=bfbde818",
+      "sprite_static": "assets/icons/characters/nameless_fool_sprite.png?v=319685cf",
+      "sprite_gif": "assets/icons/characters/nameless_fool_sprite.gif?v=bbcbebe7",
       "base_name": "Nameless Fool",
       "starting_weapons": [
         "Descent into Misery"
@@ -7647,8 +7647,8 @@ window.VS_DATA = {
     {
       "name": "Congregation",
       "icon": "assets/icons/characters/congregation.png?v=3fa9d364",
-      "sprite_static": "assets/icons/characters/congregation_sprite.png?v=a483faf3",
-      "sprite_gif": "assets/icons/characters/congregation_sprite.gif?v=2d1feb23",
+      "sprite_static": "assets/icons/characters/congregation_sprite.png?v=99ec6ce7",
+      "sprite_gif": "assets/icons/characters/congregation_sprite.gif?v=92a4a8b1",
       "base_name": "Congregation",
       "starting_weapons": [
         "Screams from the Void"
@@ -7716,8 +7716,8 @@ window.VS_DATA = {
     {
       "name": "Nameless Saint",
       "icon": "assets/icons/characters/nameless_saint.png?v=96014c4c",
-      "sprite_static": "assets/icons/characters/nameless_saint_sprite.png?v=033f1834",
-      "sprite_gif": "assets/icons/characters/nameless_saint_sprite.gif?v=330fec38",
+      "sprite_static": "assets/icons/characters/nameless_saint_sprite.png?v=806ca734",
+      "sprite_gif": "assets/icons/characters/nameless_saint_sprite.gif?v=3f4e6519",
       "base_name": "Nameless Saint",
       "starting_weapons": [
         "Laurel",
@@ -7771,8 +7771,8 @@ window.VS_DATA = {
     {
       "name": "Baal'thasar",
       "icon": "assets/icons/characters/baalthasar.png?v=9135f8b2",
-      "sprite_static": "assets/icons/characters/baalthasar_sprite.png?v=4dc0f444",
-      "sprite_gif": "assets/icons/characters/baalthasar_sprite.gif?v=a231f3c9",
+      "sprite_static": "assets/icons/characters/baalthasar_sprite.png?v=9bce2f07",
+      "sprite_gif": "assets/icons/characters/baalthasar_sprite.gif?v=c3ed90c4",
       "base_name": "Baal'thasar",
       "starting_weapons": [
         "Blacken Firmament"
@@ -7841,8 +7841,8 @@ window.VS_DATA = {
     {
       "name": "Jamon Jato",
       "icon": "assets/icons/characters/jamon_jato.png?v=aed4e2a2",
-      "sprite_static": "assets/icons/characters/jamon_jato_sprite.png?v=3632a782",
-      "sprite_gif": "assets/icons/characters/jamon_jato_sprite.gif?v=49b9f04e",
+      "sprite_static": "assets/icons/characters/jamon_jato_sprite.png?v=cf9aeac5",
+      "sprite_gif": "assets/icons/characters/jamon_jato_sprite.gif?v=eea6e1b0",
       "base_name": "Jamon Jato",
       "starting_weapons": [
         "108 Responsive Prayers"
@@ -7908,8 +7908,8 @@ window.VS_DATA = {
     {
       "name": "In' Kujata",
       "icon": "assets/icons/characters/in_kujata.png?v=0d384883",
-      "sprite_static": "assets/icons/characters/in_kujata_sprite.png?v=957193e0",
-      "sprite_gif": "assets/icons/characters/in_kujata_sprite.gif?v=9627d277",
+      "sprite_static": "assets/icons/characters/in_kujata_sprite.png?v=cff85091",
+      "sprite_gif": "assets/icons/characters/in_kujata_sprite.gif?v=cf463339",
       "base_name": "In' Kujata",
       "starting_weapons": [],
       "hidden_items": [],
@@ -7964,8 +7964,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Sargon",
       "icon": "assets/icons/characters/megalo_sargon.png?v=91d945f2",
-      "sprite_static": "assets/icons/characters/megalo_sargon_sprite.png?v=4309e2dd",
-      "sprite_gif": "assets/icons/characters/sargon_sprite.gif?v=eace2418",
+      "sprite_static": "assets/icons/characters/megalo_sargon_sprite.png?v=7e19aee0",
+      "sprite_gif": "assets/icons/characters/sargon_sprite.gif?v=6edbfe60",
       "base_name": "Megalo Sargon",
       "starting_weapons": [
         "FireStall"
@@ -8040,8 +8040,8 @@ window.VS_DATA = {
     {
       "name": "Baal'thamut",
       "icon": "assets/icons/characters/baalthamut.png?v=cd6bd8a9",
-      "sprite_static": "assets/icons/characters/baalthamut_sprite.png?v=5d015473",
-      "sprite_gif": "assets/icons/characters/baalthamut_sprite.gif",
+      "sprite_static": "assets/icons/characters/baalthamut_sprite.png?v=7b3c6ebd",
+      "sprite_gif": "assets/icons/characters/baalthamut_sprite.gif?v=de533659",
       "base_name": "Baal'thamut",
       "starting_weapons": [
         "Damnation"
@@ -8110,8 +8110,8 @@ window.VS_DATA = {
     {
       "name": "Eleanor Uziron (SpellString)",
       "icon": "assets/icons/characters/eleanor_uziron_spellstring.png?v=72499844",
-      "sprite_static": "assets/icons/characters/eleanor_uziron_sprite.png?v=b3cf8c04",
-      "sprite_gif": "assets/icons/characters/eleanor_uziron_sprite.gif?v=b24977d2",
+      "sprite_static": "assets/icons/characters/eleanor_uziron_sprite.png?v=e6980a54",
+      "sprite_gif": "assets/icons/characters/eleanor_uziron_sprite.gif?v=d0c59e87",
       "base_name": "Eleanor Uziron",
       "starting_weapons": [
         "SpellString"
@@ -8198,8 +8198,8 @@ window.VS_DATA = {
     {
       "name": "Eleanor Uziron (SpellStream)",
       "icon": "assets/icons/characters/eleanor_uziron_spellstream.png?v=566d6003",
-      "sprite_static": "assets/icons/characters/eleanor_uziron_sprite.png?v=b3cf8c04",
-      "sprite_gif": "assets/icons/characters/eleanor_uziron_sprite.gif?v=b24977d2",
+      "sprite_static": "assets/icons/characters/eleanor_uziron_sprite.png?v=e6980a54",
+      "sprite_gif": "assets/icons/characters/eleanor_uziron_sprite.gif?v=d0c59e87",
       "base_name": "Eleanor Uziron",
       "starting_weapons": [
         "SpellStream"
@@ -8286,8 +8286,8 @@ window.VS_DATA = {
     {
       "name": "Eleanor Uziron (SpellStrike)",
       "icon": "assets/icons/characters/eleanor_uziron_spellstrike.png?v=788f6836",
-      "sprite_static": "assets/icons/characters/eleanor_uziron_sprite.png?v=b3cf8c04",
-      "sprite_gif": "assets/icons/characters/eleanor_uziron_sprite.gif?v=b24977d2",
+      "sprite_static": "assets/icons/characters/eleanor_uziron_sprite.png?v=e6980a54",
+      "sprite_gif": "assets/icons/characters/eleanor_uziron_sprite.gif?v=d0c59e87",
       "base_name": "Eleanor Uziron",
       "starting_weapons": [
         "SpellStrike"
@@ -8374,8 +8374,8 @@ window.VS_DATA = {
     {
       "name": "Maruto Cuts",
       "icon": "assets/icons/characters/maruto_cuts.png?v=51982ce9",
-      "sprite_static": "assets/icons/characters/maruto_cuts_sprite.png?v=1d31acbe",
-      "sprite_gif": "assets/icons/characters/maruto_cuts_sprite.gif?v=0efaab37",
+      "sprite_static": "assets/icons/characters/maruto_cuts_sprite.png?v=74058451",
+      "sprite_gif": "assets/icons/characters/maruto_cuts_sprite.gif?v=84aa34c6",
       "base_name": "Maruto Cuts",
       "starting_weapons": [
         "Eskizzibur"
@@ -8462,8 +8462,8 @@ window.VS_DATA = {
     {
       "name": "Keitha Muort",
       "icon": "assets/icons/characters/keitha_muort.png?v=d775ddde",
-      "sprite_static": "assets/icons/characters/keitha_muort_sprite.png?v=54ebd704",
-      "sprite_gif": "assets/icons/characters/keitha_muort_sprite.gif?v=12522ac2",
+      "sprite_static": "assets/icons/characters/keitha_muort_sprite.png?v=7a9d6b66",
+      "sprite_gif": "assets/icons/characters/keitha_muort_sprite.gif?v=35c57d92",
       "base_name": "Keitha Muort",
       "starting_weapons": [
         "Flash Arrow"
@@ -8546,8 +8546,8 @@ window.VS_DATA = {
     {
       "name": "Luminaire Foscari",
       "icon": "assets/icons/characters/luminaire_foscari.png?v=9395d90d",
-      "sprite_static": "assets/icons/characters/luminaire_foscari_sprite.png?v=c8bb1444",
-      "sprite_gif": "assets/icons/characters/luminaire_foscari_sprite.gif?v=a14af374",
+      "sprite_static": "assets/icons/characters/luminaire_foscari_sprite.png?v=a999ca19",
+      "sprite_gif": "assets/icons/characters/luminaire_foscari_sprite.gif?v=e8ebe8f1",
       "base_name": "Luminaire Foscari",
       "starting_weapons": [
         "Prismatic Missile"
@@ -8649,8 +8649,8 @@ window.VS_DATA = {
     {
       "name": "Genevieve Gruyère",
       "icon": "assets/icons/characters/genevieve_gruyere.png?v=c6e3c371",
-      "sprite_static": "assets/icons/characters/genevieve_gruyere_sprite.png?v=7ab8e575",
-      "sprite_gif": "assets/icons/characters/genevieve_gruyere_sprite.gif?v=ec92991c",
+      "sprite_static": "assets/icons/characters/genevieve_gruyere_sprite.png?v=1d74e7c5",
+      "sprite_gif": "assets/icons/characters/genevieve_gruyere_sprite.gif?v=eef21399",
       "base_name": "Genevieve Gruyère",
       "starting_weapons": [
         "Shadow Servant"
@@ -8724,8 +8724,8 @@ window.VS_DATA = {
     {
       "name": "Je-Ne-Viv",
       "icon": "assets/icons/characters/je-ne-viv.png?v=00a08035",
-      "sprite_static": "assets/icons/characters/je-ne-viv_sprite.png?v=a6ad3875",
-      "sprite_gif": "assets/icons/characters/je-ne-viv_sprite.gif?v=dd9cfd2b",
+      "sprite_static": "assets/icons/characters/je-ne-viv_sprite.png?v=51ea17a1",
+      "sprite_gif": "assets/icons/characters/je-ne-viv_sprite.gif?v=703cd25f",
       "base_name": "Je-Ne-Viv",
       "starting_weapons": [
         "Shadow Servant"
@@ -8838,8 +8838,8 @@ window.VS_DATA = {
     {
       "name": "Sammy",
       "icon": "assets/icons/characters/sammy.png?v=c4569a3e",
-      "sprite_static": "assets/icons/characters/sammy_sprite.png?v=12642881",
-      "sprite_gif": "assets/icons/characters/sammy_sprite.gif?v=7e288c50",
+      "sprite_static": "assets/icons/characters/sammy_sprite.png?v=2f2028da",
+      "sprite_gif": "assets/icons/characters/sammy_sprite.gif?v=22ccf04f",
       "base_name": "Sammy",
       "starting_weapons": [
         "Vicious Hunger"
@@ -8909,8 +8909,8 @@ window.VS_DATA = {
     {
       "name": "Rottin'Ghoul",
       "icon": "assets/icons/characters/rottinghoul.png?v=e095cc6d",
-      "sprite_static": "assets/icons/characters/rottinghoul_sprite.png?v=4988e076",
-      "sprite_gif": "assets/icons/characters/rottinghoul_sprite.gif?v=2bc4154b",
+      "sprite_static": "assets/icons/characters/rottinghoul_sprite.png?v=add88a82",
+      "sprite_gif": "assets/icons/characters/rottinghoul_sprite.gif?v=fba37930",
       "base_name": "Rottin'Ghoul",
       "starting_weapons": [
         "Party Popper"
@@ -8976,8 +8976,8 @@ window.VS_DATA = {
     {
       "name": "Crewmate Dino",
       "icon": "assets/icons/characters/crewmate_dino.png?v=854f1a6b",
-      "sprite_static": "assets/icons/characters/crewmate_dino_sprite.png?v=f2d363d9",
-      "sprite_gif": "assets/icons/characters/crewmate_dino_sprite.gif?v=46ac63d8",
+      "sprite_static": "assets/icons/characters/crewmate_dino_sprite.png?v=c75f7a7a",
+      "sprite_gif": "assets/icons/characters/crewmate_dino_sprite.gif?v=e77e6271",
       "base_name": "Crewmate Dino",
       "starting_weapons": [
         "Report!"
@@ -9036,8 +9036,8 @@ window.VS_DATA = {
     {
       "name": "Engineer Gino",
       "icon": "assets/icons/characters/engineer_gino.png?v=45f6017d",
-      "sprite_static": "assets/icons/characters/engineer_gino_sprite.png?v=35481455",
-      "sprite_gif": "assets/icons/characters/engineer_gino_sprite.gif?v=ac96d9c1",
+      "sprite_static": "assets/icons/characters/engineer_gino_sprite.png?v=b1a43e7d",
+      "sprite_gif": "assets/icons/characters/engineer_gino_sprite.gif?v=dc5925a5",
       "base_name": "Engineer Gino",
       "starting_weapons": [
         "Lucky Swipe"
@@ -9101,8 +9101,8 @@ window.VS_DATA = {
     {
       "name": "Ghost Lino",
       "icon": "assets/icons/characters/ghost_lino.png?v=735f5e04",
-      "sprite_static": "assets/icons/characters/ghost_lino_sprite.png?v=48abc5e0",
-      "sprite_gif": "assets/icons/characters/ghost_lino_sprite.gif?v=1221c052",
+      "sprite_static": "assets/icons/characters/ghost_lino_sprite.png?v=58135596",
+      "sprite_gif": "assets/icons/characters/ghost_lino_sprite.gif?v=cba0f828",
       "base_name": "Ghost Lino",
       "starting_weapons": [
         "Lifesign Scan"
@@ -9163,8 +9163,8 @@ window.VS_DATA = {
     {
       "name": "Shapeshifter Nino",
       "icon": "assets/icons/characters/shapeshifter_nino.png?v=b8e6feee",
-      "sprite_static": "assets/icons/characters/shapeshifter_nino_sprite.png?v=bda9f952",
-      "sprite_gif": "assets/icons/characters/shapeshifter_nino_sprite.gif?v=451e5c00",
+      "sprite_static": "assets/icons/characters/shapeshifter_nino_sprite.png?v=930b2b75",
+      "sprite_gif": "assets/icons/characters/shapeshifter_nino_sprite.gif?v=6723eec1",
       "base_name": "Shapeshifter Nino",
       "starting_weapons": [
         "Just Vent"
@@ -9240,8 +9240,8 @@ window.VS_DATA = {
     {
       "name": "Guardian Pina",
       "icon": "assets/icons/characters/guardian_pina.png?v=b25753dc",
-      "sprite_static": "assets/icons/characters/guardian_pina_sprite.png?v=f05aef43",
-      "sprite_gif": "assets/icons/characters/guardian_pina_sprite.gif?v=f4781f30",
+      "sprite_static": "assets/icons/characters/guardian_pina_sprite.png?v=0abbffc5",
+      "sprite_gif": "assets/icons/characters/guardian_pina_sprite.gif?v=b3318670",
       "base_name": "Guardian Pina",
       "starting_weapons": [
         "Clear Debris"
@@ -9317,8 +9317,8 @@ window.VS_DATA = {
     {
       "name": "Impostor Rina",
       "icon": "assets/icons/characters/impostor_rina.png?v=44187280",
-      "sprite_static": "assets/icons/characters/impostor_rina_sprite.png?v=9a45ab86",
-      "sprite_gif": "assets/icons/characters/impostor_rina_sprite.gif?v=95f10e06",
+      "sprite_static": "assets/icons/characters/impostor_rina_sprite.png?v=ef047e64",
+      "sprite_gif": "assets/icons/characters/impostor_rina_sprite.gif?v=9a136022",
       "base_name": "Impostor Rina",
       "starting_weapons": [
         "Sharp Tongue"
@@ -9420,8 +9420,8 @@ window.VS_DATA = {
     {
       "name": "Scientist Mina",
       "icon": "assets/icons/characters/scientist_mina.png?v=ae7a02d6",
-      "sprite_static": "assets/icons/characters/scientist_mina_sprite.png?v=34caf51e",
-      "sprite_gif": "assets/icons/characters/scientist_mina_sprite.gif?v=14116328",
+      "sprite_static": "assets/icons/characters/scientist_mina_sprite.png?v=c121cbd6",
+      "sprite_gif": "assets/icons/characters/scientist_mina_sprite.gif?v=ca82413d",
       "base_name": "Scientist Mina",
       "starting_weapons": [
         "Science Rocks"
@@ -9524,8 +9524,8 @@ window.VS_DATA = {
     {
       "name": "Horse",
       "icon": "assets/icons/characters/horse.png?v=5b51c8e0",
-      "sprite_static": "assets/icons/characters/horse_sprite.png?v=6b6928ae",
-      "sprite_gif": "assets/icons/characters/horse_sprite.gif?v=848ab9c7",
+      "sprite_static": "assets/icons/characters/horse_sprite.png?v=08ef2cd9",
+      "sprite_gif": "assets/icons/characters/horse_sprite.gif?v=327cbd92",
       "base_name": "Horse",
       "starting_weapons": [
         "Hats"
@@ -9591,8 +9591,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Impostor Rina",
       "icon": "assets/icons/characters/megalo_impostor_rina.png?v=9781de12",
-      "sprite_static": "assets/icons/characters/megalo_impostor_rina_sprite.png?v=5a072597",
-      "sprite_gif": "assets/icons/characters/megalo_impostor_rina_sprite.gif?v=99d841cf",
+      "sprite_static": "assets/icons/characters/megalo_impostor_rina_sprite.png?v=58101981",
+      "sprite_gif": "assets/icons/characters/megalo_impostor_rina_sprite.gif?v=75fe8d42",
       "base_name": "Megalo Impostor Rina",
       "starting_weapons": [
         "Sharp Tongue"
@@ -9665,8 +9665,8 @@ window.VS_DATA = {
     {
       "name": "Bill Rizer",
       "icon": "assets/icons/characters/bill_rizer.png?v=00d45dfe",
-      "sprite_static": "assets/icons/characters/bill_rizer_sprite.png?v=aeecd33e",
-      "sprite_gif": "assets/icons/characters/bill_rizer_sprite.gif?v=88e8b09d",
+      "sprite_static": "assets/icons/characters/bill_rizer_sprite.png?v=8961f232",
+      "sprite_gif": "assets/icons/characters/bill_rizer_sprite.gif?v=471fd44f",
       "base_name": "Bill Rizer",
       "starting_weapons": [
         "Long Gun"
@@ -9752,8 +9752,8 @@ window.VS_DATA = {
     {
       "name": "Lance Bean",
       "icon": "assets/icons/characters/lance_bean.png?v=6ed60f4b",
-      "sprite_static": "assets/icons/characters/lance_bean_sprite.png?v=91f9580a",
-      "sprite_gif": "assets/icons/characters/lance_bean_sprite.gif?v=1b40a500",
+      "sprite_static": "assets/icons/characters/lance_bean_sprite.png?v=bf5aeaa6",
+      "sprite_gif": "assets/icons/characters/lance_bean_sprite.gif?v=76451b28",
       "base_name": "Lance Bean",
       "starting_weapons": [
         "Short Gun"
@@ -9839,8 +9839,8 @@ window.VS_DATA = {
     {
       "name": "Ariana",
       "icon": "assets/icons/characters/ariana.png?v=8a6f7d20",
-      "sprite_static": "assets/icons/characters/ariana_sprite.png?v=99344077",
-      "sprite_gif": "assets/icons/characters/ariana_sprite.gif?v=6af48079",
+      "sprite_static": "assets/icons/characters/ariana_sprite.png?v=179812a5",
+      "sprite_gif": "assets/icons/characters/ariana_sprite.gif?v=c211397c",
       "base_name": "Ariana",
       "starting_weapons": [
         "Spread Shot"
@@ -9925,8 +9925,8 @@ window.VS_DATA = {
     {
       "name": "Lucia Zero",
       "icon": "assets/icons/characters/lucia_zero.png?v=831be92d",
-      "sprite_static": "assets/icons/characters/lucia_zero_sprite.png?v=6f7ecddc",
-      "sprite_gif": "assets/icons/characters/lucia_zero_sprite.gif?v=9bcf17b3",
+      "sprite_static": "assets/icons/characters/lucia_zero_sprite.png?v=8ddb87aa",
+      "sprite_gif": "assets/icons/characters/lucia_zero_sprite.gif?v=37adda85",
       "base_name": "Lucia Zero",
       "starting_weapons": [
         "C-U-Laser"
@@ -10179,8 +10179,8 @@ window.VS_DATA = {
     {
       "name": "Brad Fang",
       "icon": "assets/icons/characters/brad_fang.png?v=36138fed",
-      "sprite_static": "assets/icons/characters/brad_fang_sprite.png?v=a3d49944",
-      "sprite_gif": "assets/icons/characters/brad_fang_sprite.gif?v=cdbe768f",
+      "sprite_static": "assets/icons/characters/brad_fang_sprite.png?v=d1e5b582",
+      "sprite_gif": "assets/icons/characters/brad_fang_sprite.gif?v=dfe70eff",
       "base_name": "Brad Fang",
       "starting_weapons": [
         "Firearm"
@@ -10284,8 +10284,8 @@ window.VS_DATA = {
     {
       "name": "Browny",
       "icon": "assets/icons/characters/browny.png?v=f8338c00",
-      "sprite_static": "assets/icons/characters/browny_sprite.png?v=70f7b900",
-      "sprite_gif": "assets/icons/characters/browny_sprite.gif?v=eba32cfb",
+      "sprite_static": "assets/icons/characters/browny_sprite.png?v=8a3115f8",
+      "sprite_gif": "assets/icons/characters/browny_sprite.gif?v=3d650dd1",
       "base_name": "Browny",
       "starting_weapons": [
         "Sonic Bloom"
@@ -10347,8 +10347,8 @@ window.VS_DATA = {
     {
       "name": "Sheena Etranzi",
       "icon": "assets/icons/characters/sheena_etranzi.png?v=82d15d59",
-      "sprite_static": "assets/icons/characters/sheena_etranzi_sprite.png?v=9490d676",
-      "sprite_gif": "assets/icons/characters/sheena_etranzi_sprite.gif?v=afbaab97",
+      "sprite_static": "assets/icons/characters/sheena_etranzi_sprite.png?v=ae113b1e",
+      "sprite_gif": "assets/icons/characters/sheena_etranzi_sprite.gif?v=4e4de7c4",
       "base_name": "Sheena Etranzi",
       "starting_weapons": [
         "Blade Crossbow"
@@ -10410,8 +10410,8 @@ window.VS_DATA = {
     {
       "name": "Probotector",
       "icon": "assets/icons/characters/probotector.png?v=ce2c2c9e",
-      "sprite_static": "assets/icons/characters/probotector_sprite.png?v=0176b98b",
-      "sprite_gif": "assets/icons/characters/probotector_sprite.gif?v=5697114b",
+      "sprite_static": "assets/icons/characters/probotector_sprite.png?v=49019ecb",
+      "sprite_gif": "assets/icons/characters/probotector_sprite.gif?v=6ae35b1e",
       "base_name": "Probotector",
       "starting_weapons": [
         "Prism Lass"
@@ -10480,8 +10480,8 @@ window.VS_DATA = {
     {
       "name": "Stanley",
       "icon": "assets/icons/characters/stanley.png?v=f17a612c",
-      "sprite_static": "assets/icons/characters/stanley_sprite.png?v=a4260fd7",
-      "sprite_gif": "assets/icons/characters/stanley_sprite.gif?v=2ecd1379",
+      "sprite_static": "assets/icons/characters/stanley_sprite.png?v=ae136460",
+      "sprite_gif": "assets/icons/characters/stanley_sprite.gif?v=aa384aad",
       "base_name": "Stanley",
       "starting_weapons": [
         "Homing Miss"
@@ -10550,8 +10550,8 @@ window.VS_DATA = {
     {
       "name": "Newt Plissken",
       "icon": "assets/icons/characters/newt_plissken.png?v=8e027465",
-      "sprite_static": "assets/icons/characters/newt_plissken_sprite.png?v=b15f110a",
-      "sprite_gif": "assets/icons/characters/newt_plissken_sprite.gif?v=465d3869",
+      "sprite_static": "assets/icons/characters/newt_plissken_sprite.png?v=7ffcbcac",
+      "sprite_gif": "assets/icons/characters/newt_plissken_sprite.gif?v=6b285209",
       "base_name": "Newt Plissken",
       "starting_weapons": [
         "Diver Mines"
@@ -10613,8 +10613,8 @@ window.VS_DATA = {
     {
       "name": "Colonel Bahamut",
       "icon": "assets/icons/characters/colonel_bahamut.png?v=6f10d81f",
-      "sprite_static": "assets/icons/characters/colonel_bahamut_sprite.png?v=8ad9b465",
-      "sprite_gif": "assets/icons/characters/colonel_bahamut_sprite.gif?v=93b7901b",
+      "sprite_static": "assets/icons/characters/colonel_bahamut_sprite.png?v=58db3a17",
+      "sprite_gif": "assets/icons/characters/colonel_bahamut_sprite.gif?v=cac6e19f",
       "base_name": "Colonel Bahamut",
       "starting_weapons": [
         "Metal Claw"
@@ -10698,8 +10698,8 @@ window.VS_DATA = {
     {
       "name": "Simondo Belmont",
       "icon": "assets/icons/characters/simondo_belmont.png?v=17b94e0d",
-      "sprite_static": "assets/icons/characters/simondo_belmont_sprite.png?v=f1325ae8",
-      "sprite_gif": "assets/icons/characters/simondo_belmont_sprite.gif?v=49c4196f",
+      "sprite_static": "assets/icons/characters/simondo_belmont_sprite.png?v=b057e276",
+      "sprite_gif": "assets/icons/characters/simondo_belmont_sprite.gif?v=8bec9c90",
       "base_name": "Simondo Belmont",
       "starting_weapons": [],
       "hidden_items": [],
@@ -10769,8 +10769,8 @@ window.VS_DATA = {
     {
       "name": "Leon Belmont (Alchemy Whip)",
       "icon": "assets/icons/characters/leon_belmont_alchemy_whip.png?v=4a2b28c4",
-      "sprite_static": "assets/icons/characters/leon_belmont_sprite.png?v=a872c4a7",
-      "sprite_gif": "assets/icons/characters/leon_belmont_sprite.gif?v=240dbc09",
+      "sprite_static": "assets/icons/characters/leon_belmont_sprite.png?v=786d287b",
+      "sprite_gif": "assets/icons/characters/leon_belmont_sprite.gif?v=8ec9dd96",
       "base_name": "Leon Belmont",
       "starting_weapons": [
         "Alchemy Whip"
@@ -10955,8 +10955,8 @@ window.VS_DATA = {
     {
       "name": "Leon Belmont (Morning Star)",
       "icon": "assets/icons/characters/leon_belmont_morning_star.png?v=ad2c404f",
-      "sprite_static": "assets/icons/characters/leon_belmont_sprite.png?v=a872c4a7",
-      "sprite_gif": "assets/icons/characters/leon_belmont_sprite.gif?v=240dbc09",
+      "sprite_static": "assets/icons/characters/leon_belmont_sprite.png?v=786d287b",
+      "sprite_gif": "assets/icons/characters/leon_belmont_sprite.gif?v=8ec9dd96",
       "base_name": "Leon Belmont",
       "starting_weapons": [
         "Morning Star"
@@ -11141,8 +11141,8 @@ window.VS_DATA = {
     {
       "name": "Sonia Belmont (Sonic Whip)",
       "icon": "assets/icons/characters/sonia_belmont_sonic_whip.png?v=76c9bf52",
-      "sprite_static": "assets/icons/characters/sonia_belmont_sprite.png?v=49b2eb30",
-      "sprite_gif": "assets/icons/characters/sonia_belmont_sprite.gif?v=ea0a4d8a",
+      "sprite_static": "assets/icons/characters/sonia_belmont_sprite.png?v=54f460b8",
+      "sprite_gif": "assets/icons/characters/sonia_belmont_sprite.gif?v=06a5b437",
       "base_name": "Sonia Belmont",
       "starting_weapons": [
         "Sonic Whip"
@@ -11205,8 +11205,8 @@ window.VS_DATA = {
     {
       "name": "Sonia Belmont (Morning Star)",
       "icon": "assets/icons/characters/sonia_belmont_morning_star.png?v=3e29b22b",
-      "sprite_static": "assets/icons/characters/sonia_belmont_sprite.png?v=49b2eb30",
-      "sprite_gif": "assets/icons/characters/sonia_belmont_sprite.gif?v=ea0a4d8a",
+      "sprite_static": "assets/icons/characters/sonia_belmont_sprite.png?v=54f460b8",
+      "sprite_gif": "assets/icons/characters/sonia_belmont_sprite.gif?v=06a5b437",
       "base_name": "Sonia Belmont",
       "starting_weapons": [
         "Morning Star"
@@ -11269,8 +11269,8 @@ window.VS_DATA = {
     {
       "name": "Trevor Belmont (Dragon Water Whip)",
       "icon": "assets/icons/characters/trevor_belmont_dragon_water_whip.png?v=ea9a5b63",
-      "sprite_static": "assets/icons/characters/trevor_belmont_sprite.png?v=913127b6",
-      "sprite_gif": "assets/icons/characters/trevor_belmont_sprite.gif?v=8b5f5a4e",
+      "sprite_static": "assets/icons/characters/trevor_belmont_sprite.png?v=11ec6843",
+      "sprite_gif": "assets/icons/characters/trevor_belmont_sprite.gif?v=14be46fa",
       "base_name": "Trevor Belmont",
       "starting_weapons": [
         "Dragon Water Whip"
@@ -11336,8 +11336,8 @@ window.VS_DATA = {
     {
       "name": "Trevor Belmont (Morning Star)",
       "icon": "assets/icons/characters/trevor_belmont_morning_star.png?v=ead184b0",
-      "sprite_static": "assets/icons/characters/trevor_belmont_sprite.png?v=913127b6",
-      "sprite_gif": "assets/icons/characters/trevor_belmont_sprite.gif?v=8b5f5a4e",
+      "sprite_static": "assets/icons/characters/trevor_belmont_sprite.png?v=11ec6843",
+      "sprite_gif": "assets/icons/characters/trevor_belmont_sprite.gif?v=14be46fa",
       "base_name": "Trevor Belmont",
       "starting_weapons": [
         "Morning Star"
@@ -11403,8 +11403,8 @@ window.VS_DATA = {
     {
       "name": "Christopher Belmont (Jet Black Whip)",
       "icon": "assets/icons/characters/christopher_belmont_jet_black_whip.png?v=9bfee942",
-      "sprite_static": "assets/icons/characters/christopher_belmont_sprite.png?v=7b981bac",
-      "sprite_gif": "assets/icons/characters/christopher_belmont_sprite.gif?v=02050817",
+      "sprite_static": "assets/icons/characters/christopher_belmont_sprite.png?v=21cc816c",
+      "sprite_gif": "assets/icons/characters/christopher_belmont_sprite.gif?v=80dec75e",
       "base_name": "Christopher Belmont",
       "starting_weapons": [
         "Jet Black Whip"
@@ -11484,8 +11484,8 @@ window.VS_DATA = {
     {
       "name": "Christopher Belmont (Morning Star)",
       "icon": "assets/icons/characters/christopher_belmont_morning_star.png?v=0f5bb0b5",
-      "sprite_static": "assets/icons/characters/christopher_belmont_sprite.png?v=7b981bac",
-      "sprite_gif": "assets/icons/characters/christopher_belmont_sprite.gif?v=02050817",
+      "sprite_static": "assets/icons/characters/christopher_belmont_sprite.png?v=21cc816c",
+      "sprite_gif": "assets/icons/characters/christopher_belmont_sprite.gif?v=80dec75e",
       "base_name": "Christopher Belmont",
       "starting_weapons": [
         "Morning Star"
@@ -11565,8 +11565,8 @@ window.VS_DATA = {
     {
       "name": "Simon Belmont (Wind Whip)",
       "icon": "assets/icons/characters/simon_belmont_wind_whip.png?v=31368aaa",
-      "sprite_static": "assets/icons/characters/simon_belmont_sprite.png?v=b7eeba24",
-      "sprite_gif": "assets/icons/characters/simon_belmont_sprite.gif?v=e0aaae25",
+      "sprite_static": "assets/icons/characters/simon_belmont_sprite.png?v=8a6cbb93",
+      "sprite_gif": "assets/icons/characters/simon_belmont_sprite.gif?v=652ca486",
       "base_name": "Simon Belmont",
       "starting_weapons": [
         "Wind Whip"
@@ -11646,8 +11646,8 @@ window.VS_DATA = {
     {
       "name": "Simon Belmont (Morning Star)",
       "icon": "assets/icons/characters/simon_belmont_morning_star.png?v=24220a86",
-      "sprite_static": "assets/icons/characters/simon_belmont_sprite.png?v=b7eeba24",
-      "sprite_gif": "assets/icons/characters/simon_belmont_sprite.gif?v=e0aaae25",
+      "sprite_static": "assets/icons/characters/simon_belmont_sprite.png?v=8a6cbb93",
+      "sprite_gif": "assets/icons/characters/simon_belmont_sprite.gif?v=652ca486",
       "base_name": "Simon Belmont",
       "starting_weapons": [
         "Morning Star"
@@ -11727,8 +11727,8 @@ window.VS_DATA = {
     {
       "name": "Juste Belmont (Vibhuti Whip)",
       "icon": "assets/icons/characters/juste_belmont_vibhuti_whip.png?v=41984143",
-      "sprite_static": "assets/icons/characters/juste_belmont_sprite.png?v=122c0693",
-      "sprite_gif": "assets/icons/characters/juste_belmont_sprite.gif?v=fb87e510",
+      "sprite_static": "assets/icons/characters/juste_belmont_sprite.png?v=7bfce470",
+      "sprite_gif": "assets/icons/characters/juste_belmont_sprite.gif?v=c13593fe",
       "base_name": "Juste Belmont",
       "starting_weapons": [
         "Vibhuti Whip"
@@ -11791,8 +11791,8 @@ window.VS_DATA = {
     {
       "name": "Juste Belmont (Morning Star)",
       "icon": "assets/icons/characters/juste_belmont_morning_star.png?v=e6c5c6ab",
-      "sprite_static": "assets/icons/characters/juste_belmont_sprite.png?v=122c0693",
-      "sprite_gif": "assets/icons/characters/juste_belmont_sprite.gif?v=fb87e510",
+      "sprite_static": "assets/icons/characters/juste_belmont_sprite.png?v=7bfce470",
+      "sprite_gif": "assets/icons/characters/juste_belmont_sprite.gif?v=c13593fe",
       "base_name": "Juste Belmont",
       "starting_weapons": [
         "Morning Star"
@@ -11855,8 +11855,8 @@ window.VS_DATA = {
     {
       "name": "Richter Belmont (Platinum Whip)",
       "icon": "assets/icons/characters/richter_belmont_platinum_whip.png?v=8db5043a",
-      "sprite_static": "assets/icons/characters/richter_belmont_sprite.png?v=0e86615c",
-      "sprite_gif": "assets/icons/characters/richter_belmont_sprite.gif?v=3b9a6cf3",
+      "sprite_static": "assets/icons/characters/richter_belmont_sprite.png?v=8440e663",
+      "sprite_gif": "assets/icons/characters/richter_belmont_sprite.gif?v=7807421f",
       "base_name": "Richter Belmont",
       "starting_weapons": [
         "Platinum Whip"
@@ -11912,8 +11912,8 @@ window.VS_DATA = {
     {
       "name": "Richter Belmont (Morning Star)",
       "icon": "assets/icons/characters/richter_belmont_morning_star.png?v=4e63bf5b",
-      "sprite_static": "assets/icons/characters/richter_belmont_sprite.png?v=0e86615c",
-      "sprite_gif": "assets/icons/characters/richter_belmont_sprite.gif?v=3b9a6cf3",
+      "sprite_static": "assets/icons/characters/richter_belmont_sprite.png?v=8440e663",
+      "sprite_gif": "assets/icons/characters/richter_belmont_sprite.gif?v=7807421f",
       "base_name": "Richter Belmont",
       "starting_weapons": [
         "Morning Star"
@@ -11969,8 +11969,8 @@ window.VS_DATA = {
     {
       "name": "Julius Belmont (Vanitas Whip)",
       "icon": "assets/icons/characters/julius_belmont_vanitas_whip.png?v=f1f4530c",
-      "sprite_static": "assets/icons/characters/julius_belmont_sprite.png?v=f5af5a77",
-      "sprite_gif": "assets/icons/characters/julius_belmont_sprite.gif?v=d037654b",
+      "sprite_static": "assets/icons/characters/julius_belmont_sprite.png?v=e56d33d8",
+      "sprite_gif": "assets/icons/characters/julius_belmont_sprite.gif?v=10572620",
       "base_name": "Julius Belmont",
       "starting_weapons": [
         "Vanitas Whip"
@@ -12047,8 +12047,8 @@ window.VS_DATA = {
     {
       "name": "Julius Belmont (Morning Star)",
       "icon": "assets/icons/characters/julius_belmont_morning_star.png?v=a3114890",
-      "sprite_static": "assets/icons/characters/julius_belmont_sprite.png?v=f5af5a77",
-      "sprite_gif": "assets/icons/characters/julius_belmont_sprite.gif?v=d037654b",
+      "sprite_static": "assets/icons/characters/julius_belmont_sprite.png?v=e56d33d8",
+      "sprite_gif": "assets/icons/characters/julius_belmont_sprite.gif?v=10572620",
       "base_name": "Julius Belmont",
       "starting_weapons": [
         "Morning Star"
@@ -12125,8 +12125,8 @@ window.VS_DATA = {
     {
       "name": "Grant Danasty (Curved Knife)",
       "icon": "assets/icons/characters/grant_danasty_curved_knife.png?v=377d3370",
-      "sprite_static": "assets/icons/characters/grant_danasty_sprite.png?v=96c0c780",
-      "sprite_gif": "assets/icons/characters/grant_danasty_sprite.gif?v=d4064874",
+      "sprite_static": "assets/icons/characters/grant_danasty_sprite.png?v=232eb8aa",
+      "sprite_gif": "assets/icons/characters/grant_danasty_sprite.gif?v=5a754f61",
       "base_name": "Grant Danasty",
       "starting_weapons": [
         "Curved Knife"
@@ -12191,8 +12191,8 @@ window.VS_DATA = {
     {
       "name": "Grant Danasty (Coat of Arms)",
       "icon": "assets/icons/characters/grant_danasty_coat_of_arms.png?v=c9b7dc76",
-      "sprite_static": "assets/icons/characters/grant_danasty_sprite.png?v=96c0c780",
-      "sprite_gif": "assets/icons/characters/grant_danasty_sprite.gif?v=d4064874",
+      "sprite_static": "assets/icons/characters/grant_danasty_sprite.png?v=232eb8aa",
+      "sprite_gif": "assets/icons/characters/grant_danasty_sprite.gif?v=5a754f61",
       "base_name": "Grant Danasty",
       "starting_weapons": [
         "Coat of Arms"
@@ -12257,8 +12257,8 @@ window.VS_DATA = {
     {
       "name": "John Morris (Iron Ball)",
       "icon": "assets/icons/characters/john_morris_iron_ball.png?v=53f7f92f",
-      "sprite_static": "assets/icons/characters/john_morris_sprite.png?v=66710bc6",
-      "sprite_gif": "assets/icons/characters/john_morris_sprite.gif?v=2b202322",
+      "sprite_static": "assets/icons/characters/john_morris_sprite.png?v=dc7abd65",
+      "sprite_gif": "assets/icons/characters/john_morris_sprite.gif?v=6bf6c0a3",
       "base_name": "John Morris",
       "starting_weapons": [
         "Iron Ball"
@@ -12334,8 +12334,8 @@ window.VS_DATA = {
     {
       "name": "John Morris (Coat of Arms)",
       "icon": "assets/icons/characters/john_morris_coat_of_arms.png?v=3cfadf25",
-      "sprite_static": "assets/icons/characters/john_morris_sprite.png?v=66710bc6",
-      "sprite_gif": "assets/icons/characters/john_morris_sprite.gif?v=2b202322",
+      "sprite_static": "assets/icons/characters/john_morris_sprite.png?v=dc7abd65",
+      "sprite_gif": "assets/icons/characters/john_morris_sprite.gif?v=6bf6c0a3",
       "base_name": "John Morris",
       "starting_weapons": [
         "Coat of Arms"
@@ -12411,8 +12411,8 @@ window.VS_DATA = {
     {
       "name": "John Morris (Morning Star)",
       "icon": "assets/icons/characters/john_morris_morning_star.png?v=05b2a5d3",
-      "sprite_static": "assets/icons/characters/john_morris_sprite.png?v=66710bc6",
-      "sprite_gif": "assets/icons/characters/john_morris_sprite.gif?v=2b202322",
+      "sprite_static": "assets/icons/characters/john_morris_sprite.png?v=dc7abd65",
+      "sprite_gif": "assets/icons/characters/john_morris_sprite.gif?v=6bf6c0a3",
       "base_name": "John Morris",
       "starting_weapons": [
         "Morning Star"
@@ -12488,8 +12488,8 @@ window.VS_DATA = {
     {
       "name": "Jonathan Morris (Javelin)",
       "icon": "assets/icons/characters/jonathan_morris_javelin.png?v=32c24130",
-      "sprite_static": "assets/icons/characters/jonathan_morris_sprite.png?v=64839dc6",
-      "sprite_gif": "assets/icons/characters/jonathan_morris_sprite.gif?v=6afa9af6",
+      "sprite_static": "assets/icons/characters/jonathan_morris_sprite.png?v=0ded41f0",
+      "sprite_gif": "assets/icons/characters/jonathan_morris_sprite.gif?v=1e33beef",
       "base_name": "Jonathan Morris",
       "starting_weapons": [
         "Javelin"
@@ -12552,8 +12552,8 @@ window.VS_DATA = {
     {
       "name": "Jonathan Morris (Morning Star)",
       "icon": "assets/icons/characters/jonathan_morris_morning_star.png?v=b00a3dc8",
-      "sprite_static": "assets/icons/characters/jonathan_morris_sprite.png?v=64839dc6",
-      "sprite_gif": "assets/icons/characters/jonathan_morris_sprite.gif?v=6afa9af6",
+      "sprite_static": "assets/icons/characters/jonathan_morris_sprite.png?v=0ded41f0",
+      "sprite_gif": "assets/icons/characters/jonathan_morris_sprite.gif?v=1e33beef",
       "base_name": "Jonathan Morris",
       "starting_weapons": [
         "Morning Star"
@@ -12616,8 +12616,8 @@ window.VS_DATA = {
     {
       "name": "Jonathan Morris (Coat of Arms)",
       "icon": "assets/icons/characters/jonathan_morris_coat_of_arms.png?v=8c4a4c64",
-      "sprite_static": "assets/icons/characters/jonathan_morris_sprite.png?v=64839dc6",
-      "sprite_gif": "assets/icons/characters/jonathan_morris_sprite.gif?v=6afa9af6",
+      "sprite_static": "assets/icons/characters/jonathan_morris_sprite.png?v=0ded41f0",
+      "sprite_gif": "assets/icons/characters/jonathan_morris_sprite.gif?v=1e33beef",
       "base_name": "Jonathan Morris",
       "starting_weapons": [
         "Coat of Arms"
@@ -12680,8 +12680,8 @@ window.VS_DATA = {
     {
       "name": "Jonathan Morris (Spectral Sword)",
       "icon": "assets/icons/characters/jonathan_morris_spectral_sword.png?v=2ddebb51",
-      "sprite_static": "assets/icons/characters/jonathan_morris_sprite.png?v=64839dc6",
-      "sprite_gif": "assets/icons/characters/jonathan_morris_sprite.gif?v=6afa9af6",
+      "sprite_static": "assets/icons/characters/jonathan_morris_sprite.png?v=0ded41f0",
+      "sprite_gif": "assets/icons/characters/jonathan_morris_sprite.gif?v=1e33beef",
       "base_name": "Jonathan Morris",
       "starting_weapons": [
         "Spectral Sword"
@@ -12744,8 +12744,8 @@ window.VS_DATA = {
     {
       "name": "Soma Cruz (Hand Grenade)",
       "icon": "assets/icons/characters/soma_cruz_hand_grenade.png?v=4a604671",
-      "sprite_static": "assets/icons/characters/soma_cruz_sprite.png?v=241c1e6e",
-      "sprite_gif": "assets/icons/characters/soma_cruz_sprite.gif?v=53b4ac2d",
+      "sprite_static": "assets/icons/characters/soma_cruz_sprite.png?v=26d73848",
+      "sprite_gif": "assets/icons/characters/soma_cruz_sprite.gif?v=f0a0ff51",
       "base_name": "Soma Cruz",
       "starting_weapons": [
         "Hand Grenade"
@@ -12813,8 +12813,8 @@ window.VS_DATA = {
     {
       "name": "Soma Cruz (Candybox)",
       "icon": "assets/icons/characters/soma_cruz_candybox.png?v=248401c4",
-      "sprite_static": "assets/icons/characters/soma_cruz_sprite.png?v=241c1e6e",
-      "sprite_gif": "assets/icons/characters/soma_cruz_sprite.gif?v=53b4ac2d",
+      "sprite_static": "assets/icons/characters/soma_cruz_sprite.png?v=26d73848",
+      "sprite_gif": "assets/icons/characters/soma_cruz_sprite.gif?v=f0a0ff51",
       "base_name": "Soma Cruz",
       "starting_weapons": [
         "Candybox"
@@ -12882,8 +12882,8 @@ window.VS_DATA = {
     {
       "name": "Soma Cruz (Dark Lord)",
       "icon": "assets/icons/characters/soma_cruz_dark_lord.png?v=31d72374",
-      "sprite_static": "assets/icons/characters/soma_cruz_dark_lord_sprite.png?v=29c93788",
-      "sprite_gif": "assets/icons/characters/soma_cruz_dark_lord_sprite.gif?v=d977d7f0",
+      "sprite_static": "assets/icons/characters/soma_cruz_dark_lord_sprite.png?v=08dccc0b",
+      "sprite_gif": "assets/icons/characters/soma_cruz_dark_lord_sprite.gif?v=bd8829f3",
       "base_name": "Soma Cruz",
       "starting_weapons": [
         "Candybox"
@@ -13000,8 +13000,8 @@ window.VS_DATA = {
     {
       "name": "Charlotte Aulin (Raging Fire)",
       "icon": "assets/icons/characters/charlotte_aulin_raging_fire.png?v=702708bd",
-      "sprite_static": "assets/icons/characters/charlotte_aulin_sprite.png?v=39e6bf6a",
-      "sprite_gif": "assets/icons/characters/charlotte_aulin_sprite.gif?v=fa135ba5",
+      "sprite_static": "assets/icons/characters/charlotte_aulin_sprite.png?v=4f1c0526",
+      "sprite_gif": "assets/icons/characters/charlotte_aulin_sprite.gif?v=397d6492",
       "base_name": "Charlotte Aulin",
       "starting_weapons": [
         "Raging Fire"
@@ -13066,8 +13066,8 @@ window.VS_DATA = {
     {
       "name": "Charlotte Aulin (Belnades' Spellbook)",
       "icon": "assets/icons/characters/charlotte_aulin_belnades_spellbook.png?v=8e274d9c",
-      "sprite_static": "assets/icons/characters/charlotte_aulin_sprite.png?v=39e6bf6a",
-      "sprite_gif": "assets/icons/characters/charlotte_aulin_sprite.gif?v=fa135ba5",
+      "sprite_static": "assets/icons/characters/charlotte_aulin_sprite.png?v=4f1c0526",
+      "sprite_gif": "assets/icons/characters/charlotte_aulin_sprite.gif?v=397d6492",
       "base_name": "Charlotte Aulin",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -13132,8 +13132,8 @@ window.VS_DATA = {
     {
       "name": "Sypha Belnades (Ice Fang)",
       "icon": "assets/icons/characters/sypha_belnades_ice_fang.png?v=8eef3329",
-      "sprite_static": "assets/icons/characters/sypha_belnades_sprite.png?v=64eeef10",
-      "sprite_gif": "assets/icons/characters/sypha_belnades_sprite.gif?v=ad4bc787",
+      "sprite_static": "assets/icons/characters/sypha_belnades_sprite.png?v=dd7a774f",
+      "sprite_gif": "assets/icons/characters/sypha_belnades_sprite.gif?v=8d07c64f",
       "base_name": "Sypha Belnades",
       "starting_weapons": [
         "Ice Fang"
@@ -13187,8 +13187,8 @@ window.VS_DATA = {
     {
       "name": "Sypha Belnades (Belnades' Spellbook)",
       "icon": "assets/icons/characters/sypha_belnades_belnades_spellbook.png?v=8776a950",
-      "sprite_static": "assets/icons/characters/sypha_belnades_sprite.png?v=64eeef10",
-      "sprite_gif": "assets/icons/characters/sypha_belnades_sprite.gif?v=ad4bc787",
+      "sprite_static": "assets/icons/characters/sypha_belnades_sprite.png?v=dd7a774f",
+      "sprite_gif": "assets/icons/characters/sypha_belnades_sprite.gif?v=8d07c64f",
       "base_name": "Sypha Belnades",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -13242,8 +13242,8 @@ window.VS_DATA = {
     {
       "name": "Yoko Belnades (Fulgur)",
       "icon": "assets/icons/characters/yoko_belnades_fulgur.png?v=6f60d11e",
-      "sprite_static": "assets/icons/characters/yoko_belnades_sprite.png?v=2f5d8345",
-      "sprite_gif": "assets/icons/characters/yoko_belnades_sprite.gif?v=a36adea3",
+      "sprite_static": "assets/icons/characters/yoko_belnades_sprite.png?v=37477aa9",
+      "sprite_gif": "assets/icons/characters/yoko_belnades_sprite.gif?v=edf814a4",
       "base_name": "Yoko Belnades",
       "starting_weapons": [
         "Fulgur"
@@ -13308,8 +13308,8 @@ window.VS_DATA = {
     {
       "name": "Yoko Belnades (Belnades' Spellbook)",
       "icon": "assets/icons/characters/yoko_belnades_belnades_spellbook.png?v=504b13a4",
-      "sprite_static": "assets/icons/characters/yoko_belnades_sprite.png?v=2f5d8345",
-      "sprite_gif": "assets/icons/characters/yoko_belnades_sprite.gif?v=a36adea3",
+      "sprite_static": "assets/icons/characters/yoko_belnades_sprite.png?v=37477aa9",
+      "sprite_gif": "assets/icons/characters/yoko_belnades_sprite.gif?v=edf814a4",
       "base_name": "Yoko Belnades",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -13374,8 +13374,8 @@ window.VS_DATA = {
     {
       "name": "Alucard (Alucart Sworb)",
       "icon": "assets/icons/characters/alucard_alucart_sworb.png?v=07b4ede3",
-      "sprite_static": "assets/icons/characters/alucard_sprite.png?v=48f14b9b",
-      "sprite_gif": "assets/icons/characters/alucard_sprite.gif?v=83030e70",
+      "sprite_static": "assets/icons/characters/alucard_sprite.png?v=e0df78da",
+      "sprite_gif": "assets/icons/characters/alucard_sprite.gif?v=c076ddc4",
       "base_name": "Alucard",
       "starting_weapons": [
         "Alucart Sworb"
@@ -13438,8 +13438,8 @@ window.VS_DATA = {
     {
       "name": "Alucard (Candybox)",
       "icon": "assets/icons/characters/alucard_candybox.png?v=aa6d8a20",
-      "sprite_static": "assets/icons/characters/alucard_sprite.png?v=48f14b9b",
-      "sprite_gif": "assets/icons/characters/alucard_sprite.gif?v=83030e70",
+      "sprite_static": "assets/icons/characters/alucard_sprite.png?v=e0df78da",
+      "sprite_gif": "assets/icons/characters/alucard_sprite.gif?v=c076ddc4",
       "base_name": "Alucard",
       "starting_weapons": [
         "Candybox"
@@ -13502,8 +13502,8 @@ window.VS_DATA = {
     {
       "name": "Eric Lecarde (Alucard Spear)",
       "icon": "assets/icons/characters/eric_lecarde_alucard_spear.png?v=fed7a2fb",
-      "sprite_static": "assets/icons/characters/eric_lecarde_sprite.png?v=11807048",
-      "sprite_gif": "assets/icons/characters/eric_lecarde_sprite.gif?v=8f65b0a7",
+      "sprite_static": "assets/icons/characters/eric_lecarde_sprite.png?v=47c00221",
+      "sprite_gif": "assets/icons/characters/eric_lecarde_sprite.gif?v=c149e967",
       "base_name": "Eric Lecarde",
       "starting_weapons": [
         "Alucard Spear"
@@ -13585,8 +13585,8 @@ window.VS_DATA = {
     {
       "name": "Eric Lecarde (Spectral Sword)",
       "icon": "assets/icons/characters/eric_lecarde_spectral_sword.png?v=9ae664e4",
-      "sprite_static": "assets/icons/characters/eric_lecarde_sprite.png?v=11807048",
-      "sprite_gif": "assets/icons/characters/eric_lecarde_sprite.gif?v=8f65b0a7",
+      "sprite_static": "assets/icons/characters/eric_lecarde_sprite.png?v=47c00221",
+      "sprite_gif": "assets/icons/characters/eric_lecarde_sprite.gif?v=c149e967",
       "base_name": "Eric Lecarde",
       "starting_weapons": [
         "Spectral Sword"
@@ -13668,8 +13668,8 @@ window.VS_DATA = {
     {
       "name": "Eric Lecarde (Coat of Arms)",
       "icon": "assets/icons/characters/eric_lecarde_coat_of_arms.png?v=8cd0912f",
-      "sprite_static": "assets/icons/characters/eric_lecarde_sprite.png?v=11807048",
-      "sprite_gif": "assets/icons/characters/eric_lecarde_sprite.gif?v=8f65b0a7",
+      "sprite_static": "assets/icons/characters/eric_lecarde_sprite.png?v=47c00221",
+      "sprite_gif": "assets/icons/characters/eric_lecarde_sprite.gif?v=c149e967",
       "base_name": "Eric Lecarde",
       "starting_weapons": [
         "Coat of Arms"
@@ -13751,8 +13751,8 @@ window.VS_DATA = {
     {
       "name": "Hector (Mace)",
       "icon": "assets/icons/characters/hector_mace.png?v=bff7d8fd",
-      "sprite_static": "assets/icons/characters/hector_sprite.png?v=856a226f",
-      "sprite_gif": "assets/icons/characters/hector_sprite.gif?v=e7f7ad7d",
+      "sprite_static": "assets/icons/characters/hector_sprite.png?v=04bfb5e6",
+      "sprite_gif": "assets/icons/characters/hector_sprite.gif?v=9ac16ac8",
       "base_name": "Hector",
       "starting_weapons": [
         "Mace"
@@ -13823,8 +13823,8 @@ window.VS_DATA = {
     {
       "name": "Hector (Spectral Sword)",
       "icon": "assets/icons/characters/hector_spectral_sword.png?v=e12967a3",
-      "sprite_static": "assets/icons/characters/hector_sprite.png?v=856a226f",
-      "sprite_gif": "assets/icons/characters/hector_sprite.gif?v=e7f7ad7d",
+      "sprite_static": "assets/icons/characters/hector_sprite.png?v=04bfb5e6",
+      "sprite_gif": "assets/icons/characters/hector_sprite.gif?v=9ac16ac8",
       "base_name": "Hector",
       "starting_weapons": [
         "Spectral Sword"
@@ -13895,8 +13895,8 @@ window.VS_DATA = {
     {
       "name": "Hector (Coat of Arms)",
       "icon": "assets/icons/characters/hector_coat_of_arms.png?v=4682ab6f",
-      "sprite_static": "assets/icons/characters/hector_sprite.png?v=856a226f",
-      "sprite_gif": "assets/icons/characters/hector_sprite.gif?v=e7f7ad7d",
+      "sprite_static": "assets/icons/characters/hector_sprite.png?v=04bfb5e6",
+      "sprite_gif": "assets/icons/characters/hector_sprite.gif?v=9ac16ac8",
       "base_name": "Hector",
       "starting_weapons": [
         "Coat of Arms"
@@ -13967,8 +13967,8 @@ window.VS_DATA = {
     {
       "name": "Maria Renard (Guardian's Targe)",
       "icon": "assets/icons/characters/maria_renard_guardians_targe.png?v=ae69640e",
-      "sprite_static": "assets/icons/characters/maria_renard_sprite.png?v=69e8de15",
-      "sprite_gif": "assets/icons/characters/maria_renard_sprite.gif?v=d407edda",
+      "sprite_static": "assets/icons/characters/maria_renard_sprite.png?v=30780d19",
+      "sprite_gif": "assets/icons/characters/maria_renard_sprite.gif?v=d9892866",
       "base_name": "Maria Renard",
       "starting_weapons": [
         "Guardian's Targe"
@@ -14072,8 +14072,8 @@ window.VS_DATA = {
     {
       "name": "Maria Renard (Spectral Sword)",
       "icon": "assets/icons/characters/maria_renard_spectral_sword.png?v=53cb06d8",
-      "sprite_static": "assets/icons/characters/maria_renard_sprite.png?v=69e8de15",
-      "sprite_gif": "assets/icons/characters/maria_renard_sprite.gif?v=d407edda",
+      "sprite_static": "assets/icons/characters/maria_renard_sprite.png?v=30780d19",
+      "sprite_gif": "assets/icons/characters/maria_renard_sprite.gif?v=d9892866",
       "base_name": "Maria Renard",
       "starting_weapons": [
         "Spectral Sword"
@@ -14177,8 +14177,8 @@ window.VS_DATA = {
     {
       "name": "Maria Renard (Belnades' Spellbook)",
       "icon": "assets/icons/characters/maria_renard_belnades_spellbook.png?v=e421f4fc",
-      "sprite_static": "assets/icons/characters/maria_renard_sprite.png?v=69e8de15",
-      "sprite_gif": "assets/icons/characters/maria_renard_sprite.gif?v=d407edda",
+      "sprite_static": "assets/icons/characters/maria_renard_sprite.png?v=30780d19",
+      "sprite_gif": "assets/icons/characters/maria_renard_sprite.gif?v=d9892866",
       "base_name": "Maria Renard",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -14282,8 +14282,8 @@ window.VS_DATA = {
     {
       "name": "Shanoa (Confodere)",
       "icon": "assets/icons/characters/shanoa_confodere.png?v=ff9a3155",
-      "sprite_static": "assets/icons/characters/shanoa_sprite.png?v=59844784",
-      "sprite_gif": "assets/icons/characters/shanoa_sprite.gif?v=832b6ce2",
+      "sprite_static": "assets/icons/characters/shanoa_sprite.png?v=c02e3c78",
+      "sprite_gif": "assets/icons/characters/shanoa_sprite.gif?v=4a44f73c",
       "base_name": "Shanoa",
       "starting_weapons": [
         "Confodere"
@@ -14353,8 +14353,8 @@ window.VS_DATA = {
     {
       "name": "Shanoa (Candybox)",
       "icon": "assets/icons/characters/shanoa_candybox.png?v=f38406bb",
-      "sprite_static": "assets/icons/characters/shanoa_sprite.png?v=59844784",
-      "sprite_gif": "assets/icons/characters/shanoa_sprite.gif?v=832b6ce2",
+      "sprite_static": "assets/icons/characters/shanoa_sprite.png?v=c02e3c78",
+      "sprite_gif": "assets/icons/characters/shanoa_sprite.gif?v=4a44f73c",
       "base_name": "Shanoa",
       "starting_weapons": [
         "Candybox"
@@ -14424,8 +14424,8 @@ window.VS_DATA = {
     {
       "name": "Quincy Morris (Shuriken)",
       "icon": "assets/icons/characters/quincy_morris_shuriken.png?v=bd0c36c7",
-      "sprite_static": "assets/icons/characters/quincy_morris_sprite.png?v=262efd18",
-      "sprite_gif": "assets/icons/characters/quincy_morris_sprite.gif?v=d9dcf76d",
+      "sprite_static": "assets/icons/characters/quincy_morris_sprite.png?v=9bfd5ad3",
+      "sprite_gif": "assets/icons/characters/quincy_morris_sprite.gif?v=7e7db856",
       "base_name": "Quincy Morris",
       "starting_weapons": [
         "Shuriken"
@@ -14488,8 +14488,8 @@ window.VS_DATA = {
     {
       "name": "Quincy Morris (Coat of Arms)",
       "icon": "assets/icons/characters/quincy_morris_coat_of_arms.png?v=39b86829",
-      "sprite_static": "assets/icons/characters/quincy_morris_sprite.png?v=262efd18",
-      "sprite_gif": "assets/icons/characters/quincy_morris_sprite.gif?v=d9dcf76d",
+      "sprite_static": "assets/icons/characters/quincy_morris_sprite.png?v=9bfd5ad3",
+      "sprite_gif": "assets/icons/characters/quincy_morris_sprite.gif?v=7e7db856",
       "base_name": "Quincy Morris",
       "starting_weapons": [
         "Coat of Arms"
@@ -14552,8 +14552,8 @@ window.VS_DATA = {
     {
       "name": "Maxim Kischine (Discus)",
       "icon": "assets/icons/characters/maxim_kischine_discus.png?v=ce165146",
-      "sprite_static": "assets/icons/characters/maxim_kischine_sprite.png?v=5d55c69f",
-      "sprite_gif": "assets/icons/characters/maxim_kischine_sprite.gif?v=82dfe977",
+      "sprite_static": "assets/icons/characters/maxim_kischine_sprite.png?v=a36c2f79",
+      "sprite_gif": "assets/icons/characters/maxim_kischine_sprite.gif?v=9c880022",
       "base_name": "Maxim Kischine",
       "starting_weapons": [
         "Discus"
@@ -14643,8 +14643,8 @@ window.VS_DATA = {
     {
       "name": "Maxim Kischine (Coat of Arms)",
       "icon": "assets/icons/characters/maxim_kischine_coat_of_arms.png?v=fd9aabd6",
-      "sprite_static": "assets/icons/characters/maxim_kischine_sprite.png?v=5d55c69f",
-      "sprite_gif": "assets/icons/characters/maxim_kischine_sprite.gif?v=82dfe977",
+      "sprite_static": "assets/icons/characters/maxim_kischine_sprite.png?v=a36c2f79",
+      "sprite_gif": "assets/icons/characters/maxim_kischine_sprite.gif?v=9c880022",
       "base_name": "Maxim Kischine",
       "starting_weapons": [
         "Coat of Arms"
@@ -14734,8 +14734,8 @@ window.VS_DATA = {
     {
       "name": "Henry (Silver Revolver)",
       "icon": "assets/icons/characters/henry_silver_revolver.png?v=04d1a9cd",
-      "sprite_static": "assets/icons/characters/henry_sprite.png?v=ab833473",
-      "sprite_gif": "assets/icons/characters/henry_sprite.gif?v=29d9fe11",
+      "sprite_static": "assets/icons/characters/henry_sprite.png?v=922484cf",
+      "sprite_gif": "assets/icons/characters/henry_sprite.gif?v=75e9ec46",
       "base_name": "Henry",
       "starting_weapons": [
         "Silver Revolver"
@@ -14827,8 +14827,8 @@ window.VS_DATA = {
     {
       "name": "Henry (Coat of Arms)",
       "icon": "assets/icons/characters/henry_coat_of_arms.png?v=54aec8b1",
-      "sprite_static": "assets/icons/characters/henry_sprite.png?v=ab833473",
-      "sprite_gif": "assets/icons/characters/henry_sprite.gif?v=29d9fe11",
+      "sprite_static": "assets/icons/characters/henry_sprite.png?v=922484cf",
+      "sprite_gif": "assets/icons/characters/henry_sprite.gif?v=75e9ec46",
       "base_name": "Henry",
       "starting_weapons": [
         "Coat of Arms"
@@ -14920,8 +14920,8 @@ window.VS_DATA = {
     {
       "name": "Vlad Tepes Dracula (Wine Glass)",
       "icon": "assets/icons/characters/vlad_tepes_dracula_wine_glass.png?v=9c76ba3c",
-      "sprite_static": "assets/icons/characters/vlad_tepes_dracula_sprite.png?v=854dfffc",
-      "sprite_gif": "assets/icons/characters/vlad_tepes_dracula_sprite.gif?v=3c986027",
+      "sprite_static": "assets/icons/characters/vlad_tepes_dracula_sprite.png?v=fe0cb952",
+      "sprite_gif": "assets/icons/characters/vlad_tepes_dracula_sprite.gif?v=1f895bda",
       "base_name": "Vlad Tepes Dracula",
       "starting_weapons": [
         "Wine Glass"
@@ -15056,8 +15056,8 @@ window.VS_DATA = {
     {
       "name": "Vlad Tepes Dracula (Ebony Diabologue)",
       "icon": "assets/icons/characters/vlad_tepes_dracula_ebony_diabologue.png?v=0abc79fc",
-      "sprite_static": "assets/icons/characters/vlad_tepes_dracula_sprite.png?v=854dfffc",
-      "sprite_gif": "assets/icons/characters/vlad_tepes_dracula_sprite.gif?v=3c986027",
+      "sprite_static": "assets/icons/characters/vlad_tepes_dracula_sprite.png?v=fe0cb952",
+      "sprite_gif": "assets/icons/characters/vlad_tepes_dracula_sprite.gif?v=1f895bda",
       "base_name": "Vlad Tepes Dracula",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -15192,8 +15192,8 @@ window.VS_DATA = {
     {
       "name": "Julia Laforeze (Gale Force)",
       "icon": "assets/icons/characters/julia_laforeze_gale_force.png?v=7f9f08f6",
-      "sprite_static": "assets/icons/characters/julia_laforeze_sprite.png?v=600dc39c",
-      "sprite_gif": "assets/icons/characters/julia_laforeze_sprite.gif?v=60027468",
+      "sprite_static": "assets/icons/characters/julia_laforeze_sprite.png?v=b37d4d61",
+      "sprite_gif": "assets/icons/characters/julia_laforeze_sprite.gif?v=aeb5ec1c",
       "base_name": "Julia Laforeze",
       "starting_weapons": [
         "Gale Force"
@@ -15256,8 +15256,8 @@ window.VS_DATA = {
     {
       "name": "Julia Laforeze (Belnades' Spellbook)",
       "icon": "assets/icons/characters/julia_laforeze_belnades_spellbook.png?v=4b42eeb3",
-      "sprite_static": "assets/icons/characters/julia_laforeze_sprite.png?v=600dc39c",
-      "sprite_gif": "assets/icons/characters/julia_laforeze_sprite.gif?v=60027468",
+      "sprite_static": "assets/icons/characters/julia_laforeze_sprite.png?v=b37d4d61",
+      "sprite_gif": "assets/icons/characters/julia_laforeze_sprite.gif?v=aeb5ec1c",
       "base_name": "Julia Laforeze",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -15320,8 +15320,8 @@ window.VS_DATA = {
     {
       "name": "Carrie Fernandez (Rock Riot)",
       "icon": "assets/icons/characters/carrie_fernandez_rock_riot.png?v=d2323944",
-      "sprite_static": "assets/icons/characters/carrie_fernandez_sprite.png?v=07707b5b",
-      "sprite_gif": "assets/icons/characters/carrie_fernandez_sprite.gif?v=960f1440",
+      "sprite_static": "assets/icons/characters/carrie_fernandez_sprite.png?v=bac2bf55",
+      "sprite_gif": "assets/icons/characters/carrie_fernandez_sprite.gif?v=f9d2691f",
       "base_name": "Carrie Fernandez",
       "starting_weapons": [
         "Rock Riot"
@@ -15386,8 +15386,8 @@ window.VS_DATA = {
     {
       "name": "Carrie Fernandez (Belnades' Spellbook)",
       "icon": "assets/icons/characters/carrie_fernandez_belnades_spellbook.png?v=db549e12",
-      "sprite_static": "assets/icons/characters/carrie_fernandez_sprite.png?v=07707b5b",
-      "sprite_gif": "assets/icons/characters/carrie_fernandez_sprite.gif?v=960f1440",
+      "sprite_static": "assets/icons/characters/carrie_fernandez_sprite.png?v=bac2bf55",
+      "sprite_gif": "assets/icons/characters/carrie_fernandez_sprite.gif?v=f9d2691f",
       "base_name": "Carrie Fernandez",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -15452,8 +15452,8 @@ window.VS_DATA = {
     {
       "name": "Rinaldo Gandolfi (Keremet Bubbles)",
       "icon": "assets/icons/characters/rinaldo_gandolfi_keremet_bubbles.png?v=b8903ead",
-      "sprite_static": "assets/icons/characters/rinaldo_gandolfi_sprite.png?v=64b36a19",
-      "sprite_gif": "assets/icons/characters/rinaldo_gandolfi_sprite.gif?v=e8d57186",
+      "sprite_static": "assets/icons/characters/rinaldo_gandolfi_sprite.png?v=c6adb766",
+      "sprite_gif": "assets/icons/characters/rinaldo_gandolfi_sprite.gif?v=1b6e8ca5",
       "base_name": "Rinaldo Gandolfi",
       "starting_weapons": [
         "Keremet Bubbles"
@@ -15516,8 +15516,8 @@ window.VS_DATA = {
     {
       "name": "Rinaldo Gandolfi (Belnades' Spellbook)",
       "icon": "assets/icons/characters/rinaldo_gandolfi_belnades_spellbook.png?v=a433c728",
-      "sprite_static": "assets/icons/characters/rinaldo_gandolfi_sprite.png?v=64b36a19",
-      "sprite_gif": "assets/icons/characters/rinaldo_gandolfi_sprite.gif?v=e8d57186",
+      "sprite_static": "assets/icons/characters/rinaldo_gandolfi_sprite.png?v=c6adb766",
+      "sprite_gif": "assets/icons/characters/rinaldo_gandolfi_sprite.gif?v=1b6e8ca5",
       "base_name": "Rinaldo Gandolfi",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -15580,8 +15580,8 @@ window.VS_DATA = {
     {
       "name": "Mina Hakuba (Refectio)",
       "icon": "assets/icons/characters/mina_hakuba_refectio.png?v=ca1e0aeb",
-      "sprite_static": "assets/icons/characters/mina_hakuba_sprite.png?v=9d25ad3b",
-      "sprite_gif": "assets/icons/characters/mina_hakuba_sprite.gif?v=581cd05d",
+      "sprite_static": "assets/icons/characters/mina_hakuba_sprite.png?v=3695685e",
+      "sprite_gif": "assets/icons/characters/mina_hakuba_sprite.gif?v=4577d96f",
       "base_name": "Mina Hakuba",
       "starting_weapons": [
         "Refectio"
@@ -15644,8 +15644,8 @@ window.VS_DATA = {
     {
       "name": "Mina Hakuba (Belnades' Spellbook)",
       "icon": "assets/icons/characters/mina_hakuba_belnades_spellbook.png?v=6b3bc558",
-      "sprite_static": "assets/icons/characters/mina_hakuba_sprite.png?v=9d25ad3b",
-      "sprite_gif": "assets/icons/characters/mina_hakuba_sprite.gif?v=581cd05d",
+      "sprite_static": "assets/icons/characters/mina_hakuba_sprite.png?v=3695685e",
+      "sprite_gif": "assets/icons/characters/mina_hakuba_sprite.gif?v=4577d96f",
       "base_name": "Mina Hakuba",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -15708,8 +15708,8 @@ window.VS_DATA = {
     {
       "name": "Elizabeth Bartley (Hex)",
       "icon": "assets/icons/characters/elizabeth_bartley_hex.png?v=e51b9e8f",
-      "sprite_static": "assets/icons/characters/elizabeth_bartley_sprite.png?v=730285bd",
-      "sprite_gif": "assets/icons/characters/elizabeth_bartley_sprite.gif?v=6b5cc40f",
+      "sprite_static": "assets/icons/characters/elizabeth_bartley_sprite.png?v=fc98633a",
+      "sprite_gif": "assets/icons/characters/elizabeth_bartley_sprite.gif?v=8ce29efe",
       "base_name": "Elizabeth Bartley",
       "starting_weapons": [
         "Hex"
@@ -15805,8 +15805,8 @@ window.VS_DATA = {
     {
       "name": "Elizabeth Bartley (Belnades' Spellbook)",
       "icon": "assets/icons/characters/elizabeth_bartley_belnades_spellbook.png?v=45953d78",
-      "sprite_static": "assets/icons/characters/elizabeth_bartley_sprite.png?v=730285bd",
-      "sprite_gif": "assets/icons/characters/elizabeth_bartley_sprite.gif?v=6b5cc40f",
+      "sprite_static": "assets/icons/characters/elizabeth_bartley_sprite.png?v=fc98633a",
+      "sprite_gif": "assets/icons/characters/elizabeth_bartley_sprite.gif?v=8ce29efe",
       "base_name": "Elizabeth Bartley",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -15902,8 +15902,8 @@ window.VS_DATA = {
     {
       "name": "Elizabeth Bartley (Ebony Diabologue)",
       "icon": "assets/icons/characters/elizabeth_bartley_ebony_diabologue.png?v=8edfb0ea",
-      "sprite_static": "assets/icons/characters/elizabeth_bartley_sprite.png?v=730285bd",
-      "sprite_gif": "assets/icons/characters/elizabeth_bartley_sprite.gif?v=6b5cc40f",
+      "sprite_static": "assets/icons/characters/elizabeth_bartley_sprite.png?v=fc98633a",
+      "sprite_gif": "assets/icons/characters/elizabeth_bartley_sprite.gif?v=8ce29efe",
       "base_name": "Elizabeth Bartley",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -15999,8 +15999,8 @@ window.VS_DATA = {
     {
       "name": "Reinhardt Schneider (Tyrfing)",
       "icon": "assets/icons/characters/reinhardt_schneider_tyrfing.png?v=48412e25",
-      "sprite_static": "assets/icons/characters/reinhardt_schneider_sprite.png?v=940dfde0",
-      "sprite_gif": "assets/icons/characters/reinhardt_schneider_sprite.gif?v=7d114bc4",
+      "sprite_static": "assets/icons/characters/reinhardt_schneider_sprite.png?v=dcb274d5",
+      "sprite_gif": "assets/icons/characters/reinhardt_schneider_sprite.gif?v=0ebb9a1e",
       "base_name": "Reinhardt Schneider",
       "starting_weapons": [
         "Tyrfing"
@@ -16061,8 +16061,8 @@ window.VS_DATA = {
     {
       "name": "Reinhardt Schneider (Morning Star)",
       "icon": "assets/icons/characters/reinhardt_schneider_morning_star.png?v=ab80f2b4",
-      "sprite_static": "assets/icons/characters/reinhardt_schneider_sprite.png?v=940dfde0",
-      "sprite_gif": "assets/icons/characters/reinhardt_schneider_sprite.gif?v=7d114bc4",
+      "sprite_static": "assets/icons/characters/reinhardt_schneider_sprite.png?v=dcb274d5",
+      "sprite_gif": "assets/icons/characters/reinhardt_schneider_sprite.gif?v=0ebb9a1e",
       "base_name": "Reinhardt Schneider",
       "starting_weapons": [
         "Morning Star"
@@ -16123,8 +16123,8 @@ window.VS_DATA = {
     {
       "name": "Reinhardt Schneider (Spectral Sword)",
       "icon": "assets/icons/characters/reinhardt_schneider_spectral_sword.png?v=75d1ce27",
-      "sprite_static": "assets/icons/characters/reinhardt_schneider_sprite.png?v=940dfde0",
-      "sprite_gif": "assets/icons/characters/reinhardt_schneider_sprite.gif?v=7d114bc4",
+      "sprite_static": "assets/icons/characters/reinhardt_schneider_sprite.png?v=dcb274d5",
+      "sprite_gif": "assets/icons/characters/reinhardt_schneider_sprite.gif?v=0ebb9a1e",
       "base_name": "Reinhardt Schneider",
       "starting_weapons": [
         "Spectral Sword"
@@ -16185,8 +16185,8 @@ window.VS_DATA = {
     {
       "name": "Reinhardt Schneider (Coat of Arms)",
       "icon": "assets/icons/characters/reinhardt_schneider_coat_of_arms.png?v=5d799ebb",
-      "sprite_static": "assets/icons/characters/reinhardt_schneider_sprite.png?v=940dfde0",
-      "sprite_gif": "assets/icons/characters/reinhardt_schneider_sprite.gif?v=7d114bc4",
+      "sprite_static": "assets/icons/characters/reinhardt_schneider_sprite.png?v=dcb274d5",
+      "sprite_gif": "assets/icons/characters/reinhardt_schneider_sprite.gif?v=0ebb9a1e",
       "base_name": "Reinhardt Schneider",
       "starting_weapons": [
         "Coat of Arms"
@@ -16247,8 +16247,8 @@ window.VS_DATA = {
     {
       "name": "Isaac (Trident)",
       "icon": "assets/icons/characters/isaac_trident.png?v=8efad8b8",
-      "sprite_static": "assets/icons/characters/isaac_sprite.png?v=60825e28",
-      "sprite_gif": "assets/icons/characters/isaac_sprite.gif?v=66fa22bc",
+      "sprite_static": "assets/icons/characters/isaac_sprite.png?v=b250eff3",
+      "sprite_gif": "assets/icons/characters/isaac_sprite.gif?v=c34788d4",
       "base_name": "Isaac",
       "starting_weapons": [
         "Trident"
@@ -16321,8 +16321,8 @@ window.VS_DATA = {
     {
       "name": "Isaac (Spectral Sword)",
       "icon": "assets/icons/characters/isaac_spectral_sword.png?v=e6ab722f",
-      "sprite_static": "assets/icons/characters/isaac_sprite.png?v=60825e28",
-      "sprite_gif": "assets/icons/characters/isaac_sprite.gif?v=66fa22bc",
+      "sprite_static": "assets/icons/characters/isaac_sprite.png?v=b250eff3",
+      "sprite_gif": "assets/icons/characters/isaac_sprite.gif?v=c34788d4",
       "base_name": "Isaac",
       "starting_weapons": [
         "Spectral Sword"
@@ -16395,8 +16395,8 @@ window.VS_DATA = {
     {
       "name": "Isaac (Ebony Diabologue)",
       "icon": "assets/icons/characters/isaac_ebony_diabologue.png?v=d0a83177",
-      "sprite_static": "assets/icons/characters/isaac_sprite.png?v=60825e28",
-      "sprite_gif": "assets/icons/characters/isaac_sprite.gif?v=66fa22bc",
+      "sprite_static": "assets/icons/characters/isaac_sprite.png?v=b250eff3",
+      "sprite_gif": "assets/icons/characters/isaac_sprite.gif?v=c34788d4",
       "base_name": "Isaac",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -16469,8 +16469,8 @@ window.VS_DATA = {
     {
       "name": "Sara Trantoul (Star Flail)",
       "icon": "assets/icons/characters/sara_trantoul_star_flail.png?v=408caa8d",
-      "sprite_static": "assets/icons/characters/sara_trantoul_sprite.png?v=dca373fe",
-      "sprite_gif": "assets/icons/characters/sara_trantoul_sprite.gif?v=e0fe362e",
+      "sprite_static": "assets/icons/characters/sara_trantoul_sprite.png?v=7ef08d52",
+      "sprite_gif": "assets/icons/characters/sara_trantoul_sprite.gif?v=711e9061",
       "base_name": "Sara Trantoul",
       "starting_weapons": [
         "Star Flail"
@@ -16538,8 +16538,8 @@ window.VS_DATA = {
     {
       "name": "Sara Trantoul (Belnades' Spellbook)",
       "icon": "assets/icons/characters/sara_trantoul_belnades_spellbook.png?v=a084ba4f",
-      "sprite_static": "assets/icons/characters/sara_trantoul_sprite.png?v=dca373fe",
-      "sprite_gif": "assets/icons/characters/sara_trantoul_sprite.gif?v=e0fe362e",
+      "sprite_static": "assets/icons/characters/sara_trantoul_sprite.png?v=7ef08d52",
+      "sprite_gif": "assets/icons/characters/sara_trantoul_sprite.gif?v=711e9061",
       "base_name": "Sara Trantoul",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -16607,8 +16607,8 @@ window.VS_DATA = {
     {
       "name": "Vincent Dorin (Iron Shield)",
       "icon": "assets/icons/characters/vincent_dorin_iron_shield.png?v=338115a4",
-      "sprite_static": "assets/icons/characters/vincent_dorin_sprite.png?v=5e8d0755",
-      "sprite_gif": "assets/icons/characters/vincent_dorin_sprite.gif?v=6b60ad70",
+      "sprite_static": "assets/icons/characters/vincent_dorin_sprite.png?v=be954f2b",
+      "sprite_gif": "assets/icons/characters/vincent_dorin_sprite.gif?v=82fcebb3",
       "base_name": "Vincent Dorin",
       "starting_weapons": [
         "Iron Shield"
@@ -16682,8 +16682,8 @@ window.VS_DATA = {
     {
       "name": "Vincent Dorin (Coat of Arms)",
       "icon": "assets/icons/characters/vincent_dorin_coat_of_arms.png?v=08ac5594",
-      "sprite_static": "assets/icons/characters/vincent_dorin_sprite.png?v=5e8d0755",
-      "sprite_gif": "assets/icons/characters/vincent_dorin_sprite.gif?v=6b60ad70",
+      "sprite_static": "assets/icons/characters/vincent_dorin_sprite.png?v=be954f2b",
+      "sprite_gif": "assets/icons/characters/vincent_dorin_sprite.gif?v=82fcebb3",
       "base_name": "Vincent Dorin",
       "starting_weapons": [
         "Coat of Arms"
@@ -16757,8 +16757,8 @@ window.VS_DATA = {
     {
       "name": "Albus (Optical Shot)",
       "icon": "assets/icons/characters/albus_optical_shot.png?v=a0e2c153",
-      "sprite_static": "assets/icons/characters/albus_sprite.png?v=6a152a15",
-      "sprite_gif": "assets/icons/characters/albus_sprite.gif?v=936d4650",
+      "sprite_static": "assets/icons/characters/albus_sprite.png?v=cc8e96d1",
+      "sprite_gif": "assets/icons/characters/albus_sprite.gif?v=f4d7e0ba",
       "base_name": "Albus",
       "starting_weapons": [
         "Optical Shot"
@@ -16850,8 +16850,8 @@ window.VS_DATA = {
     {
       "name": "Albus (Ebony Diabologue)",
       "icon": "assets/icons/characters/albus_ebony_diabologue.png?v=eb31d345",
-      "sprite_static": "assets/icons/characters/albus_sprite.png?v=6a152a15",
-      "sprite_gif": "assets/icons/characters/albus_sprite.gif?v=936d4650",
+      "sprite_static": "assets/icons/characters/albus_sprite.png?v=cc8e96d1",
+      "sprite_gif": "assets/icons/characters/albus_sprite.gif?v=f4d7e0ba",
       "base_name": "Albus",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -16943,8 +16943,8 @@ window.VS_DATA = {
     {
       "name": "Lisa Tepes (Luminatio)",
       "icon": "assets/icons/characters/lisa_tepes_luminatio.png?v=bcf6b7ed",
-      "sprite_static": "assets/icons/characters/lisa_tepes_sprite.png?v=6ef49301",
-      "sprite_gif": "assets/icons/characters/lisa_tepes_sprite.gif?v=ed736236",
+      "sprite_static": "assets/icons/characters/lisa_tepes_sprite.png?v=62387eee",
+      "sprite_gif": "assets/icons/characters/lisa_tepes_sprite.gif?v=d99b36f5",
       "base_name": "Lisa Tepes",
       "starting_weapons": [
         "Luminatio"
@@ -17010,8 +17010,8 @@ window.VS_DATA = {
     {
       "name": "Lisa Tepes (Belnades' Spellbook)",
       "icon": "assets/icons/characters/lisa_tepes_belnades_spellbook.png?v=19699335",
-      "sprite_static": "assets/icons/characters/lisa_tepes_sprite.png?v=6ef49301",
-      "sprite_gif": "assets/icons/characters/lisa_tepes_sprite.gif?v=ed736236",
+      "sprite_static": "assets/icons/characters/lisa_tepes_sprite.png?v=62387eee",
+      "sprite_gif": "assets/icons/characters/lisa_tepes_sprite.gif?v=d99b36f5",
       "base_name": "Lisa Tepes",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -17077,8 +17077,8 @@ window.VS_DATA = {
     {
       "name": "Shaft (Umbra)",
       "icon": "assets/icons/characters/shaft_umbra.png?v=408ec803",
-      "sprite_static": "assets/icons/characters/shaft_sprite.png?v=6117f7d8",
-      "sprite_gif": "assets/icons/characters/shaft_sprite.gif?v=d38d1e72",
+      "sprite_static": "assets/icons/characters/shaft_sprite.png?v=a73f3abf",
+      "sprite_gif": "assets/icons/characters/shaft_sprite.gif?v=53cf6f93",
       "base_name": "Shaft",
       "starting_weapons": [
         "Umbra"
@@ -17193,8 +17193,8 @@ window.VS_DATA = {
     {
       "name": "Shaft (Ebony Diabologue)",
       "icon": "assets/icons/characters/shaft_ebony_diabologue.png?v=0dbe8bf8",
-      "sprite_static": "assets/icons/characters/shaft_sprite.png?v=6117f7d8",
-      "sprite_gif": "assets/icons/characters/shaft_sprite.gif?v=d38d1e72",
+      "sprite_static": "assets/icons/characters/shaft_sprite.png?v=a73f3abf",
+      "sprite_gif": "assets/icons/characters/shaft_sprite.gif?v=53cf6f93",
       "base_name": "Shaft",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -17309,8 +17309,8 @@ window.VS_DATA = {
     {
       "name": "Saint Germain (Globus)",
       "icon": "assets/icons/characters/saint_germain_globus.png?v=9063af68",
-      "sprite_static": "assets/icons/characters/saint_germain_sprite.png?v=b332cd50",
-      "sprite_gif": "assets/icons/characters/saint_germain_sprite.gif?v=ac6a4dd4",
+      "sprite_static": "assets/icons/characters/saint_germain_sprite.png?v=b8abfe9a",
+      "sprite_gif": "assets/icons/characters/saint_germain_sprite.gif?v=c43f1493",
       "base_name": "Saint Germain",
       "starting_weapons": [
         "Globus"
@@ -17378,8 +17378,8 @@ window.VS_DATA = {
     {
       "name": "Saint Germain (Spectral Sword)",
       "icon": "assets/icons/characters/saint_germain_spectral_sword.png?v=0ad2af14",
-      "sprite_static": "assets/icons/characters/saint_germain_sprite.png?v=b332cd50",
-      "sprite_gif": "assets/icons/characters/saint_germain_sprite.gif?v=ac6a4dd4",
+      "sprite_static": "assets/icons/characters/saint_germain_sprite.png?v=b8abfe9a",
+      "sprite_gif": "assets/icons/characters/saint_germain_sprite.gif?v=c43f1493",
       "base_name": "Saint Germain",
       "starting_weapons": [
         "Spectral Sword"
@@ -17447,8 +17447,8 @@ window.VS_DATA = {
     {
       "name": "Saint Germain (Ebony Diabologue)",
       "icon": "assets/icons/characters/saint_germain_ebony_diabologue.png?v=781d679c",
-      "sprite_static": "assets/icons/characters/saint_germain_sprite.png?v=b332cd50",
-      "sprite_gif": "assets/icons/characters/saint_germain_sprite.gif?v=ac6a4dd4",
+      "sprite_static": "assets/icons/characters/saint_germain_sprite.png?v=b8abfe9a",
+      "sprite_gif": "assets/icons/characters/saint_germain_sprite.gif?v=c43f1493",
       "base_name": "Saint Germain",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -17516,8 +17516,8 @@ window.VS_DATA = {
     {
       "name": "Nathan Graves (Sonic Dash)",
       "icon": "assets/icons/characters/nathan_graves_sonic_dash.png?v=919a4ba3",
-      "sprite_static": "assets/icons/characters/nathan_graves_sprite.png?v=46371b36",
-      "sprite_gif": "assets/icons/characters/nathan_graves_sprite.gif?v=b46afc19",
+      "sprite_static": "assets/icons/characters/nathan_graves_sprite.png?v=33d31a46",
+      "sprite_gif": "assets/icons/characters/nathan_graves_sprite.gif?v=92bb9f09",
       "base_name": "Nathan Graves",
       "starting_weapons": [
         "Sonic Dash"
@@ -17599,8 +17599,8 @@ window.VS_DATA = {
     {
       "name": "Nathan Graves (Morning Star)",
       "icon": "assets/icons/characters/nathan_graves_morning_star.png?v=44c14bc5",
-      "sprite_static": "assets/icons/characters/nathan_graves_sprite.png?v=46371b36",
-      "sprite_gif": "assets/icons/characters/nathan_graves_sprite.gif?v=b46afc19",
+      "sprite_static": "assets/icons/characters/nathan_graves_sprite.png?v=33d31a46",
+      "sprite_gif": "assets/icons/characters/nathan_graves_sprite.gif?v=92bb9f09",
       "base_name": "Nathan Graves",
       "starting_weapons": [
         "Morning Star"
@@ -17682,8 +17682,8 @@ window.VS_DATA = {
     {
       "name": "Nathan Graves (Belnades' Spellbook)",
       "icon": "assets/icons/characters/nathan_graves_belnades_spellbook.png?v=74dcb37e",
-      "sprite_static": "assets/icons/characters/nathan_graves_sprite.png?v=46371b36",
-      "sprite_gif": "assets/icons/characters/nathan_graves_sprite.gif?v=b46afc19",
+      "sprite_static": "assets/icons/characters/nathan_graves_sprite.png?v=33d31a46",
+      "sprite_gif": "assets/icons/characters/nathan_graves_sprite.gif?v=92bb9f09",
       "base_name": "Nathan Graves",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -17765,8 +17765,8 @@ window.VS_DATA = {
     {
       "name": "Cornell (Dextro Custos)",
       "icon": "assets/icons/characters/cornell_dextro_custos.png?v=3603c708",
-      "sprite_static": "assets/icons/characters/cornell_sprite.png?v=d3028d7b",
-      "sprite_gif": "assets/icons/characters/cornell_sprite.gif?v=eddfb459",
+      "sprite_static": "assets/icons/characters/cornell_sprite.png?v=a9e48697",
+      "sprite_gif": "assets/icons/characters/cornell_sprite.gif?v=f9187aaa",
       "base_name": "Cornell",
       "starting_weapons": [
         "Dextro Custos"
@@ -17878,8 +17878,8 @@ window.VS_DATA = {
     {
       "name": "Cornell (Sinestro Custos)",
       "icon": "assets/icons/characters/cornell_sinestro_custos.png?v=62203b5b",
-      "sprite_static": "assets/icons/characters/cornell_sprite.png?v=d3028d7b",
-      "sprite_gif": "assets/icons/characters/cornell_sprite.gif?v=eddfb459",
+      "sprite_static": "assets/icons/characters/cornell_sprite.png?v=a9e48697",
+      "sprite_gif": "assets/icons/characters/cornell_sprite.gif?v=f9187aaa",
       "base_name": "Cornell",
       "starting_weapons": [
         "Sinestro Custos"
@@ -17991,8 +17991,8 @@ window.VS_DATA = {
     {
       "name": "Cornell (Ebony Diabologue)",
       "icon": "assets/icons/characters/cornell_ebony_diabologue.png?v=1b2ab712",
-      "sprite_static": "assets/icons/characters/cornell_sprite.png?v=d3028d7b",
-      "sprite_gif": "assets/icons/characters/cornell_sprite.gif?v=eddfb459",
+      "sprite_static": "assets/icons/characters/cornell_sprite.png?v=a9e48697",
+      "sprite_gif": "assets/icons/characters/cornell_sprite.gif?v=f9187aaa",
       "base_name": "Cornell",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -18104,8 +18104,8 @@ window.VS_DATA = {
     {
       "name": "Barlowe (Dominus Anger)",
       "icon": "assets/icons/characters/barlowe_dominus_anger.png?v=3517132c",
-      "sprite_static": "assets/icons/characters/barlowe_sprite.png?v=b8da6599",
-      "sprite_gif": "assets/icons/characters/barlowe_sprite.gif?v=20c5ae4c",
+      "sprite_static": "assets/icons/characters/barlowe_sprite.png?v=2dde7ca6",
+      "sprite_gif": "assets/icons/characters/barlowe_sprite.gif?v=60b672f4",
       "base_name": "Barlowe",
       "starting_weapons": [
         "Dominus Anger"
@@ -18199,8 +18199,8 @@ window.VS_DATA = {
     {
       "name": "Barlowe (Dominus Hatred)",
       "icon": "assets/icons/characters/barlowe_dominus_hatred.png?v=2810d351",
-      "sprite_static": "assets/icons/characters/barlowe_sprite.png?v=b8da6599",
-      "sprite_gif": "assets/icons/characters/barlowe_sprite.gif?v=20c5ae4c",
+      "sprite_static": "assets/icons/characters/barlowe_sprite.png?v=2dde7ca6",
+      "sprite_gif": "assets/icons/characters/barlowe_sprite.gif?v=60b672f4",
       "base_name": "Barlowe",
       "starting_weapons": [
         "Dominus Hatred"
@@ -18294,8 +18294,8 @@ window.VS_DATA = {
     {
       "name": "Barlowe (Ebony Diabologue)",
       "icon": "assets/icons/characters/barlowe_ebony_diabologue.png?v=e9c82e1c",
-      "sprite_static": "assets/icons/characters/barlowe_sprite.png?v=b8da6599",
-      "sprite_gif": "assets/icons/characters/barlowe_sprite.gif?v=20c5ae4c",
+      "sprite_static": "assets/icons/characters/barlowe_sprite.png?v=2dde7ca6",
+      "sprite_gif": "assets/icons/characters/barlowe_sprite.gif?v=60b672f4",
       "base_name": "Barlowe",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -18389,8 +18389,8 @@ window.VS_DATA = {
     {
       "name": "Barlowe (Belnades' Spellbook)",
       "icon": "assets/icons/characters/barlowe_belnades_spellbook.png?v=f85d5b64",
-      "sprite_static": "assets/icons/characters/barlowe_sprite.png?v=b8da6599",
-      "sprite_gif": "assets/icons/characters/barlowe_sprite.gif?v=20c5ae4c",
+      "sprite_static": "assets/icons/characters/barlowe_sprite.png?v=2dde7ca6",
+      "sprite_gif": "assets/icons/characters/barlowe_sprite.gif?v=60b672f4",
       "base_name": "Barlowe",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -18484,8 +18484,8 @@ window.VS_DATA = {
     {
       "name": "Young Maria Renard",
       "icon": "assets/icons/characters/young_maria_renard.png?v=796c44a4",
-      "sprite_static": "assets/icons/characters/young_maria_renard_sprite.png?v=3c521774",
-      "sprite_gif": "assets/icons/characters/young_maria_renard_sprite.gif?v=d2ef63de",
+      "sprite_static": "assets/icons/characters/young_maria_renard_sprite.png?v=16c9af08",
+      "sprite_gif": "assets/icons/characters/young_maria_renard_sprite.gif?v=9e07f31b",
       "base_name": "Young Maria Renard",
       "starting_weapons": [
         "Familiar Forge"
@@ -18578,8 +18578,8 @@ window.VS_DATA = {
     {
       "name": "Familiar (Faerie)",
       "icon": "assets/icons/characters/familiar_faerie.png?v=a874157d",
-      "sprite_static": "assets/icons/characters/familiar_faerie_sprite.png?v=823c2dae",
-      "sprite_gif": "assets/icons/characters/familiar_faerie_sprite.gif?v=1fb3a41c",
+      "sprite_static": "assets/icons/characters/familiar_faerie_sprite.png?v=a8a422f0",
+      "sprite_gif": "assets/icons/characters/familiar_faerie_sprite.gif?v=47c66c65",
       "base_name": "Familiar",
       "starting_weapons": [
         "Refectio"
@@ -18645,8 +18645,8 @@ window.VS_DATA = {
     {
       "name": "Familiar (Sacred Cardinal)",
       "icon": "assets/icons/characters/familiar_sacred_cardinal.png?v=8ce7e6c0",
-      "sprite_static": "assets/icons/characters/familiar_sacred_cardinal_sprite.png?v=fa49cd14",
-      "sprite_gif": "assets/icons/characters/familiar_sacred_cardinal_sprite.gif",
+      "sprite_static": "assets/icons/characters/familiar_sacred_cardinal_sprite.png?v=f42d0f7e",
+      "sprite_gif": "assets/icons/characters/familiar_sacred_cardinal_sprite.gif?v=68461d12",
       "base_name": "Familiar",
       "starting_weapons": [
         "Raging Fire"
@@ -18712,8 +18712,8 @@ window.VS_DATA = {
     {
       "name": "Familiar (Sacred Dragon)",
       "icon": "assets/icons/characters/familiar_sacred_dragon.png?v=5a802be4",
-      "sprite_static": "assets/icons/characters/familiar_sacred_dragon_sprite.png?v=f4425f03",
-      "sprite_gif": "assets/icons/characters/familiar_sacred_dragon_sprite.gif",
+      "sprite_static": "assets/icons/characters/familiar_sacred_dragon_sprite.png?v=00f62dea",
+      "sprite_gif": "assets/icons/characters/familiar_sacred_dragon_sprite.gif?v=68ba4eb0",
       "base_name": "Familiar",
       "starting_weapons": [
         "Fulgur"
@@ -18779,8 +18779,8 @@ window.VS_DATA = {
     {
       "name": "Familiar (Sacred Tiger)",
       "icon": "assets/icons/characters/familiar_sacred_tiger.png?v=b935d9dc",
-      "sprite_static": "assets/icons/characters/familiar_sacred_tiger_sprite.png?v=26692ba9",
-      "sprite_gif": "assets/icons/characters/familiar_sacred_tiger_sprite.gif",
+      "sprite_static": "assets/icons/characters/familiar_sacred_tiger_sprite.png?v=b4495e76",
+      "sprite_gif": "assets/icons/characters/familiar_sacred_tiger_sprite.gif?v=ac705b26",
       "base_name": "Familiar",
       "starting_weapons": [
         "Ice Fang"
@@ -18846,8 +18846,8 @@ window.VS_DATA = {
     {
       "name": "Familiar (Sacred Turtle)",
       "icon": "assets/icons/characters/familiar_sacred_turtle.png?v=5d59c0e8",
-      "sprite_static": "assets/icons/characters/familiar_sacred_turtle_sprite.png?v=0e704aa0",
-      "sprite_gif": "assets/icons/characters/familiar_sacred_turtle_sprite.gif",
+      "sprite_static": "assets/icons/characters/familiar_sacred_turtle_sprite.png?v=bf270c26",
+      "sprite_gif": "assets/icons/characters/familiar_sacred_turtle_sprite.gif?v=5d597b84",
       "base_name": "Familiar",
       "starting_weapons": [
         "Rock Riot"
@@ -18913,8 +18913,8 @@ window.VS_DATA = {
     {
       "name": "Innocent Devil (Ukoback)",
       "icon": "assets/icons/characters/innocent_devil_ukoback.png?v=9855e5ab",
-      "sprite_static": "assets/icons/characters/innocent_devil_ukoback_sprite.png?v=971efe54",
-      "sprite_gif": "assets/icons/characters/innocent_devil_ukoback_sprite.gif?v=c3f4d1bd",
+      "sprite_static": "assets/icons/characters/innocent_devil_ukoback_sprite.png?v=3d28c1dc",
+      "sprite_gif": "assets/icons/characters/innocent_devil_ukoback_sprite.gif?v=c52d3efe",
       "base_name": "Innocent",
       "starting_weapons": [
         "Svarog Statue"
@@ -18980,8 +18980,8 @@ window.VS_DATA = {
     {
       "name": "Innocent Devil (Imp)",
       "icon": "assets/icons/characters/innocent_devil_imp.png?v=c01e079e",
-      "sprite_static": "assets/icons/characters/innocent_devil_imp_sprite.png?v=345a4b1b",
-      "sprite_gif": "assets/icons/characters/innocent_devil_imp_sprite.gif",
+      "sprite_static": "assets/icons/characters/innocent_devil_imp_sprite.png?v=e4137301",
+      "sprite_gif": "assets/icons/characters/innocent_devil_imp_sprite.gif?v=f9308e1d",
       "base_name": "Innocent",
       "starting_weapons": [
         "Trident"
@@ -19047,8 +19047,8 @@ window.VS_DATA = {
     {
       "name": "Innocent Devil (Alleged Ghost)",
       "icon": "assets/icons/characters/innocent_devil_alleged_ghost.png?v=4a2271b8",
-      "sprite_static": "assets/icons/characters/innocent_devil_alleged_ghost_sprite.png?v=fe53f55c",
-      "sprite_gif": "assets/icons/characters/innocent_devil_alleged_ghost_sprite.gif",
+      "sprite_static": "assets/icons/characters/innocent_devil_alleged_ghost_sprite.png?v=8b2cf33b",
+      "sprite_gif": "assets/icons/characters/innocent_devil_alleged_ghost_sprite.gif?v=39379e5c",
       "base_name": "Innocent",
       "starting_weapons": [
         "Summon Spirit"
@@ -19114,8 +19114,8 @@ window.VS_DATA = {
     {
       "name": "Innocent Devil (Bitterfly)",
       "icon": "assets/icons/characters/innocent_devil_bitterfly.png?v=ec726a95",
-      "sprite_static": "assets/icons/characters/innocent_devil_bitterfly_sprite.png?v=01895812",
-      "sprite_gif": "assets/icons/characters/innocent_devil_bitterfly_sprite.gif",
+      "sprite_static": "assets/icons/characters/innocent_devil_bitterfly_sprite.png?v=3014d82f",
+      "sprite_gif": "assets/icons/characters/innocent_devil_bitterfly_sprite.gif?v=0d09d11b",
       "base_name": "Innocent",
       "starting_weapons": [
         "Garlic"
@@ -19181,8 +19181,8 @@ window.VS_DATA = {
     {
       "name": "Innocent Devil (Wood Rod)",
       "icon": "assets/icons/characters/innocent_devil_wood_rod.png?v=19d11a10",
-      "sprite_static": "assets/icons/characters/innocent_devil_wood_rod_sprite.png?v=98bafd22",
-      "sprite_gif": "assets/icons/characters/innocent_devil_wood_rod_sprite.gif",
+      "sprite_static": "assets/icons/characters/innocent_devil_wood_rod_sprite.png?v=1704cd1a",
+      "sprite_gif": "assets/icons/characters/innocent_devil_wood_rod_sprite.gif?v=74fea4f7",
       "base_name": "Innocent",
       "starting_weapons": [
         "Fire Wand",
@@ -19250,8 +19250,8 @@ window.VS_DATA = {
     {
       "name": "Innocent Devil (Pumpkin)",
       "icon": "assets/icons/characters/innocent_devil_pumpkin.png?v=26a1735f",
-      "sprite_static": "assets/icons/characters/innocent_devil_pumpkin_sprite.png?v=2a28d83d",
-      "sprite_gif": "assets/icons/characters/innocent_devil_pumpkin_sprite.gif",
+      "sprite_static": "assets/icons/characters/innocent_devil_pumpkin_sprite.png?v=a9f2da78",
+      "sprite_gif": "assets/icons/characters/innocent_devil_pumpkin_sprite.gif?v=7f7ce064",
       "base_name": "Innocent",
       "starting_weapons": [
         "Curved Knife",
@@ -19318,8 +19318,8 @@ window.VS_DATA = {
     {
       "name": "Blue Crescent Moon Cornell (Trinum Custodem)",
       "icon": "assets/icons/characters/blue_crescent_moon_cornell_trinum.png?v=071c0064",
-      "sprite_static": "assets/icons/characters/blue_crescent_moon_cornell_sprite.png?v=a67907a7",
-      "sprite_gif": "assets/icons/characters/blue_crescent_moon_cornell_sprite.gif?v=c453fbf9",
+      "sprite_static": "assets/icons/characters/blue_crescent_moon_cornell_sprite.png?v=29a3b6c3",
+      "sprite_gif": "assets/icons/characters/blue_crescent_moon_cornell_sprite.gif?v=9de657d2",
       "base_name": "Blue Crescent Moon Cornell",
       "starting_weapons": [
         "Trinum Custodem"
@@ -19391,8 +19391,8 @@ window.VS_DATA = {
     {
       "name": "Blue Crescent Moon Cornell (Ebony Diabologue)",
       "icon": "assets/icons/characters/blue_crescent_moon_cornell_ebony.png?v=e8b5f3bc",
-      "sprite_static": "assets/icons/characters/blue_crescent_moon_cornell_sprite.png?v=a67907a7",
-      "sprite_gif": "assets/icons/characters/blue_crescent_moon_cornell_sprite.gif?v=c453fbf9",
+      "sprite_static": "assets/icons/characters/blue_crescent_moon_cornell_sprite.png?v=29a3b6c3",
+      "sprite_gif": "assets/icons/characters/blue_crescent_moon_cornell_sprite.gif?v=9de657d2",
       "base_name": "Blue Crescent Moon Cornell",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -19464,8 +19464,8 @@ window.VS_DATA = {
     {
       "name": "Ferryman",
       "icon": "assets/icons/characters/ferryman.png?v=de90628f",
-      "sprite_static": "assets/icons/characters/ferryman_sprite.png?v=7949d942",
-      "sprite_gif": "assets/icons/characters/ferryman_sprite.gif?v=a2b535ab",
+      "sprite_static": "assets/icons/characters/ferryman_sprite.png?v=f7851e81",
+      "sprite_gif": "assets/icons/characters/ferryman_sprite.gif?v=4c380e35",
       "base_name": "Ferryman",
       "starting_weapons": [
         "Acquazzone"
@@ -19510,8 +19510,8 @@ window.VS_DATA = {
     {
       "name": "Master Librarian",
       "icon": "assets/icons/characters/master_librarian.png?v=193c771a",
-      "sprite_static": "assets/icons/characters/master_librarian_sprite.png?v=419e1c20",
-      "sprite_gif": "assets/icons/characters/master_librarian_sprite.gif?v=71adc2ff",
+      "sprite_static": "assets/icons/characters/master_librarian_sprite.png?v=3ebf2513",
+      "sprite_gif": "assets/icons/characters/master_librarian_sprite.gif?v=5960b72a",
       "base_name": "Master Librarian",
       "starting_weapons": [
         "Rapidus Fio",
@@ -19577,8 +19577,8 @@ window.VS_DATA = {
     {
       "name": "Hammer",
       "icon": "assets/icons/characters/hammer.png?v=15958eb6",
-      "sprite_static": "assets/icons/characters/hammer_sprite.png?v=2628c2be",
-      "sprite_gif": "assets/icons/characters/hammer_sprite.gif?v=e92d6ecf",
+      "sprite_static": "assets/icons/characters/hammer_sprite.png?v=2b414506",
+      "sprite_gif": "assets/icons/characters/hammer_sprite.gif?v=c03214d4",
       "base_name": "Hammer",
       "starting_weapons": [
         "The RPG"
@@ -19652,8 +19652,8 @@ window.VS_DATA = {
     {
       "name": "Wind",
       "icon": "assets/icons/characters/wind.png?v=3f905fe2",
-      "sprite_static": "assets/icons/characters/wind_sprite.png?v=224d5d51",
-      "sprite_gif": "assets/icons/characters/wind_sprite.gif?v=85d02863",
+      "sprite_static": "assets/icons/characters/wind_sprite.png?v=0c93ea79",
+      "sprite_gif": "assets/icons/characters/wind_sprite.gif?v=9cbf75b9",
       "base_name": "Wind",
       "starting_weapons": [
         "Aura Blast"
@@ -19716,8 +19716,8 @@ window.VS_DATA = {
     {
       "name": "Hugh Baldwin",
       "icon": "assets/icons/characters/hugh_baldwin.png?v=bf4df0db",
-      "sprite_static": "assets/icons/characters/hugh_baldwin_sprite.png?v=aa5ff741",
-      "sprite_gif": "assets/icons/characters/hugh_baldwin_sprite.gif?v=7939afc1",
+      "sprite_static": "assets/icons/characters/hugh_baldwin_sprite.png?v=50f191e5",
+      "sprite_gif": "assets/icons/characters/hugh_baldwin_sprite.gif?v=dfbad07b",
       "base_name": "Hugh Baldwin",
       "starting_weapons": [
         "Valmanway"
@@ -19780,8 +19780,8 @@ window.VS_DATA = {
     {
       "name": "Morris Baldwin (Kaiser Knuckle)",
       "icon": "assets/icons/characters/morris_baldwin_kaiser_knuckle.png?v=3b8da0f6",
-      "sprite_static": "assets/icons/characters/morris_baldwin_sprite.png?v=f50a3322",
-      "sprite_gif": "assets/icons/characters/morris_baldwin_sprite.gif?v=05d540ce",
+      "sprite_static": "assets/icons/characters/morris_baldwin_sprite.png?v=da88545e",
+      "sprite_gif": "assets/icons/characters/morris_baldwin_sprite.gif?v=52a9cb41",
       "base_name": "Morris Baldwin",
       "starting_weapons": [
         "Kaiser Knuckle"
@@ -19848,8 +19848,8 @@ window.VS_DATA = {
     {
       "name": "Morris Baldwin (Coat of Arms)",
       "icon": "assets/icons/characters/morris_baldwin_coat_of_arms.png?v=159ad533",
-      "sprite_static": "assets/icons/characters/morris_baldwin_sprite.png?v=f50a3322",
-      "sprite_gif": "assets/icons/characters/morris_baldwin_sprite.gif?v=05d540ce",
+      "sprite_static": "assets/icons/characters/morris_baldwin_sprite.png?v=da88545e",
+      "sprite_gif": "assets/icons/characters/morris_baldwin_sprite.gif?v=52a9cb41",
       "base_name": "Morris Baldwin",
       "starting_weapons": [
         "Coat of Arms"
@@ -19916,8 +19916,8 @@ window.VS_DATA = {
     {
       "name": "Annette (Endo Gears)",
       "icon": "assets/icons/characters/annette_endo_gears.png?v=cf6d36b2",
-      "sprite_static": "assets/icons/characters/annette_sprite.png?v=7eb8538a",
-      "sprite_gif": "assets/icons/characters/annette_sprite.gif?v=8e792029",
+      "sprite_static": "assets/icons/characters/annette_sprite.png?v=e2754dee",
+      "sprite_gif": "assets/icons/characters/annette_sprite.gif?v=4fd34b48",
       "base_name": "Annette",
       "starting_weapons": [
         "Endo Gears"
@@ -20002,8 +20002,8 @@ window.VS_DATA = {
     {
       "name": "Annette (Peri Pendulum)",
       "icon": "assets/icons/characters/annette_peri_pendulum.png?v=8246aced",
-      "sprite_static": "assets/icons/characters/annette_sprite.png?v=7eb8538a",
-      "sprite_gif": "assets/icons/characters/annette_sprite.gif?v=8e792029",
+      "sprite_static": "assets/icons/characters/annette_sprite.png?v=e2754dee",
+      "sprite_gif": "assets/icons/characters/annette_sprite.gif?v=4fd34b48",
       "base_name": "Annette",
       "starting_weapons": [
         "Peri Pendulum"
@@ -20088,8 +20088,8 @@ window.VS_DATA = {
     {
       "name": "Annette (Myo Lift)",
       "icon": "assets/icons/characters/annette_myo_lift.png?v=ef156a5b",
-      "sprite_static": "assets/icons/characters/annette_sprite.png?v=7eb8538a",
-      "sprite_gif": "assets/icons/characters/annette_sprite.gif?v=8e792029",
+      "sprite_static": "assets/icons/characters/annette_sprite.png?v=e2754dee",
+      "sprite_gif": "assets/icons/characters/annette_sprite.gif?v=4fd34b48",
       "base_name": "Annette",
       "starting_weapons": [
         "Myo Lift"
@@ -20174,8 +20174,8 @@ window.VS_DATA = {
     {
       "name": "Annette (Epi Head)",
       "icon": "assets/icons/characters/annette_epi_head.png?v=b12ad5c7",
-      "sprite_static": "assets/icons/characters/annette_sprite.png?v=7eb8538a",
-      "sprite_gif": "assets/icons/characters/annette_sprite.gif?v=8e792029",
+      "sprite_static": "assets/icons/characters/annette_sprite.png?v=e2754dee",
+      "sprite_gif": "assets/icons/characters/annette_sprite.gif?v=4fd34b48",
       "base_name": "Annette",
       "starting_weapons": [
         "Epi Head"
@@ -20260,8 +20260,8 @@ window.VS_DATA = {
     {
       "name": "Tera",
       "icon": "assets/icons/characters/tera.png?v=59f1d4e8",
-      "sprite_static": "assets/icons/characters/tera_sprite.png?v=a2e92bdd",
-      "sprite_gif": "assets/icons/characters/tera_sprite.gif?v=41f49842",
+      "sprite_static": "assets/icons/characters/tera_sprite.png?v=7791f6b5",
+      "sprite_gif": "assets/icons/characters/tera_sprite.gif?v=fb69a95e",
       "base_name": "Tera",
       "starting_weapons": [
         "Grand Cross"
@@ -20341,8 +20341,8 @@ window.VS_DATA = {
     {
       "name": "Jonathan & Charlotte (Javelin)",
       "icon": "assets/icons/characters/jonathan_&_charlotte_javelin.png?v=82c3fb73",
-      "sprite_static": "assets/icons/characters/jonathan_&_charlotte_sprite.png?v=0e145cb7",
-      "sprite_gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif",
+      "sprite_static": "assets/icons/characters/jonathan_&_charlotte_sprite.png?v=0ded41f0",
+      "sprite_gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif?v=1e33beef",
       "base_name": "Jonathan & Charlotte",
       "starting_weapons": [
         "Javelin",
@@ -20408,8 +20408,8 @@ window.VS_DATA = {
     {
       "name": "Jonathan & Charlotte (Morning Star)",
       "icon": "assets/icons/characters/jonathan_&_charlotte_morning_star.png?v=2f38f524",
-      "sprite_static": "assets/icons/characters/jonathan_&_charlotte_sprite.png?v=0e145cb7",
-      "sprite_gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif",
+      "sprite_static": "assets/icons/characters/jonathan_&_charlotte_sprite.png?v=0ded41f0",
+      "sprite_gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif?v=1e33beef",
       "base_name": "Jonathan & Charlotte",
       "starting_weapons": [
         "Morning Star",
@@ -20475,8 +20475,8 @@ window.VS_DATA = {
     {
       "name": "Jonathan & Charlotte (Coat of Arms)",
       "icon": "assets/icons/characters/jonathan_&_charlotte_coat_of.png?v=3de6d39f",
-      "sprite_static": "assets/icons/characters/jonathan_&_charlotte_sprite.png?v=0e145cb7",
-      "sprite_gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif",
+      "sprite_static": "assets/icons/characters/jonathan_&_charlotte_sprite.png?v=0ded41f0",
+      "sprite_gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif?v=1e33beef",
       "base_name": "Jonathan & Charlotte",
       "starting_weapons": [
         "Coat of Arms",
@@ -20542,8 +20542,8 @@ window.VS_DATA = {
     {
       "name": "Jonathan & Charlotte (Spectral Sword)",
       "icon": "assets/icons/characters/jonathan_&_charlotte_spectral_sword.png?v=809288a1",
-      "sprite_static": "assets/icons/characters/jonathan_&_charlotte_sprite.png?v=0e145cb7",
-      "sprite_gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif",
+      "sprite_static": "assets/icons/characters/jonathan_&_charlotte_sprite.png?v=0ded41f0",
+      "sprite_gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif?v=1e33beef",
       "base_name": "Jonathan & Charlotte",
       "starting_weapons": [
         "Spectral Sword",
@@ -20609,8 +20609,8 @@ window.VS_DATA = {
     {
       "name": "Charlotte & Jonathan (Raging Fire)",
       "icon": "assets/icons/characters/charlotte_&_jonathan_raging_fire.png?v=d6f002d5",
-      "sprite_static": "assets/icons/characters/charlotte_&_jonathan_sprite.png?v=85063778",
-      "sprite_gif": "assets/icons/characters/charlotte_&_jonathan_sprite.gif",
+      "sprite_static": "assets/icons/characters/charlotte_&_jonathan_sprite.png?v=4f1c0526",
+      "sprite_gif": "assets/icons/characters/charlotte_&_jonathan_sprite.gif?v=397d6492",
       "base_name": "Charlotte & Jonathan",
       "starting_weapons": [
         "Raging Fire",
@@ -20678,8 +20678,8 @@ window.VS_DATA = {
     {
       "name": "Charlotte & Jonathan (Belnades' Spellbook)",
       "icon": "assets/icons/characters/charlotte_&_jonathan_belnades_spellbook.png?v=01140f33",
-      "sprite_static": "assets/icons/characters/charlotte_&_jonathan_sprite.png?v=85063778",
-      "sprite_gif": "assets/icons/characters/charlotte_&_jonathan_sprite.gif",
+      "sprite_static": "assets/icons/characters/charlotte_&_jonathan_sprite.png?v=4f1c0526",
+      "sprite_gif": "assets/icons/characters/charlotte_&_jonathan_sprite.gif?v=397d6492",
       "base_name": "Charlotte & Jonathan",
       "starting_weapons": [
         "Belnades' Spellbook",
@@ -20747,8 +20747,8 @@ window.VS_DATA = {
     {
       "name": "Stella & Loretta Lecarde",
       "icon": "assets/icons/characters/stella_&_loretta_lecarde.png?v=eeddd45c",
-      "sprite_static": "assets/icons/characters/stella_&_loretta_lecarde_sprite.png?v=46d3b46b",
-      "sprite_gif": "assets/icons/characters/stella_&_loretta_lecarde_sprite.gif",
+      "sprite_static": "assets/icons/characters/stella_&_loretta_lecarde_sprite.png?v=7fac5f45",
+      "sprite_gif": "assets/icons/characters/stella_&_loretta_lecarde_sprite.gif?v=f0dc7a2b",
       "base_name": "Stella & Loretta Lecarde",
       "starting_weapons": [
         "Pneuma Tempestas",
@@ -20812,8 +20812,8 @@ window.VS_DATA = {
     {
       "name": "Loretta & Stella Lecarde",
       "icon": "assets/icons/characters/loretta_&_stella_lecarde.png?v=91aee920",
-      "sprite_static": "assets/icons/characters/loretta_&_stella_lecarde_sprite.png?v=dd8fdfa2",
-      "sprite_gif": "assets/icons/characters/loretta_&_stella_lecarde_sprite.gif",
+      "sprite_static": "assets/icons/characters/loretta_&_stella_lecarde_sprite.png?v=edaf2e40",
+      "sprite_gif": "assets/icons/characters/loretta_&_stella_lecarde_sprite.gif?v=b100e6e2",
       "base_name": "Loretta & Stella Lecarde",
       "starting_weapons": [
         "Cocytus",
@@ -20877,8 +20877,8 @@ window.VS_DATA = {
     {
       "name": "Stella Lecarde",
       "icon": "assets/icons/characters/stella_lecarde.png?v=30509f9e",
-      "sprite_static": "assets/icons/characters/stella_lecarde_sprite.png?v=702f2a94",
-      "sprite_gif": "assets/icons/characters/stella_lecarde_sprite.gif?v=bd688a6d",
+      "sprite_static": "assets/icons/characters/stella_lecarde_sprite.png?v=7fac5f45",
+      "sprite_gif": "assets/icons/characters/stella_lecarde_sprite.gif?v=f0dc7a2b",
       "base_name": "Stella Lecarde",
       "starting_weapons": [
         "Pneuma Tempestas"
@@ -20939,8 +20939,8 @@ window.VS_DATA = {
     {
       "name": "Loretta Lecarde",
       "icon": "assets/icons/characters/loretta_lecarde.png?v=26bc1010",
-      "sprite_static": "assets/icons/characters/loretta_lecarde_sprite.png?v=09cb4325",
-      "sprite_gif": "assets/icons/characters/loretta_lecarde_sprite.gif?v=f9c27101",
+      "sprite_static": "assets/icons/characters/loretta_lecarde_sprite.png?v=edaf2e40",
+      "sprite_gif": "assets/icons/characters/loretta_lecarde_sprite.gif?v=b100e6e2",
       "base_name": "Loretta Lecarde",
       "starting_weapons": [
         "Cocytus"
@@ -21001,8 +21001,8 @@ window.VS_DATA = {
     {
       "name": "Brauner",
       "icon": "assets/icons/characters/brauner.png?v=fa80bfb8",
-      "sprite_static": "assets/icons/characters/brauner_sprite.png?v=a7ab75f8",
-      "sprite_gif": "assets/icons/characters/brauner_sprite.gif?v=2c9a0a60",
+      "sprite_static": "assets/icons/characters/brauner_sprite.png?v=2f5dfa56",
+      "sprite_gif": "assets/icons/characters/brauner_sprite.gif?v=63659a8a",
       "base_name": "Brauner",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -21067,8 +21067,8 @@ window.VS_DATA = {
     {
       "name": "Soleil Belmont",
       "icon": "assets/icons/characters/soleil_belmont.png?v=e45dfc95",
-      "sprite_static": "assets/icons/characters/soleil_belmont_sprite.png?v=b1403fb6",
-      "sprite_gif": "assets/icons/characters/soleil_belmont_sprite.gif?v=8b4e56a7",
+      "sprite_static": "assets/icons/characters/soleil_belmont_sprite.png?v=531fc373",
+      "sprite_gif": "assets/icons/characters/soleil_belmont_sprite.gif?v=fc32032b",
       "base_name": "Soleil Belmont",
       "starting_weapons": [
         "Jet Black Whip",
@@ -21135,8 +21135,8 @@ window.VS_DATA = {
     {
       "name": "Dario Bossi",
       "icon": "assets/icons/characters/dario_bossi.png?v=1945d098",
-      "sprite_static": "assets/icons/characters/dario_bossi_sprite.png?v=109e56d4",
-      "sprite_gif": "assets/icons/characters/dario_bossi_sprite.gif?v=a9627331",
+      "sprite_static": "assets/icons/characters/dario_bossi_sprite.png?v=3e778d29",
+      "sprite_gif": "assets/icons/characters/dario_bossi_sprite.gif?v=a2483d6b",
       "base_name": "Dario Bossi",
       "starting_weapons": [
         "Salamender"
@@ -21188,8 +21188,8 @@ window.VS_DATA = {
     {
       "name": "Dmitrii Blinov",
       "icon": "assets/icons/characters/dmitrii_blinov.png?v=06404c7b",
-      "sprite_static": "assets/icons/characters/dmitrii_blinov_sprite.png?v=613badbf",
-      "sprite_gif": "assets/icons/characters/dmitrii_blinov_sprite.gif?v=3c8a9f56",
+      "sprite_static": "assets/icons/characters/dmitrii_blinov_sprite.png?v=1999a96c",
+      "sprite_gif": "assets/icons/characters/dmitrii_blinov_sprite.gif?v=193056fc",
       "base_name": "Dmitrii Blinov",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -21232,8 +21232,8 @@ window.VS_DATA = {
     {
       "name": "Celia Fortner",
       "icon": "assets/icons/characters/celia_fortner.png?v=2564d5a5",
-      "sprite_static": "assets/icons/characters/celia_fortner_sprite.png?v=fdb9d32c",
-      "sprite_gif": "assets/icons/characters/celia_fortner_sprite.gif?v=1d955944",
+      "sprite_static": "assets/icons/characters/celia_fortner_sprite.png?v=3cacd17b",
+      "sprite_gif": "assets/icons/characters/celia_fortner_sprite.gif?v=6b955d27",
       "base_name": "Celia Fortner",
       "starting_weapons": [
         "Luminatio",
@@ -21288,8 +21288,8 @@ window.VS_DATA = {
     {
       "name": "Graham Jones",
       "icon": "assets/icons/characters/graham_jones.png?v=7d82af99",
-      "sprite_static": "assets/icons/characters/graham_jones_sprite.png?v=01f2b533",
-      "sprite_gif": "assets/icons/characters/graham_jones_sprite.gif?v=93689d5d",
+      "sprite_static": "assets/icons/characters/graham_jones_sprite.png?v=f71bde8b",
+      "sprite_gif": "assets/icons/characters/graham_jones_sprite.gif?v=ba8f446a",
       "base_name": "Graham Jones",
       "starting_weapons": [
         "Vol Umbra"
@@ -21352,8 +21352,8 @@ window.VS_DATA = {
     {
       "name": "Genya Arikado",
       "icon": "assets/icons/characters/genya_arikado.png?v=c262b30e",
-      "sprite_static": "assets/icons/characters/genya_arikado_sprite.png?v=bb6b41f9",
-      "sprite_gif": "assets/icons/characters/genya_arikado_sprite.gif?v=396d80d7",
+      "sprite_static": "assets/icons/characters/genya_arikado_sprite.png?v=90cee765",
+      "sprite_gif": "assets/icons/characters/genya_arikado_sprite.gif?v=3b21fb32",
       "base_name": "Genya Arikado",
       "starting_weapons": [
         "Pocket Knife"
@@ -21416,8 +21416,8 @@ window.VS_DATA = {
     {
       "name": "Joachim Armster",
       "icon": "assets/icons/characters/joachim_armster.png?v=c76d8318",
-      "sprite_static": "assets/icons/characters/joachim_armster_sprite.png?v=27416607",
-      "sprite_gif": "assets/icons/characters/joachim_armster_sprite.gif?v=f9b619a3",
+      "sprite_static": "assets/icons/characters/joachim_armster_sprite.png?v=bd893230",
+      "sprite_gif": "assets/icons/characters/joachim_armster_sprite.gif?v=e577e6a9",
       "base_name": "Joachim Armster",
       "starting_weapons": [
         "Rune Sword"
@@ -21493,8 +21493,8 @@ window.VS_DATA = {
     {
       "name": "Walter Bernhard",
       "icon": "assets/icons/characters/walter_bernhard.png?v=895766ea",
-      "sprite_static": "assets/icons/characters/walter_bernhard_sprite.png?v=bc6b52b7",
-      "sprite_gif": "assets/icons/characters/walter_bernhard_sprite.gif?v=05332830",
+      "sprite_static": "assets/icons/characters/walter_bernhard_sprite.png?v=f3d5d2fe",
+      "sprite_gif": "assets/icons/characters/walter_bernhard_sprite.gif?v=1b0507d1",
       "base_name": "Walter Bernhard",
       "starting_weapons": [
         "Nitesco"
@@ -21561,8 +21561,8 @@ window.VS_DATA = {
     {
       "name": "Carmilla",
       "icon": "assets/icons/characters/carmilla.png?v=33ab1785",
-      "sprite_static": "assets/icons/characters/carmilla_sprite.png?v=936f6567",
-      "sprite_gif": "assets/icons/characters/carmilla_sprite.gif?v=5518fbe6",
+      "sprite_static": "assets/icons/characters/carmilla_sprite.png?v=25389d03",
+      "sprite_gif": "assets/icons/characters/carmilla_sprite.gif?v=7fc04bd6",
       "base_name": "Carmilla",
       "starting_weapons": [],
       "hidden_items": [
@@ -21629,8 +21629,8 @@ window.VS_DATA = {
     {
       "name": "Cave Troll",
       "icon": "assets/icons/characters/cave_troll.png?v=3f5e92d8",
-      "sprite_static": "assets/icons/characters/cave_troll_sprite.png?v=90f8b4d7",
-      "sprite_gif": "assets/icons/characters/cave_troll_sprite.gif?v=36fc21a0",
+      "sprite_static": "assets/icons/characters/cave_troll_sprite.png?v=475aa780",
+      "sprite_gif": "assets/icons/characters/cave_troll_sprite.gif?v=0dccb2f1",
       "base_name": "Cave Troll",
       "starting_weapons": [
         "Troll Bomb"
@@ -21696,8 +21696,8 @@ window.VS_DATA = {
     {
       "name": "Fleaman",
       "icon": "assets/icons/characters/fleaman.png?v=0d52f168",
-      "sprite_static": "assets/icons/characters/fleaman_sprite.png?v=d3858ccb",
-      "sprite_gif": "assets/icons/characters/fleaman_sprite.gif?v=507102d6",
+      "sprite_static": "assets/icons/characters/fleaman_sprite.png?v=b6632cfd",
+      "sprite_gif": "assets/icons/characters/fleaman_sprite.gif?v=3c223aca",
       "base_name": "Fleaman",
       "starting_weapons": [],
       "hidden_items": [],
@@ -21756,8 +21756,8 @@ window.VS_DATA = {
     {
       "name": "Axe Armor",
       "icon": "assets/icons/characters/axe_armor.png?v=b8e987d6",
-      "sprite_static": "assets/icons/characters/axe_armor_sprite.png?v=e8b1516a",
-      "sprite_gif": "assets/icons/characters/axe_armor_sprite.gif?v=721ef162",
+      "sprite_static": "assets/icons/characters/axe_armor_sprite.png?v=77994348",
+      "sprite_gif": "assets/icons/characters/axe_armor_sprite.gif?v=5aaefe33",
       "base_name": "Axe Armor",
       "starting_weapons": [
         "Axe"
@@ -21844,8 +21844,8 @@ window.VS_DATA = {
     {
       "name": "Frozenshade",
       "icon": "assets/icons/characters/frozenshade.png?v=79d5abfe",
-      "sprite_static": "assets/icons/characters/frozenshade_sprite.png?v=6276aa49",
-      "sprite_gif": "assets/icons/characters/frozenshade_sprite.gif?v=4dd02292",
+      "sprite_static": "assets/icons/characters/frozenshade_sprite.png?v=459a2969",
+      "sprite_gif": "assets/icons/characters/frozenshade_sprite.gif?v=b94af078",
       "base_name": "Frozenshade",
       "starting_weapons": [
         "Icebrand"
@@ -21908,8 +21908,8 @@ window.VS_DATA = {
     {
       "name": "Alamaric Sniper",
       "icon": "assets/icons/characters/alamaric_sniper.png?v=7052140b",
-      "sprite_static": "assets/icons/characters/alamaric_sniper_sprite.png?v=39974c77",
-      "sprite_gif": "assets/icons/characters/alamaric_sniper_sprite.gif?v=dd85476c",
+      "sprite_static": "assets/icons/characters/alamaric_sniper_sprite.png?v=4e247515",
+      "sprite_gif": "assets/icons/characters/alamaric_sniper_sprite.gif?v=39cabd80",
       "base_name": "Alamaric Sniper",
       "starting_weapons": [
         "Arrow of Goth"
@@ -21975,8 +21975,8 @@ window.VS_DATA = {
     {
       "name": "Stone Skull",
       "icon": "assets/icons/characters/stone_skull.png?v=bda27937",
-      "sprite_static": "assets/icons/characters/stone_skull_sprite.png?v=65890a94",
-      "sprite_gif": "assets/icons/characters/stone_skull_sprite.gif?v=8b186a54",
+      "sprite_static": "assets/icons/characters/stone_skull_sprite.png?v=68da4237",
+      "sprite_gif": "assets/icons/characters/stone_skull_sprite.gif?v=1e5c3303",
       "base_name": "Stone Skull",
       "starting_weapons": [],
       "hidden_items": [],
@@ -22046,8 +22046,8 @@ window.VS_DATA = {
     {
       "name": "Ruler Sword",
       "icon": "assets/icons/characters/ruler_sword.png?v=71db4645",
-      "sprite_static": "assets/icons/characters/ruler_sword_sprite.png?v=058b87ee",
-      "sprite_gif": "assets/icons/characters/ruler_sword_sprite.gif",
+      "sprite_static": "assets/icons/characters/ruler_sword_sprite.png?v=16af503a",
+      "sprite_gif": "assets/icons/characters/ruler_sword_sprite.gif?v=ff095e3d",
       "base_name": "Ruler Sword",
       "starting_weapons": [
         "Sword Brothers",
@@ -22132,8 +22132,8 @@ window.VS_DATA = {
     {
       "name": "Persephone",
       "icon": "assets/icons/characters/persephone.png?v=a9447098",
-      "sprite_static": "assets/icons/characters/persephone_sprite.png?v=2f3604e2",
-      "sprite_gif": "assets/icons/characters/persephone_sprite.gif?v=8d3cf383",
+      "sprite_static": "assets/icons/characters/persephone_sprite.png?v=f5ef04a8",
+      "sprite_gif": "assets/icons/characters/persephone_sprite.gif?v=1b19e2bb",
       "base_name": "Persephone",
       "starting_weapons": [
         "Summon Spirit Tornado"
@@ -22192,8 +22192,8 @@ window.VS_DATA = {
     {
       "name": "Keremet",
       "icon": "assets/icons/characters/keremet.png?v=3c3cf2fd",
-      "sprite_static": "assets/icons/characters/keremet_sprite.png?v=7f1480e6",
-      "sprite_gif": "assets/icons/characters/keremet_sprite.gif?v=cdd136ee",
+      "sprite_static": "assets/icons/characters/keremet_sprite.png?v=320092e1",
+      "sprite_gif": "assets/icons/characters/keremet_sprite.gif?v=38d0876c",
       "base_name": "Keremet",
       "starting_weapons": [
         "Keremet Morbus"
@@ -22281,8 +22281,8 @@ window.VS_DATA = {
     {
       "name": "Astarte",
       "icon": "assets/icons/characters/astarte.png?v=36ae3f67",
-      "sprite_static": "assets/icons/characters/astarte_sprite.png?v=54662679",
-      "sprite_gif": "assets/icons/characters/astarte_sprite.gif?v=6bac8974",
+      "sprite_static": "assets/icons/characters/astarte_sprite.png?v=43ea7418",
+      "sprite_gif": "assets/icons/characters/astarte_sprite.gif?v=f98c7aa4",
       "base_name": "Astarte",
       "starting_weapons": [
         "Star Flail"
@@ -22349,8 +22349,8 @@ window.VS_DATA = {
     {
       "name": "Drolta Tzuentes",
       "icon": "assets/icons/characters/drolta_tzuentes.png?v=ff0972f7",
-      "sprite_static": "assets/icons/characters/drolta_tzuentes_sprite.png?v=a7d21eca",
-      "sprite_gif": "assets/icons/characters/drolta_tzuentes_sprite.gif?v=faeebdeb",
+      "sprite_static": "assets/icons/characters/drolta_tzuentes_sprite.png?v=fbcd9d17",
+      "sprite_gif": "assets/icons/characters/drolta_tzuentes_sprite.gif?v=eb1532f2",
       "base_name": "Drolta Tzuentes",
       "starting_weapons": [
         "Anura"
@@ -22411,8 +22411,8 @@ window.VS_DATA = {
     {
       "name": "Witch Actrise",
       "icon": "assets/icons/characters/witch_actrise.png?v=c834b927",
-      "sprite_static": "assets/icons/characters/witch_actrise_sprite.png?v=40b0ebe7",
-      "sprite_gif": "assets/icons/characters/witch_actrise_sprite.gif?v=12cd0d6d",
+      "sprite_static": "assets/icons/characters/witch_actrise_sprite.png?v=0ab8f590",
+      "sprite_gif": "assets/icons/characters/witch_actrise_sprite.gif?v=4f2bc0fc",
       "base_name": "Witch Actrise",
       "starting_weapons": [
         "Gemma Torpor",
@@ -22482,8 +22482,8 @@ window.VS_DATA = {
     {
       "name": "Atlantis Shrine Wizard",
       "icon": "assets/icons/characters/atlantis_shrine_wizard.png?v=29bb8851",
-      "sprite_static": "assets/icons/characters/atlantis_shrine_wizard_sprite.png?v=9f9a58eb",
-      "sprite_gif": "assets/icons/characters/atlantis_shrine_wizard_sprite.gif?v=896b51ff",
+      "sprite_static": "assets/icons/characters/atlantis_shrine_wizard_sprite.png?v=7dc636db",
+      "sprite_gif": "assets/icons/characters/atlantis_shrine_wizard_sprite.gif?v=a27182a2",
       "base_name": "Atlantis Shrine Wizard",
       "starting_weapons": [
         "Hydro Storm",
@@ -22549,8 +22549,8 @@ window.VS_DATA = {
     {
       "name": "Succubus",
       "icon": "assets/icons/characters/succubus.png?v=688c28de",
-      "sprite_static": "assets/icons/characters/succubus_sprite.png?v=b71b02ca",
-      "sprite_gif": "assets/icons/characters/succubus_sprite.gif?v=0d97568f",
+      "sprite_static": "assets/icons/characters/succubus_sprite.png?v=5c787660",
+      "sprite_gif": "assets/icons/characters/succubus_sprite.gif?v=3d473b0f",
       "base_name": "Succubus",
       "starting_weapons": [
         "Nightmare"
@@ -22611,8 +22611,8 @@ window.VS_DATA = {
     {
       "name": "Fake Trio (Trevor)",
       "icon": "assets/icons/characters/fake_trio_trevor.png?v=ecb31532",
-      "sprite_static": "assets/icons/characters/fake_trio_trevor_sprite.png?v=3b4c0435",
-      "sprite_gif": "assets/icons/characters/fake_trio_trevor_sprite.gif?v=464b50b7",
+      "sprite_static": "assets/icons/characters/fake_trio_trevor_sprite.png?v=c23d2b9e",
+      "sprite_gif": "assets/icons/characters/fake_trio_trevor_sprite.gif?v=8db03255",
       "base_name": "Fake Trio",
       "starting_weapons": [
         "Bone"
@@ -22678,8 +22678,8 @@ window.VS_DATA = {
     {
       "name": "Fake Trio (Sypha)",
       "icon": "assets/icons/characters/fake_trio_sypha.png?v=8b32e2f9",
-      "sprite_static": "assets/icons/characters/fake_trio_sypha_sprite.png?v=3192effd",
-      "sprite_gif": "assets/icons/characters/fake_trio_sypha_sprite.gif?v=f2b7f81f",
+      "sprite_static": "assets/icons/characters/fake_trio_sypha_sprite.png?v=58ba52d7",
+      "sprite_gif": "assets/icons/characters/fake_trio_sypha_sprite.gif?v=6c6a18ed",
       "base_name": "Fake Trio",
       "starting_weapons": [
         "Bracelet"
@@ -22738,8 +22738,8 @@ window.VS_DATA = {
     {
       "name": "Fake Trio (Grant)",
       "icon": "assets/icons/characters/fake_trio_grant.png?v=64cae357",
-      "sprite_static": "assets/icons/characters/fake_trio_grant_sprite.png?v=122b5f93",
-      "sprite_gif": "assets/icons/characters/fake_trio_grant_sprite.gif?v=0dcd981b",
+      "sprite_static": "assets/icons/characters/fake_trio_grant_sprite.png?v=098d1424",
+      "sprite_gif": "assets/icons/characters/fake_trio_grant_sprite.gif?v=4b51c7d0",
       "base_name": "Fake Trio",
       "starting_weapons": [
         "Pocket Knife"
@@ -22804,8 +22804,8 @@ window.VS_DATA = {
     {
       "name": "Slogra and Gaibon (Slogra)",
       "icon": "assets/icons/characters/slogra_and_gaibon_slogra.png?v=31691ba3",
-      "sprite_static": "assets/icons/characters/slogra_and_gaibon_slogra_sprite.png?v=f8b6e1a5",
-      "sprite_gif": "assets/icons/characters/slogra_and_gaibon_slogra_sprite.gif?v=8f155479",
+      "sprite_static": "assets/icons/characters/slogra_and_gaibon_slogra_sprite.png?v=3618646a",
+      "sprite_gif": "assets/icons/characters/slogra_and_gaibon_slogra_sprite.gif?v=294463d2",
       "base_name": "Slogra and Gaibon",
       "starting_weapons": [
         "Trident"
@@ -22874,8 +22874,8 @@ window.VS_DATA = {
     {
       "name": "Slogra and Gaibon (Gaibon)",
       "icon": "assets/icons/characters/slogra_and_gaibon_gaibon.png?v=7e0c3187",
-      "sprite_static": "assets/icons/characters/slogra_and_gaibon_gaibon_sprite.png?v=228679bb",
-      "sprite_gif": "assets/icons/characters/slogra_and_gaibon_gaibon_sprite.gif?v=fd9b63e6",
+      "sprite_static": "assets/icons/characters/slogra_and_gaibon_gaibon_sprite.png?v=f8cf5380",
+      "sprite_gif": "assets/icons/characters/slogra_and_gaibon_gaibon_sprite.gif?v=a30d4765",
       "base_name": "Slogra and Gaibon",
       "starting_weapons": [
         "Fire Wand"
@@ -22944,8 +22944,8 @@ window.VS_DATA = {
     {
       "name": "Zephyr (Knife)",
       "icon": "assets/icons/characters/zephyr_knife.png?v=6da1b28e",
-      "sprite_static": "assets/icons/characters/zephyr_sprite.png?v=9fa74f37",
-      "sprite_gif": "assets/icons/characters/zephyr_sprite.gif?v=be2a29b8",
+      "sprite_static": "assets/icons/characters/zephyr_sprite.png?v=077f5d2b",
+      "sprite_gif": "assets/icons/characters/zephyr_sprite.gif?v=e6fc9b89",
       "base_name": "Zephyr",
       "starting_weapons": [
         "Knife"
@@ -23039,8 +23039,8 @@ window.VS_DATA = {
     {
       "name": "Zephyr (Curved Knife)",
       "icon": "assets/icons/characters/zephyr_curved_knife.png?v=de73e73e",
-      "sprite_static": "assets/icons/characters/zephyr_sprite.png?v=9fa74f37",
-      "sprite_gif": "assets/icons/characters/zephyr_sprite.gif?v=be2a29b8",
+      "sprite_static": "assets/icons/characters/zephyr_sprite.png?v=077f5d2b",
+      "sprite_gif": "assets/icons/characters/zephyr_sprite.gif?v=e6fc9b89",
       "base_name": "Zephyr",
       "starting_weapons": [
         "Curved Knife"
@@ -23134,8 +23134,8 @@ window.VS_DATA = {
     {
       "name": "Jiangshi",
       "icon": "assets/icons/characters/jiangshi.png?v=4236fccf",
-      "sprite_static": "assets/icons/characters/jiangshi_sprite.png?v=2fe2649e",
-      "sprite_gif": "assets/icons/characters/jiangshi_sprite.gif?v=197de498",
+      "sprite_static": "assets/icons/characters/jiangshi_sprite.png?v=4590226d",
+      "sprite_gif": "assets/icons/characters/jiangshi_sprite.gif?v=ce38ac98",
       "base_name": "Jiangshi",
       "starting_weapons": [
         "Soul Steal"
@@ -23198,8 +23198,8 @@ window.VS_DATA = {
     {
       "name": "Blackmore",
       "icon": "assets/icons/characters/blackmore.png?v=f101dc27",
-      "sprite_static": "assets/icons/characters/blackmore_sprite.png?v=55c6a71d",
-      "sprite_gif": "assets/icons/characters/blackmore_sprite.gif?v=2f46b2b8",
+      "sprite_static": "assets/icons/characters/blackmore_sprite.png?v=fe9ca392",
+      "sprite_gif": "assets/icons/characters/blackmore_sprite.gif?v=00a6fd2b",
       "base_name": "Blackmore",
       "starting_weapons": [
         "Summon Spirit"
@@ -23306,8 +23306,8 @@ window.VS_DATA = {
     {
       "name": "Count Olrox",
       "icon": "assets/icons/characters/count_olrox.png?v=d37ec55f",
-      "sprite_static": "assets/icons/characters/count_olrox_sprite.png?v=397f26e4",
-      "sprite_gif": "assets/icons/characters/count_olrox_sprite.gif?v=1d35e4fa",
+      "sprite_static": "assets/icons/characters/count_olrox_sprite.png?v=32866799",
+      "sprite_gif": "assets/icons/characters/count_olrox_sprite.gif?v=e7252888",
       "base_name": "Count Olrox",
       "starting_weapons": [
         "Dark Rift"
@@ -23407,8 +23407,8 @@ window.VS_DATA = {
     {
       "name": "Malphas",
       "icon": "assets/icons/characters/malphas.png?v=846cd708",
-      "sprite_static": "assets/icons/characters/malphas_sprite.png?v=08304e28",
-      "sprite_gif": "assets/icons/characters/malphas_sprite.gif?v=a07cca02",
+      "sprite_static": "assets/icons/characters/malphas_sprite.png?v=315b0b7c",
+      "sprite_gif": "assets/icons/characters/malphas_sprite.gif?v=ccb76574",
       "base_name": "Malphas",
       "starting_weapons": [
         "Thousand Edge",
@@ -23473,8 +23473,8 @@ window.VS_DATA = {
     {
       "name": "Death",
       "icon": "assets/icons/characters/death.png?v=71e041ef",
-      "sprite_static": "assets/icons/characters/death_sprite.png?v=2c1e6709",
-      "sprite_gif": "assets/icons/characters/death_sprite.gif?v=e37de438",
+      "sprite_static": "assets/icons/characters/death_sprite.png?v=f63c5644",
+      "sprite_gif": "assets/icons/characters/death_sprite.gif?v=241a71e8",
       "base_name": "Death",
       "starting_weapons": [
         "Death Spiral"
@@ -23576,8 +23576,8 @@ window.VS_DATA = {
     {
       "name": "Galamoth",
       "icon": "assets/icons/characters/galamoth.png?v=cdab7213",
-      "sprite_static": "assets/icons/characters/galamoth_sprite.png?v=a13ae7fa",
-      "sprite_gif": "assets/icons/characters/galamoth_sprite.gif?v=cc96df3f",
+      "sprite_static": "assets/icons/characters/galamoth_sprite.png?v=a352010a",
+      "sprite_gif": "assets/icons/characters/galamoth_sprite.gif?v=d7992686",
       "base_name": "Galamoth",
       "starting_weapons": [
         "Tenebris Tonitrus"
@@ -23652,8 +23652,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Elizabeth Bartley (Belnades' Spellbook)",
       "icon": "assets/icons/characters/megalo_elizabeth_bartley_belnades_spellbook.png?v=e752c01e",
-      "sprite_static": "assets/icons/characters/megalo_elizabeth_bartley_sprite.png?v=7fc72a03",
-      "sprite_gif": "assets/icons/characters/megalo_elizabeth_bartley_sprite.gif?v=4b4987d0",
+      "sprite_static": "assets/icons/characters/megalo_elizabeth_bartley_sprite.png?v=7a2eb370",
+      "sprite_gif": "assets/icons/characters/megalo_elizabeth_bartley_sprite.gif?v=4094f5bd",
       "base_name": "Megalo Elizabeth Bartley",
       "starting_weapons": [
         "Belnades' Spellbook"
@@ -23724,8 +23724,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Elizabeth Bartley (Ebony Diabologue)",
       "icon": "assets/icons/characters/megalo_elizabeth_bartley_ebony_diabologue.png?v=76c7f258",
-      "sprite_static": "assets/icons/characters/megalo_elizabeth_bartley_sprite.png?v=7fc72a03",
-      "sprite_gif": "assets/icons/characters/megalo_elizabeth_bartley_sprite.gif?v=4b4987d0",
+      "sprite_static": "assets/icons/characters/megalo_elizabeth_bartley_sprite.png?v=7a2eb370",
+      "sprite_gif": "assets/icons/characters/megalo_elizabeth_bartley_sprite.gif?v=4094f5bd",
       "base_name": "Megalo Elizabeth Bartley",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -23796,8 +23796,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Olrox (Dark Rift)",
       "icon": "assets/icons/characters/megalo_olrox_dark_rift.png?v=41b035f9",
-      "sprite_static": "assets/icons/characters/megalo_olrox_sprite.png?v=18cff9d8",
-      "sprite_gif": "assets/icons/characters/megalo_olrox_sprite.gif",
+      "sprite_static": "assets/icons/characters/megalo_olrox_sprite.png?v=32866799",
+      "sprite_gif": "assets/icons/characters/megalo_olrox_sprite.gif?v=e7252888",
       "base_name": "Megalo Olrox",
       "starting_weapons": [
         "Dark Rift"
@@ -23870,8 +23870,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Olrox (Ebony Diabologue)",
       "icon": "assets/icons/characters/megalo_olrox_ebony_diabologue.png?v=f2d828ab",
-      "sprite_static": "assets/icons/characters/megalo_olrox_sprite.png?v=18cff9d8",
-      "sprite_gif": "assets/icons/characters/megalo_olrox_sprite.gif",
+      "sprite_static": "assets/icons/characters/megalo_olrox_sprite.png?v=32866799",
+      "sprite_gif": "assets/icons/characters/megalo_olrox_sprite.gif?v=e7252888",
       "base_name": "Megalo Olrox",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -23944,8 +23944,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Death (Death Spiral)",
       "icon": "assets/icons/characters/megalo_death_death_spiral.png?v=16b5f0d8",
-      "sprite_static": "assets/icons/characters/megalo_death_sprite.png?v=76986607",
-      "sprite_gif": "assets/icons/characters/megalo_death_sprite.gif",
+      "sprite_static": "assets/icons/characters/megalo_death_sprite.png?v=f63c5644",
+      "sprite_gif": "assets/icons/characters/megalo_death_sprite.gif?v=241a71e8",
       "base_name": "Megalo Death",
       "starting_weapons": [
         "Death Spiral",
@@ -24013,8 +24013,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Death (Ebony Diabologue)",
       "icon": "assets/icons/characters/megalo_death_ebony_diabologue.png?v=3ea5604c",
-      "sprite_static": "assets/icons/characters/megalo_death_sprite.png?v=76986607",
-      "sprite_gif": "assets/icons/characters/megalo_death_sprite.gif",
+      "sprite_static": "assets/icons/characters/megalo_death_sprite.png?v=f63c5644",
+      "sprite_gif": "assets/icons/characters/megalo_death_sprite.gif?v=241a71e8",
       "base_name": "Megalo Death",
       "starting_weapons": [
         "Death Spiral",
@@ -24082,8 +24082,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Dracula (Wine Glass)",
       "icon": "assets/icons/characters/megalo_dracula_wine_glass.png?v=811434c4",
-      "sprite_static": "assets/icons/characters/megalo_dracula_sprite.png?v=3d775186",
-      "sprite_gif": "assets/icons/characters/megalo_dracula_sprite.gif",
+      "sprite_static": "assets/icons/characters/megalo_dracula_sprite.png?v=2a63d843",
+      "sprite_gif": "assets/icons/characters/megalo_dracula_sprite.gif?v=46ef6609",
       "base_name": "Megalo Dracula",
       "starting_weapons": [
         "Wine Glass"
@@ -24169,8 +24169,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Dracula (Dominus Agony)",
       "icon": "assets/icons/characters/megalo_dracula_dominus_agony.png?v=811434c4",
-      "sprite_static": "assets/icons/characters/megalo_dracula_sprite.png?v=3d775186",
-      "sprite_gif": "assets/icons/characters/megalo_dracula_sprite.gif",
+      "sprite_static": "assets/icons/characters/megalo_dracula_sprite.png?v=2a63d843",
+      "sprite_gif": "assets/icons/characters/megalo_dracula_sprite.gif?v=46ef6609",
       "base_name": "Megalo Dracula",
       "starting_weapons": [
         "Dominus Agony",
@@ -24258,8 +24258,8 @@ window.VS_DATA = {
     {
       "name": "Megalo Dracula (Ebony Diabologue)",
       "icon": "assets/icons/characters/megalo_dracula_ebony_diabologue.png?v=811434c4",
-      "sprite_static": "assets/icons/characters/megalo_dracula_sprite.png?v=3d775186",
-      "sprite_gif": "assets/icons/characters/megalo_dracula_sprite.gif",
+      "sprite_static": "assets/icons/characters/megalo_dracula_sprite.png?v=2a63d843",
+      "sprite_gif": "assets/icons/characters/megalo_dracula_sprite.gif?v=46ef6609",
       "base_name": "Megalo Dracula",
       "starting_weapons": [
         "Ebony Diabologue"
@@ -24345,8 +24345,8 @@ window.VS_DATA = {
     {
       "name": "Chaos",
       "icon": "assets/icons/characters/chaos.png?v=dbac72eb",
-      "sprite_static": "assets/icons/characters/chaos_sprite.png?v=17dd8de3",
-      "sprite_gif": "assets/icons/characters/chaos_sprite.gif",
+      "sprite_static": "assets/icons/characters/chaos_sprite.png?v=1bb181ab",
+      "sprite_gif": "assets/icons/characters/chaos_sprite.gif?v=a6438e2e",
       "base_name": "Chaos",
       "starting_weapons": [
         "Infinite Corridor"
@@ -24413,8 +24413,8 @@ window.VS_DATA = {
     {
       "name": "Tsunanori Mido (Fleuret)",
       "icon": "assets/icons/characters/tsunanori_mido_fleuret.png?v=ef7e7790",
-      "sprite_static": "assets/icons/characters/tsunanori_mido_fleuret_sprite.png?v=7602e081",
-      "sprite_gif": "assets/icons/characters/tsunanori_mido_fleuret_sprite.gif?v=e7a48b21",
+      "sprite_static": "assets/icons/characters/tsunanori_mido_fleuret_sprite.png?v=8627cdd4",
+      "sprite_gif": "assets/icons/characters/tsunanori_mido_fleuret_sprite.gif?v=76a57967",
       "base_name": "Tsunanori Mido",
       "starting_weapons": [
         "Fleuret"
@@ -24512,8 +24512,8 @@ window.VS_DATA = {
     {
       "name": "Tsunanori Mido (Splashers)",
       "icon": "assets/icons/characters/tsunanori_mido_splashers.png?v=69e27306",
-      "sprite_static": "assets/icons/characters/tsunanori_mido_splashers_sprite.png?v=53bf9e69",
-      "sprite_gif": "assets/icons/characters/tsunanori_mido_splashers_sprite.gif?v=249615d6",
+      "sprite_static": "assets/icons/characters/tsunanori_mido_splashers_sprite.png?v=cbb8ce09",
+      "sprite_gif": "assets/icons/characters/tsunanori_mido_splashers_sprite.gif?v=df273557",
       "base_name": "Tsunanori Mido",
       "starting_weapons": [
         "Splashers"
@@ -24611,8 +24611,8 @@ window.VS_DATA = {
     {
       "name": "Tsunanori Mido - Solo (Fleuret)",
       "icon": "assets/icons/characters/tsunanori_mido_-_solo_fleuret.png?v=ef7e7790",
-      "sprite_static": "assets/icons/characters/tsunanori_mido_fleuret_sprite.png?v=7602e081",
-      "sprite_gif": "assets/icons/characters/tsunanori_mido_fleuret_sprite.gif?v=e7a48b21",
+      "sprite_static": "assets/icons/characters/tsunanori_mido_fleuret_sprite.png?v=8627cdd4",
+      "sprite_gif": "assets/icons/characters/tsunanori_mido_fleuret_sprite.gif?v=76a57967",
       "base_name": "Tsunanori Mido",
       "starting_weapons": [
         "Fleuret"
@@ -24710,8 +24710,8 @@ window.VS_DATA = {
     {
       "name": "Tsunanori Mido - Solo (Splashers)",
       "icon": "assets/icons/characters/tsunanori_mido_-_solo_splashers.png?v=69e27306",
-      "sprite_static": "assets/icons/characters/tsunanori_mido_splashers_sprite.png?v=53bf9e69",
-      "sprite_gif": "assets/icons/characters/tsunanori_mido_splashers_sprite.gif?v=249615d6",
+      "sprite_static": "assets/icons/characters/tsunanori_mido_splashers_sprite.png?v=cbb8ce09",
+      "sprite_gif": "assets/icons/characters/tsunanori_mido_splashers_sprite.gif?v=df273557",
       "base_name": "Tsunanori Mido",
       "starting_weapons": [
         "Splashers"
@@ -24809,8 +24809,8 @@ window.VS_DATA = {
     {
       "name": "Bonnie Blair (Punch)",
       "icon": "assets/icons/characters/bonnie_blair_punch.png?v=2d94cef6",
-      "sprite_static": "assets/icons/characters/bonnie_blair_sprite.png?v=99413e36",
-      "sprite_gif": "assets/icons/characters/bonnie_blair_sprite.gif?v=fd69121b",
+      "sprite_static": "assets/icons/characters/bonnie_blair_sprite.png?v=c91164b4",
+      "sprite_gif": "assets/icons/characters/bonnie_blair_sprite.gif?v=bf68f4ce",
       "base_name": "Bonnie Blair",
       "starting_weapons": [
         "Punch"
@@ -24922,8 +24922,8 @@ window.VS_DATA = {
     {
       "name": "Bonnie Blair (Kick)",
       "icon": "assets/icons/characters/bonnie_blair_kick.png?v=0e64bf0e",
-      "sprite_static": "assets/icons/characters/bonnie_blair_sprite.png?v=99413e36",
-      "sprite_gif": "assets/icons/characters/bonnie_blair_sprite.gif?v=fd69121b",
+      "sprite_static": "assets/icons/characters/bonnie_blair_sprite.png?v=c91164b4",
+      "sprite_gif": "assets/icons/characters/bonnie_blair_sprite.gif?v=bf68f4ce",
       "base_name": "Bonnie Blair",
       "starting_weapons": [
         "Kick"
@@ -25035,8 +25035,8 @@ window.VS_DATA = {
     {
       "name": "Bonnie Blair - Solo (Punch)",
       "icon": "assets/icons/characters/bonnie_blair_-_solo_punch.png?v=2d94cef6",
-      "sprite_static": "assets/icons/characters/bonnie_blair_sprite.png?v=99413e36",
-      "sprite_gif": "assets/icons/characters/bonnie_blair_sprite.gif?v=fd69121b",
+      "sprite_static": "assets/icons/characters/bonnie_blair_sprite.png?v=c91164b4",
+      "sprite_gif": "assets/icons/characters/bonnie_blair_sprite.gif?v=bf68f4ce",
       "base_name": "Bonnie Blair",
       "starting_weapons": [
         "Punch"
@@ -25148,8 +25148,8 @@ window.VS_DATA = {
     {
       "name": "Bonnie Blair - Solo (Kick)",
       "icon": "assets/icons/characters/bonnie_blair_-_solo_kick.png?v=0e64bf0e",
-      "sprite_static": "assets/icons/characters/bonnie_blair_sprite.png?v=99413e36",
-      "sprite_gif": "assets/icons/characters/bonnie_blair_sprite.gif?v=fd69121b",
+      "sprite_static": "assets/icons/characters/bonnie_blair_sprite.png?v=c91164b4",
+      "sprite_gif": "assets/icons/characters/bonnie_blair_sprite.gif?v=bf68f4ce",
       "base_name": "Bonnie Blair",
       "starting_weapons": [
         "Kick"
@@ -25261,8 +25261,8 @@ window.VS_DATA = {
     {
       "name": "Formina Franklyn (Saber Machine Gun)",
       "icon": "assets/icons/characters/formina_franklyn_saber_machine_gun.png?v=3e014bd3",
-      "sprite_static": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.png?v=a32830aa",
-      "sprite_gif": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.gif?v=834bb4fc",
+      "sprite_static": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.png?v=48bc55dd",
+      "sprite_gif": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.gif?v=f7443cf5",
       "base_name": "Formina Franklyn",
       "starting_weapons": [
         "Saber Machine Gun"
@@ -25374,8 +25374,8 @@ window.VS_DATA = {
     {
       "name": "Formina Franklyn (Eagle Gun)",
       "icon": "assets/icons/characters/formina_franklyn_eagle_gun.png?v=6c35a2cf",
-      "sprite_static": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.png?v=a357661e",
-      "sprite_gif": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.gif?v=a0f70c72",
+      "sprite_static": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.png?v=2d5d8bb4",
+      "sprite_gif": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.gif?v=fc75217c",
       "base_name": "Formina Franklyn",
       "starting_weapons": [
         "Eagle Gun"
@@ -25487,8 +25487,8 @@ window.VS_DATA = {
     {
       "name": "Formina Franklyn - Solo (Saber Machine Gun)",
       "icon": "assets/icons/characters/formina_franklyn_-_solo_saber.png?v=3e014bd3",
-      "sprite_static": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.png?v=a32830aa",
-      "sprite_gif": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.gif?v=834bb4fc",
+      "sprite_static": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.png?v=48bc55dd",
+      "sprite_gif": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.gif?v=f7443cf5",
       "base_name": "Formina Franklyn",
       "starting_weapons": [
         "Saber Machine Gun"
@@ -25600,8 +25600,8 @@ window.VS_DATA = {
     {
       "name": "Formina Franklyn - Solo (Eagle Gun)",
       "icon": "assets/icons/characters/formina_franklyn_-_solo_eagle.png?v=6c35a2cf",
-      "sprite_static": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.png?v=a357661e",
-      "sprite_gif": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.gif?v=a0f70c72",
+      "sprite_static": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.png?v=2d5d8bb4",
+      "sprite_gif": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.gif?v=fc75217c",
       "base_name": "Formina Franklyn",
       "starting_weapons": [
         "Eagle Gun"
@@ -25713,8 +25713,8 @@ window.VS_DATA = {
     {
       "name": "(Retro Pod) Diva No. 5",
       "icon": "assets/icons/characters/retro_pod_diva_no._5.png?v=83a4af88",
-      "sprite_static": "assets/icons/characters/retro_pod_diva_no._5_sprite.png?v=861e2fa1",
-      "sprite_gif": "assets/icons/characters/retro_pod_diva_no._5_sprite.gif?v=8bc25870",
+      "sprite_static": "assets/icons/characters/retro_pod_diva_no._5_sprite.png?v=cd15ae61",
+      "sprite_gif": "assets/icons/characters/retro_pod_diva_no._5_sprite.gif?v=ba1d7c83",
       "base_name": "Diva No. 5",
       "starting_weapons": [
         "Super Missile"
@@ -25805,8 +25805,8 @@ window.VS_DATA = {
     {
       "name": "(Battle Tank) Diva No. 5",
       "icon": "assets/icons/characters/battle_tank_diva_no._5.png?v=e8ea5171",
-      "sprite_static": "assets/icons/characters/battle_tank_diva_no._5_sprite.png?v=29797074",
-      "sprite_gif": "assets/icons/characters/battle_tank_diva_no._5_sprite.gif?v=75fda204",
+      "sprite_static": "assets/icons/characters/battle_tank_diva_no._5_sprite.png?v=b18afd9e",
+      "sprite_gif": "assets/icons/characters/battle_tank_diva_no._5_sprite.gif?v=46da1aba",
       "base_name": "Diva No. 5",
       "starting_weapons": [
         "Super Missile"
@@ -25899,8 +25899,8 @@ window.VS_DATA = {
     {
       "name": "(Mover) Diva No. 5",
       "icon": "assets/icons/characters/mover_diva_no._5.png?v=84994255",
-      "sprite_static": "assets/icons/characters/mover_diva_no._5_sprite.png?v=adab7cfa",
-      "sprite_gif": "assets/icons/characters/mover_diva_no._5_sprite.gif?v=4cd437e7",
+      "sprite_static": "assets/icons/characters/mover_diva_no._5_sprite.png?v=7c961d98",
+      "sprite_gif": "assets/icons/characters/mover_diva_no._5_sprite.gif?v=3960a886",
       "base_name": "Diva No. 5",
       "starting_weapons": [
         "Super Missile"
@@ -25993,8 +25993,8 @@ window.VS_DATA = {
     {
       "name": "(Shanks) Diva No. 5",
       "icon": "assets/icons/characters/shanks_diva_no._5.png?v=340085df",
-      "sprite_static": "assets/icons/characters/shanks_diva_no._5_sprite.png?v=28b6a585",
-      "sprite_gif": "assets/icons/characters/shanks_diva_no._5_sprite.gif?v=cff2958e",
+      "sprite_static": "assets/icons/characters/shanks_diva_no._5_sprite.png?v=c4e28236",
+      "sprite_gif": "assets/icons/characters/shanks_diva_no._5_sprite.gif?v=1fb88ff9",
       "base_name": "Diva No. 5",
       "starting_weapons": [
         "Super Missile"
@@ -26094,8 +26094,8 @@ window.VS_DATA = {
     {
       "name": "(Paradox) Diva No. 5",
       "icon": "assets/icons/characters/paradox_diva_no._5.png?v=3b6f4481",
-      "sprite_static": "assets/icons/characters/paradox_diva_no._5_sprite.png?v=a19b78c7",
-      "sprite_gif": "assets/icons/characters/paradox_diva_no._5_sprite.gif?v=2dadd53a",
+      "sprite_static": "assets/icons/characters/paradox_diva_no._5_sprite.png?v=e385abed",
+      "sprite_gif": "assets/icons/characters/paradox_diva_no._5_sprite.gif?v=b034497c",
       "base_name": "Diva No. 5",
       "starting_weapons": [
         "Super Missile"
@@ -26195,8 +26195,8 @@ window.VS_DATA = {
     {
       "name": "(Virginia) Diva No. 5",
       "icon": "assets/icons/characters/virginia_diva_no._5.png?v=26078505",
-      "sprite_static": "assets/icons/characters/virginia_diva_no._5_sprite.png?v=2f3adb26",
-      "sprite_gif": "assets/icons/characters/virginia_diva_no._5_sprite.gif?v=1d5dfbeb",
+      "sprite_static": "assets/icons/characters/virginia_diva_no._5_sprite.png?v=5cf6e41d",
+      "sprite_gif": "assets/icons/characters/virginia_diva_no._5_sprite.gif?v=b54dc4b6",
       "base_name": "Diva No. 5",
       "starting_weapons": [
         "Twin Dragon"
@@ -26351,8 +26351,8 @@ window.VS_DATA = {
     {
       "name": "Ameya Aisling (Spirit Rings)",
       "icon": "assets/icons/characters/ameya_aisling_spirit_rings.png?v=d90f9a9c",
-      "sprite_static": "assets/icons/characters/ameya_aisling_sprite.png?v=777761c9",
-      "sprite_gif": "assets/icons/characters/ameya_aisling_sprite.gif?v=c9f6e0ca",
+      "sprite_static": "assets/icons/characters/ameya_aisling_sprite.png?v=1f8a5229",
+      "sprite_gif": "assets/icons/characters/ameya_aisling_sprite.gif?v=56b7d598",
       "base_name": "Ameya Aisling",
       "starting_weapons": [
         "Spirit Rings"
@@ -26558,8 +26558,8 @@ window.VS_DATA = {
     {
       "name": "Ameya Aisling (Intuition)",
       "icon": "assets/icons/characters/ameya_aisling_intuition.png?v=dfd6e199",
-      "sprite_static": "assets/icons/characters/ameya_aisling_sprite.png?v=777761c9",
-      "sprite_gif": "assets/icons/characters/ameya_aisling_sprite.gif?v=c9f6e0ca",
+      "sprite_static": "assets/icons/characters/ameya_aisling_sprite.png?v=1f8a5229",
+      "sprite_gif": "assets/icons/characters/ameya_aisling_sprite.gif?v=56b7d598",
       "base_name": "Ameya Aisling",
       "starting_weapons": [
         "Intuition"
@@ -26765,8 +26765,8 @@ window.VS_DATA = {
     {
       "name": "Siugnas (Town Sword)",
       "icon": "assets/icons/characters/siugnas_town_sword.png?v=799b5360",
-      "sprite_static": "assets/icons/characters/siugnas_town_sword_sprite.png?v=f4c3e4f7",
-      "sprite_gif": "assets/icons/characters/siugnas_town_sword_sprite.gif?v=66985b1e",
+      "sprite_static": "assets/icons/characters/siugnas_town_sword_sprite.png?v=7464e638",
+      "sprite_gif": "assets/icons/characters/siugnas_town_sword_sprite.gif?v=badf2542",
       "base_name": "Siugnas",
       "starting_weapons": [
         "Town Sword"
@@ -26866,8 +26866,8 @@ window.VS_DATA = {
     {
       "name": "Siugnas (Sanguine Star)",
       "icon": "assets/icons/characters/siugnas_sanguine_star.png?v=18d394f4",
-      "sprite_static": "assets/icons/characters/siugnas_sanguine_star_sprite.png?v=223bb93a",
-      "sprite_gif": "assets/icons/characters/siugnas_sanguine_star_sprite.gif?v=2c0455d5",
+      "sprite_static": "assets/icons/characters/siugnas_sanguine_star_sprite.png?v=f00f29be",
+      "sprite_gif": "assets/icons/characters/siugnas_sanguine_star_sprite.gif?v=51570d18",
       "base_name": "Siugnas",
       "starting_weapons": [
         "Sanguine Star"
@@ -26967,8 +26967,8 @@ window.VS_DATA = {
     {
       "name": "Final Emperor",
       "icon": "assets/icons/characters/final_emperor.png?v=f2deb63b",
-      "sprite_static": "assets/icons/characters/final_emperor_sprite.png?v=e36a4d2d",
-      "sprite_gif": "assets/icons/characters/final_emperor_sprite.gif?v=ba8b17d8",
+      "sprite_static": "assets/icons/characters/final_emperor_sprite.png?v=20993666",
+      "sprite_gif": "assets/icons/characters/final_emperor_sprite.gif?v=2080266e",
       "base_name": "Final Emperor",
       "starting_weapons": [
         "Flamberge"
@@ -27066,8 +27066,8 @@ window.VS_DATA = {
     {
       "name": "Dolores",
       "icon": "assets/icons/characters/dolores.png?v=7e889a4c",
-      "sprite_static": "assets/icons/characters/dolores_sprite.png?v=a330c639",
-      "sprite_gif": "assets/icons/characters/dolores_sprite.gif?v=2f08a99d",
+      "sprite_static": "assets/icons/characters/dolores_sprite.png?v=2a3ddbe0",
+      "sprite_gif": "assets/icons/characters/dolores_sprite.gif?v=0b42a2bd",
       "base_name": "Dolores",
       "starting_weapons": [
         "Bullova"
@@ -27171,8 +27171,8 @@ window.VS_DATA = {
     {
       "name": "Macha Alter Ego",
       "icon": "assets/icons/characters/macha_alter_ego.png?v=47d3598e",
-      "sprite_static": "assets/icons/characters/macha_alter_ego_sprite.png?v=f6c614ef",
-      "sprite_gif": "assets/icons/characters/macha_alter_ego_sprite.gif?v=5211fd43",
+      "sprite_static": "assets/icons/characters/macha_alter_ego_sprite.png?v=f2d711c7",
+      "sprite_gif": "assets/icons/characters/macha_alter_ego_sprite.gif?v=ca7fc17b",
       "base_name": "Macha Alter Ego",
       "starting_weapons": [
         "Khukuri",
@@ -27279,8 +27279,8 @@ window.VS_DATA = {
     {
       "name": "Lita Caryx",
       "icon": "assets/icons/characters/lita_caryx.png?v=b0728b2d",
-      "sprite_static": "assets/icons/characters/lita_caryx_sprite.png?v=ebee6852",
-      "sprite_gif": "assets/icons/characters/lita_caryx_sprite.gif?v=d55cb80b",
+      "sprite_static": "assets/icons/characters/lita_caryx_sprite.png?v=e4d74f54",
+      "sprite_gif": "assets/icons/characters/lita_caryx_sprite.gif?v=ca0ce5a7",
       "base_name": "Lita Caryx",
       "starting_weapons": [
         "Glaive"
@@ -27378,8 +27378,8 @@ window.VS_DATA = {
     {
       "name": "Kugutsu (Musashi)",
       "icon": "assets/icons/characters/kugutsu_musashi.png?v=be833bd4",
-      "sprite_static": "assets/icons/characters/kugutsu_musashi_sprite.png?v=3b68e4a8",
-      "sprite_gif": "assets/icons/characters/kugutsu_musashi_sprite.gif?v=ba4c5a2f",
+      "sprite_static": "assets/icons/characters/kugutsu_musashi_sprite.png?v=a90bc787",
+      "sprite_gif": "assets/icons/characters/kugutsu_musashi_sprite.gif?v=0ff2bf6c",
       "base_name": "Kugutsu",
       "starting_weapons": [
         "Twin Dragon"
@@ -27489,8 +27489,8 @@ window.VS_DATA = {
     {
       "name": "Kugutsu (Komachi)",
       "icon": "assets/icons/characters/kugutsu_komachi.png?v=c7a2ead7",
-      "sprite_static": "assets/icons/characters/kugutsu_komachi_sprite.png?v=1ee08b30",
-      "sprite_gif": "assets/icons/characters/kugutsu_komachi_sprite.gif?v=377a658b",
+      "sprite_static": "assets/icons/characters/kugutsu_komachi_sprite.png?v=a90bc787",
+      "sprite_gif": "assets/icons/characters/kugutsu_komachi_sprite.gif?v=0ff2bf6c",
       "base_name": "Kugutsu",
       "starting_weapons": [
         "Khukuri"
@@ -27600,8 +27600,8 @@ window.VS_DATA = {
     {
       "name": "Kugutsu (Boh)",
       "icon": "assets/icons/characters/kugutsu_boh.png?v=2fa640be",
-      "sprite_static": "assets/icons/characters/kugutsu_boh_sprite.png?v=fe3d7fc4",
-      "sprite_gif": "assets/icons/characters/kugutsu_boh_sprite.gif?v=2658b26a",
+      "sprite_static": "assets/icons/characters/kugutsu_boh_sprite.png?v=a90bc787",
+      "sprite_gif": "assets/icons/characters/kugutsu_boh_sprite.gif?v=0ff2bf6c",
       "base_name": "Kugutsu",
       "starting_weapons": [
         "Eagle Gun"
@@ -27711,8 +27711,8 @@ window.VS_DATA = {
     {
       "name": "Kugutsu (Sukune)",
       "icon": "assets/icons/characters/kugutsu_sukune.png?v=527d34c5",
-      "sprite_static": "assets/icons/characters/kugutsu_sukune_sprite.png?v=73495a08",
-      "sprite_gif": "assets/icons/characters/kugutsu_sukune_sprite.gif?v=eea7b668",
+      "sprite_static": "assets/icons/characters/kugutsu_sukune_sprite.png?v=a90bc787",
+      "sprite_gif": "assets/icons/characters/kugutsu_sukune_sprite.gif?v=0ff2bf6c",
       "base_name": "Kugutsu",
       "starting_weapons": [
         "Punch"
@@ -27822,8 +27822,8 @@ window.VS_DATA = {
     {
       "name": "Mr. S",
       "icon": "assets/icons/characters/mr._s.png?v=4831a3ac",
-      "sprite_static": "assets/icons/characters/mr._s_sprite.png?v=68c33a6f",
-      "sprite_gif": "assets/icons/characters/mr._s_sprite.gif?v=8c2df9f4",
+      "sprite_static": "assets/icons/characters/mr._s_sprite.png?v=9fa76833",
+      "sprite_gif": "assets/icons/characters/mr._s_sprite.gif?v=55a25ca2",
       "base_name": "Mr. S",
       "starting_weapons": [
         "Intuition"
@@ -27928,8 +27928,8 @@ window.VS_DATA = {
     {
       "name": "Lolo, Hiss, Meow, and Purr",
       "icon": "assets/icons/characters/lolo_hiss_meow_and_purr.png?v=54d692e1",
-      "sprite_static": "assets/icons/characters/lolo_hiss_meow_and_purr_sprite.png?v=7eb5fcf9",
-      "sprite_gif": "assets/icons/characters/lolo_hiss_meow_and_purr_sprite.gif?v=1b360e37",
+      "sprite_static": "assets/icons/characters/lolo_hiss_meow_and_purr_sprite.png?v=caa664ec",
+      "sprite_gif": "assets/icons/characters/lolo_hiss_meow_and_purr_sprite.gif?v=b4bf035a",
       "base_name": "Lolo, Hiss, Meow, and Purr",
       "starting_weapons": [],
       "hidden_items": [],
@@ -28035,8 +28035,8 @@ window.VS_DATA = {
     {
       "name": "Kina",
       "icon": "assets/icons/characters/kina.png?v=44feb12a",
-      "sprite_static": "assets/icons/characters/kina_sprite.png?v=8fcd1feb",
-      "sprite_gif": "assets/icons/characters/kina_sprite.gif?v=1b2feea8",
+      "sprite_static": "assets/icons/characters/kina_sprite.png?v=3adb2796",
+      "sprite_gif": "assets/icons/characters/kina_sprite.gif?v=bafe83a3",
       "base_name": "Kina",
       "starting_weapons": [],
       "hidden_items": [],
@@ -28148,8 +28148,8 @@ window.VS_DATA = {
     {
       "name": "Imakoo",
       "icon": "assets/icons/characters/imakoo.png?v=f4efd8c2",
-      "sprite_static": "assets/icons/characters/imakoo_sprite.png?v=f14e1ae3",
-      "sprite_gif": "assets/icons/characters/imakoo_sprite.gif?v=202043a8",
+      "sprite_static": "assets/icons/characters/imakoo_sprite.png?v=f1ac455f",
+      "sprite_gif": "assets/icons/characters/imakoo_sprite.gif?v=1efbc358",
       "base_name": "Imakoo",
       "starting_weapons": [],
       "hidden_items": [],
@@ -28249,8 +28249,8 @@ window.VS_DATA = {
     {
       "name": "Malevolent Door Spirit",
       "icon": "assets/icons/characters/malevolent_door_spirit.png?v=ac71086d",
-      "sprite_static": "assets/icons/characters/malevolent_door_spirit_sprite.png?v=40725dde",
-      "sprite_gif": "assets/icons/characters/malevolent_door_spirit_sprite.gif?v=e7f536e2",
+      "sprite_static": "assets/icons/characters/malevolent_door_spirit_sprite.png?v=a2d549fc",
+      "sprite_gif": "assets/icons/characters/malevolent_door_spirit_sprite.gif?v=f02fc14f",
       "base_name": "Malevolent Door Spirit",
       "starting_weapons": [
         "Blood Chalice"
@@ -28333,8 +28333,8 @@ window.VS_DATA = {
     {
       "name": "Jimbo",
       "icon": "assets/icons/characters/jimbo.png?v=683b9fdd",
-      "sprite_static": "assets/icons/characters/jimbo_sprite.png?v=4419ce0b",
-      "sprite_gif": "assets/icons/characters/jimbo_sprite.gif?v=759bc640",
+      "sprite_static": "assets/icons/characters/jimbo_sprite.png?v=89ecd169",
+      "sprite_gif": "assets/icons/characters/jimbo_sprite.gif?v=71becb6e",
       "base_name": "Jimbo",
       "starting_weapons": [
         "Infernolatro"
@@ -28399,8 +28399,8 @@ window.VS_DATA = {
     {
       "name": "Canio",
       "icon": "assets/icons/characters/canio.png?v=2d003434",
-      "sprite_static": "assets/icons/characters/canio_sprite.png?v=111855c4",
-      "sprite_gif": "assets/icons/characters/canio_sprite.gif?v=f8ae8843",
+      "sprite_static": "assets/icons/characters/canio_sprite.png?v=aa412d33",
+      "sprite_gif": "assets/icons/characters/canio_sprite.gif?v=e801cd64",
       "base_name": "Canio",
       "starting_weapons": [
         "Fibonacci Spritz"
@@ -28461,8 +28461,8 @@ window.VS_DATA = {
     {
       "name": "Chicot",
       "icon": "assets/icons/characters/chicot.png?v=b6b5ba30",
-      "sprite_static": "assets/icons/characters/chicot_sprite.png?v=d5021628",
-      "sprite_gif": "assets/icons/characters/chicot_sprite.gif?v=06cd9504",
+      "sprite_static": "assets/icons/characters/chicot_sprite.png?v=c67dd6d9",
+      "sprite_gif": "assets/icons/characters/chicot_sprite.gif?v=dce1921a",
       "base_name": "Chicot",
       "starting_weapons": [
         "Gros Michel"
@@ -28514,8 +28514,8 @@ window.VS_DATA = {
     {
       "name": "Perkeo",
       "icon": "assets/icons/characters/perkeo.png?v=b883ed75",
-      "sprite_static": "assets/icons/characters/perkeo_sprite.png?v=8ea1a91d",
-      "sprite_gif": "assets/icons/characters/perkeo_sprite.gif?v=1e38e14b",
+      "sprite_static": "assets/icons/characters/perkeo_sprite.png?v=72269558",
+      "sprite_gif": "assets/icons/characters/perkeo_sprite.gif?v=7cc17a1f",
       "base_name": "Perkeo",
       "starting_weapons": [
         "Celestial Booster"
