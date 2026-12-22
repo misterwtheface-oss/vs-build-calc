@@ -5844,7 +5844,7 @@ window.VS_DATA = {
       "max_items": [],
       "starting_arcana": null,
       "description": "Recovery also multiplies all healing sources. Over-healing slightly increases Max Health.",
-      "effect_clarifications": "Gains 0.2 Max Health when overhealing. Healing multiplier applies to healing sources that are exempt from the Recovery multiplier. With Pearl Megatama, changes form when Argent Flow is evolved gaining 80% Move Speed, 100% Might, -20% Cooldown, 10% Luck and becoming invincible for the remainder of the run. Disappears when the time limit is reached.",
+      "effect_clarifications": "Gains 0.2 Max Health when overhealing. Healing multiplier applies to healing sources that are exempt from the Recovery multiplier. With Pearl magatama, changes form when Argent Flow is evolved gaining 80% Move Speed, 100% Might, -20% Cooldown, 10% Luck and becoming invincible for the remainder of the run. Disappears when the time limit is reached.",
       "notes": "",
       "affinity_groups": [
         {
@@ -6763,12 +6763,12 @@ window.VS_DATA = {
       "base_name": "Gekkojin",
       "starting_weapons": [
         "LunarMight",
-        "Pearl Megatama"
+        "Pearl magatama"
       ],
       "hidden_items": [],
       "max_items": [],
       "starting_arcana": null,
-      "description": "Recovers HP instead of receiving damage, but disappears after reaching the current Time Limit. Starts with a Pearl Megatama.",
+      "description": "Recovers HP instead of receiving damage, but disappears after reaching the current Time Limit. Starts with a Pearl magatama.",
       "effect_clarifications": "",
       "notes": "",
       "affinity_groups": [
@@ -6826,12 +6826,12 @@ window.VS_DATA = {
       "base_name": "Gekkojin",
       "starting_weapons": [
         "LunarSight",
-        "Pearl Megatama"
+        "Pearl magatama"
       ],
       "hidden_items": [],
       "max_items": [],
       "starting_arcana": null,
-      "description": "Recovers HP instead of receiving damage, but disappears after reaching the current Time Limit. Starts with a Pearl Megatama.",
+      "description": "Recovers HP instead of receiving damage, but disappears after reaching the current Time Limit. Starts with a Pearl magatama.",
       "effect_clarifications": "",
       "notes": "",
       "affinity_groups": [
@@ -6889,12 +6889,12 @@ window.VS_DATA = {
       "base_name": "Gekkojin",
       "starting_weapons": [
         "LunarBight",
-        "Pearl Megatama"
+        "Pearl magatama"
       ],
       "hidden_items": [],
       "max_items": [],
       "starting_arcana": null,
-      "description": "Recovers HP instead of receiving damage, but disappears after reaching the current Time Limit. Starts with a Pearl Megatama.",
+      "description": "Recovers HP instead of receiving damage, but disappears after reaching the current Time Limit. Starts with a Pearl magatama.",
       "effect_clarifications": "",
       "notes": "",
       "affinity_groups": [
@@ -65773,8 +65773,8 @@ window.VS_DATA = {
       "grants": []
     },
     {
-      "name": "Pearl Megatama",
-      "icon": "assets/icons/passives/pearl_megatama.png?v=bde0003d",
+      "name": "Pearl magatama",
+      "icon": "assets/icons/passives/pearl_magatama.png?v=bde0003d",
       "max_level": 6,
       "rarity": 0,
       "description": "Gift. Will provide bonus Recovery and Revivals in exchange for Greed. Fully heals.",
@@ -74790,7 +74790,7 @@ window.VS_DATA = {
         "passives": [
           "Pummarola",
           "Metaglio Left",
-          "Pearl Megatama"
+          "Pearl magatama"
         ],
         "characters": [
           "(Retired) Poe Ratcho",
@@ -74898,7 +74898,7 @@ window.VS_DATA = {
         ],
         "passives": [
           "Tirajisú",
-          "Pearl Megatama",
+          "Pearl magatama",
           "Academy Badge",
           "Weapon Power-Up"
         ],
@@ -76561,7 +76561,7 @@ window.VS_DATA = {
     "LunarFlight",
     "Night Sword",
     "Muramasa",
-    "Pearl Megatama",
+    "Pearl magatama",
     "Scarlet Needle",
     "Cardinal Rain",
     "Ashella",
@@ -80979,7 +80979,7 @@ window.VS_DATA = {
         "108 Bocce",
         "108 Responsive Prayers",
         "Descent into Misery",
-        "Pearl Megatama",
+        "Pearl magatama",
         "Velvet Dodecahedron",
         "Attractorb",
         "Duplicator",

@@ -1807,7 +1807,7 @@
   <div id="overlay-root" class="hidden"></div>
   <div id="detail-overlay-root" class="hidden"></div>
 
-  <script src="data/data.js?v=aba2a870"></script>
+  <script src="data/data.js?v=b3e1a152"></script>
   <script src="builds/builds.js?v=8b3a3eae"></script>
   <script src="builds/validate.js?v=9b17f076"></script>
   <script>
@@ -1910,6 +1910,11 @@
     builds: { active: false, user: [], charScope: null, hideFeatured: false },
   };
 
+  // Item names renamed to the game's own (loc) spelling. Saved builds and collection marks store
+  // names, so anything loaded from storage or a shared build is mapped through this first.
+  const RENAMED_ITEMS = { 'Pearl Megatama': 'Pearl magatama' };
+  const renamedItem = v => (typeof v === 'string' && RENAMED_ITEMS[v]) || v;
+
   // ── Collection persistence (localStorage; first persisted state in the app) ──
   const COLLECTION_STORAGE_KEY = 'vsbc.collection';
   function saveCollection() {
@@ -1935,7 +1940,7 @@
       const u = data.unowned || {};
       state.collection.unowned = {
         weapons:    new Set(Array.isArray(u.weapons)    ? u.weapons    : []),
-        passives:   new Set(Array.isArray(u.passives)   ? u.passives   : []),
+        passives:   new Set(Array.isArray(u.passives)   ? u.passives.map(renamedItem) : []),
         characters: new Set(Array.isArray(u.characters) ? u.characters : []),
         arcana:     new Set(Array.isArray(u.arcana)     ? u.arcana     : []),
       };
@@ -2038,6 +2043,7 @@
       showToast('Unsupported build format', 'warn');
       return;
     }
+    build = JSON.parse(JSON.stringify(build), (k, v) => renamedItem(v));
     const missing = [];
     const resolve = (name, fn) => {
       if (name == null) return null;
@@ -6728,7 +6734,7 @@
   // they're always available (not stage-gated) and ARE persisted in saved builds (they aren't
   // re-derivable on load), so they flow through the passivesExtra save/load path — hence a
   // separate predicate from itemProvidedFree rather than folding them into it.
-  const GIFT_PASSIVES = new Set(['Velvet Dodecahedron', 'Pearl Megatama']);
+  const GIFT_PASSIVES = new Set(['Velvet Dodecahedron', 'Pearl magatama']);
   const isGiftPassive = name => GIFT_PASSIVES.has(name);
   const ACADEMY_BADGE = 'Academy Badge';
   const ACADEMY_CHARS = ['Eleanor Uziron', 'Maruto Cuts', 'Keitha Muort'];

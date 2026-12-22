@@ -5130,10 +5130,10 @@
    "frame": "frameB",
    "frame_from": "default (SetData)"
   },
-  "passive:Pearl Megatama": {
+  "passive:Pearl magatama": {
    "kind": "passive",
-   "name": "Pearl Megatama",
-   "file": "assets/icons/passives/pearl_megatama.png",
+   "name": "Pearl magatama",
+   "file": "assets/icons/passives/pearl_magatama.png",
    "id": "PEARLMAGATAMA",
    "source": "WeaponData",
    "texture": "tps_lossless_icons",

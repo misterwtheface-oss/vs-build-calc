@@ -1,8 +1,6 @@
 {
   "_comment": "Curated app-name -> WID dispositions for the datamine join (MIGRATION_PLAN.md Phase 1). \"aliases\" force an app display-name to a specific WID (overrides auto-matching). \"app_only\" are app editorial/pickup entries with NO datamine weapon-stats (excluded from the factual pipeline, no warning). \"collision_overrides\" pin an ambiguous shared real_name to a chosen WID.",
-  "aliases": {
-    "Pearl Megatama": "PEARLMAGATAMA"
-  },
+  "aliases": {},
   "collision_overrides": {},
   "app_only": [
     "Barrier",
