@@ -8,7 +8,7 @@
  *   1. freshness  — extract vs the installed game (datamine-version.mjs) and the decompile's
  *                   GameAssembly.dll vs the installed one. A stale source stops the run unless
  *                   --allow-stale: drift found against an old extract is patch skew, not a bug.
- *   2. generate   — gen-bridge → validate-loc-names → gen-factual → gen-char-factual (dry-run report;
+ *   2. generate   — gen-bridge → validate-loc-names → gen-factual → gen-char-factual → icon manifest (dry-run report;
  *                   --write regenerates data/generated/* and records the datamine stamp).
  *   3. diff       — verify-data --summary: strict build into a temp file, diffed against the committed
  *                   data/data.js. Never writes data.js; shipping a delta stays a signed-off step
@@ -73,6 +73,7 @@ if (stale && !allowStale) {
     const r = node(g, ...w);
     genOk = step(g, r.ok, lastLine(r.out)) && genOk;
   }
+  { const r = node('icons-from-game.mjs', '--manifest', ...w); genOk = step('icon manifest', r.ok, lastLine(r.out)) && genOk; }
   if (doWrite && genOk && !stale) { const r = node('datamine-version.mjs', '--write'); step('datamine stamp recorded', r.ok, lastLine(r.out)); }
   // 3. diff against the shipped data.js
   const v = node('verify-data.mjs', '--summary');
