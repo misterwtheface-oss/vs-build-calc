@@ -34,6 +34,7 @@
  *                                                       guessed; run by tools/rebuild.mjs)
  *   node tools/icons-from-game.mjs --render [<dir>]     compose every manifest tile into <dir> (default .review/tiles)
  *   node tools/icons-from-game.mjs --apply [<dir>]      copy every rendered tile from <dir> onto its app icon path
+ *   node tools/icons-from-game.mjs --unrouted           app images (data.js + index.html refs) the manifest does not make
  *
  * Composition runs in tools/datamine/sprite_tiles.py (kit); sheet rects in tools/datamine/unity_sprites.py.
  */
@@ -92,7 +93,7 @@ const EVOLVED = {
 };
 
 const args = process.argv.slice(2);
-if (!args.length) { console.error('usage: node tools/icons-from-game.mjs --manifest [--write] | --render [dir] | --apply [dir]'); process.exit(2); }
+if (!args.length) { console.error('usage: node tools/icons-from-game.mjs --manifest [--write] | --render [dir] | --apply [dir] | --unrouted'); process.exit(2); }
 
 const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
 // ARCANA_DATA.txt is the game's lenient JSON: // comment lines and trailing commas
@@ -415,7 +416,20 @@ function apply(dir) {
   console.log(`applied ${n} files from ${rel(dir)}`);
 }
 
+// Asset-route burn-down (ASSET_ROUTE.md § Open): every image path data.js / index.html reference that no manifest tile
+// writes (file, gif, card), grouped by folder.
+function unrouted() {
+  const made = new Set(Object.values(readJson(MANIFEST).tiles).flatMap(t => [t.file, t.gif, t.card?.file]).filter(Boolean));
+  const src = ['data/data.js', 'index.html'].map(f => readFileSync(join(REPO_ROOT, f), 'utf8')).join('\n');
+  const used = new Set([...src.matchAll(/assets\/[^"'?\s)]+\.(?:png|gif|jpg|webp|svg)/g)].map(m => m[0]));
+  const left = [...used].filter(f => !made.has(f)), byDir = {};
+  for (const f of left) (byDir[f.slice(0, f.lastIndexOf('/'))] ??= []).push(f.slice(f.lastIndexOf('/') + 1));
+  console.log(`app images: ${used.size}, from the game route: ${used.size - left.length}, not yet: ${left.length}`);
+  for (const [d, l] of Object.entries(byDir)) console.log(`  ${d} (${l.length}): ${l.slice(0, 8).join(', ')}${l.length > 8 ? ', …' : ''}`);
+}
+
 if (args[0] === '--manifest') buildManifest();
 else if (args[0] === '--render') render(join(REPO_ROOT, args[1] ?? '.review/tiles'));
 else if (args[0] === '--apply') apply(join(REPO_ROOT, args[1] ?? '.review/tiles'));
+else if (args[0] === '--unrouted') unrouted();
 else { console.error(`unknown mode ${args[0]}`); process.exit(2); }
