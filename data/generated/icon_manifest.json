@@ -17047,6 +17047,482 @@
      "frame_from": "collectionFrame"
     }
    }
+  },
+  "stage:Mad Forest": {
+   "kind": "stage",
+   "name": "Mad Forest",
+   "file": "assets/icons/stages/mad_forest.png",
+   "id": "FOREST",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_forest",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Mad Forest"
+   }
+  },
+  "stage:Inlaid Library": {
+   "kind": "stage",
+   "name": "Inlaid Library",
+   "file": "assets/icons/stages/inlaid_library.png",
+   "id": "LIBRARY",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_library",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Inlaid Library"
+   }
+  },
+  "stage:Dairy Plant": {
+   "kind": "stage",
+   "name": "Dairy Plant",
+   "file": "assets/icons/stages/dairy_plant.png",
+   "id": "WAREHOUSE",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_plant",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Dairy Plant"
+   }
+  },
+  "stage:Gallo Tower": {
+   "kind": "stage",
+   "name": "Gallo Tower",
+   "file": "assets/icons/stages/gallo_tower.png",
+   "id": "TOWER",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_tower",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Gallo Tower"
+   }
+  },
+  "stage:Cappella Magna": {
+   "kind": "stage",
+   "name": "Cappella Magna",
+   "file": "assets/icons/stages/cappella_magna.png",
+   "id": "CHAPEL",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_chapel",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Cappella Magna"
+   }
+  },
+  "stage:Il Molise": {
+   "kind": "stage",
+   "name": "Il Molise",
+   "file": "assets/icons/stages/il_molise.png",
+   "id": "MOLISE",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_molise",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Il Molise"
+   }
+  },
+  "stage:Moongolow": {
+   "kind": "stage",
+   "name": "Moongolow",
+   "file": "assets/icons/stages/moongolow.png",
+   "id": "SINKING",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_water",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Moongolow"
+   }
+  },
+  "stage:Holy Forbidden": {
+   "kind": "stage",
+   "name": "Holy Forbidden",
+   "file": "assets/icons/stages/holy_forbidden.png",
+   "id": "STAGEX",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_x",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Holy Forbidden"
+   }
+  },
+  "stage:Green Acres": {
+   "kind": "stage",
+   "name": "Green Acres",
+   "file": "assets/icons/stages/green_acres.png",
+   "id": "GREENACRES",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_green",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Green Acres"
+   }
+  },
+  "stage:The Bone Zone": {
+   "kind": "stage",
+   "name": "The Bone Zone",
+   "file": "assets/icons/stages/the_bone_zone.png",
+   "id": "BONEZONE",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_bone",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "The Bone Zone"
+   }
+  },
+  "stage:Boss Rash": {
+   "kind": "stage",
+   "name": "Boss Rash",
+   "file": "assets/icons/stages/boss_rash.png",
+   "id": "RASH",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_rash",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Boss Rash"
+   }
+  },
+  "stage:Whiteout": {
+   "kind": "stage",
+   "name": "Whiteout",
+   "file": "assets/icons/stages/whiteout.png",
+   "id": "WHITEOUT",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_whiteout",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Whiteout"
+   }
+  },
+  "stage:The Lycaeum": {
+   "kind": "stage",
+   "name": "The Lycaeum",
+   "file": "assets/icons/stages/the_lycaeum.png",
+   "id": "EX_LYCAEUM",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_lycaeum",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "The Lycaeum"
+   }
+  },
+  "stage:The Coop": {
+   "kind": "stage",
+   "name": "The Coop",
+   "file": "assets/icons/stages/the_coop.png",
+   "id": "COOP",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_thecoop",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "The Coop"
+   }
+  },
+  "stage:Space 54": {
+   "kind": "stage",
+   "name": "Space 54",
+   "file": "assets/icons/stages/space_54.png",
+   "id": "SPAZIE",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_spazie",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Space 54"
+   }
+  },
+  "stage:Carlo Cart": {
+   "kind": "stage",
+   "name": "Carlo Cart",
+   "file": "assets/icons/stages/carlo_cart.png",
+   "id": "CARLOCART",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_carlocart",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Carlo Cart"
+   }
+  },
+  "stage:Laborratory": {
+   "kind": "stage",
+   "name": "Laborratory",
+   "file": "assets/icons/stages/laborratory.png",
+   "id": "LABORRATORY",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_laborratory",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Laborratory"
+   }
+  },
+  "stage:Westwoods": {
+   "kind": "stage",
+   "name": "Westwoods",
+   "file": "assets/icons/stages/westwoods.png",
+   "id": "EX_WESTWOODS",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_westwoods",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Westwoods"
+   }
+  },
+  "stage:Bat Country": {
+   "kind": "stage",
+   "name": "Bat Country",
+   "file": "assets/icons/stages/bat_country.png",
+   "id": "BATCOUNTRY",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_batcountry",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Bat Country"
+   }
+  },
+  "stage:Astral Stair": {
+   "kind": "stage",
+   "name": "Astral Stair",
+   "file": "assets/icons/stages/astral_stair.png",
+   "id": "ASTRALSTAIR",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_astralstair",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Astral Stair"
+   }
+  },
+  "stage:Mazerella": {
+   "kind": "stage",
+   "name": "Mazerella",
+   "file": "assets/icons/stages/mazerella.png",
+   "id": "EX_MAZERELLA",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_mazerella",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Mazerella"
+   }
+  },
+  "stage:Tiny Bridge": {
+   "kind": "stage",
+   "name": "Tiny Bridge",
+   "file": "assets/icons/stages/tiny_bridge.png",
+   "id": "TOWERBRIDGE",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_bridge",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Tiny Bridge"
+   }
+  },
+  "stage:Eudaimonia Machine": {
+   "kind": "stage",
+   "name": "Eudaimonia Machine",
+   "file": "assets/icons/stages/eudaimonia_machine.png",
+   "id": "MACHINE",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_machine",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Eudaimonia M."
+   }
+  },
+  "stage:Room 1665": {
+   "kind": "stage",
+   "name": "Room 1665",
+   "file": "assets/icons/stages/room_1665.png",
+   "id": "DEVILROOM",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_kagero",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Room 1665"
+   }
+  },
+  "stage:Mt.Moonspell": {
+   "kind": "stage",
+   "name": "Mt.Moonspell",
+   "file": "assets/icons/stages/mt.moonspell.png",
+   "id": "MOONSPELL",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_moonspell",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Mt.Moonspell"
+   }
+  },
+  "stage:Red Moon Manor": {
+   "kind": "stage",
+   "name": "Red Moon Manor",
+   "file": "assets/icons/stages/red_moon_manor.png",
+   "id": "BMN_BLOODMOON",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_bloodmoon",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Red Moon Manor"
+   }
+  },
+  "stage:Lake Foscari": {
+   "kind": "stage",
+   "name": "Lake Foscari",
+   "file": "assets/icons/stages/lake_foscari.png",
+   "id": "FOSCARI",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_foscari",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Lake Foscari"
+   }
+  },
+  "stage:Abyss Foscari": {
+   "kind": "stage",
+   "name": "Abyss Foscari",
+   "file": "assets/icons/stages/abyss_foscari.png",
+   "id": "FOSCARI2",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_foscari2",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Abyss Foscari"
+   }
+  },
+  "stage:Polus Replica": {
+   "kind": "stage",
+   "name": "Polus Replica",
+   "file": "assets/icons/stages/polus_replica.png",
+   "id": "POLUS",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_chalcedony",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Polus Replica"
+   }
+  },
+  "stage:Neo Galuga": {
+   "kind": "stage",
+   "name": "Neo Galuga",
+   "file": "assets/icons/stages/neo_galuga.png",
+   "id": "FB_GALUGA",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_cityjungle",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Neo Galuga"
+   }
+  },
+  "stage:Hectic Highway": {
+   "kind": "stage",
+   "name": "Hectic Highway",
+   "file": "assets/icons/stages/hectic_highway.png",
+   "id": "FB_HIGHWAY",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_highway",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Hectic Highway "
+   }
+  },
+  "stage:Ode to Castlevania": {
+   "kind": "stage",
+   "name": "Ode to Castlevania",
+   "file": "assets/icons/stages/ode_to_castlevania.png",
+   "id": "TP_CASTLE",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_odetocastlevania",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Ode to Castlevania"
+   }
+  },
+  "stage:Emerald Diorama": {
+   "kind": "stage",
+   "name": "Emerald Diorama",
+   "file": "assets/icons/stages/emerald_diorama.png",
+   "id": "EMERALD",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_EmeraldDiorama",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Emerald Diorama"
+   }
+  },
+  "stage:Ante Chamber": {
+   "kind": "stage",
+   "name": "Ante Chamber",
+   "file": "assets/icons/stages/ante_chamber.png",
+   "id": "LEM_CHAMBER",
+   "source": "StageData",
+   "texture": "UI_StageIcons",
+   "sprite": "stage_BufoonSchool",
+   "frame": null,
+   "frame_from": "stage select (StageItemUI)",
+   "stage": {
+    "name": "Ante Chamber"
+   }
   }
  }
 }

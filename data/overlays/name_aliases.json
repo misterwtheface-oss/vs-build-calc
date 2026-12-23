@@ -2,6 +2,10 @@
   "_comment": "Curated app-name -> WID dispositions for the datamine join (MIGRATION_PLAN.md Phase 1). \"aliases\" force an app display-name to a specific WID (overrides auto-matching). \"app_only\" are app editorial/pickup entries with NO datamine weapon-stats (excluded from the factual pipeline, no warning). \"collision_overrides\" pin an ambiguous shared real_name to a chosen WID.",
   "aliases": {},
   "_character_aliases": "App character name -> CharacterData id (or id/SKINTYPE) where the game's names differ or also match hidden follower records; read by tools/icons-from-game.mjs.",
+  "_stage_aliases": "App stage name -> StageData id where the game's stage-select name differs (the card shows the game's text).",
+  "stage_aliases": {
+    "Eudaimonia Machine": "MACHINE"
+  },
   "character_aliases": {
     "Mask of the Red Death": "NOSTRO",
     "Bats Bats Bats": "BATSBATSBATS",

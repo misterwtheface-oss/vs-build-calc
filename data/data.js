@@ -80614,7 +80614,7 @@ window.VS_DATA = {
   "stages": [
     {
       "name": "Mad Forest",
-      "icon": "assets/icons/stages/mad_forest.png?v=846ead33",
+      "icon": "assets/icons/stages/mad_forest.png?v=2a9c0fd7",
       "description": "Once a thriving haven, now a dumping ground for evil. A vampire is said to be the root of this evil, but we can find only mayhem and roast chicken.",
       "items": [
         "Skull O'Maniac",
@@ -80631,7 +80631,7 @@ window.VS_DATA = {
     },
     {
       "name": "Inlaid Library",
-      "icon": "assets/icons/stages/inlaid_library.png?v=95c339b3",
+      "icon": "assets/icons/stages/inlaid_library.png?v=27cefe30",
       "description": "The Futile Scribe was cursed to know all and understand nothing. His endless library may gift us insight... or damnation. A mask of stone whispers endlessly within.",
       "items": [
         "Empty Tome",
@@ -80645,7 +80645,7 @@ window.VS_DATA = {
     },
     {
       "name": "Dairy Plant",
-      "icon": "assets/icons/stages/dairy_plant.png?v=60e21d10",
+      "icon": "assets/icons/stages/dairy_plant.png?v=63c66506",
       "description": "The birthplace of Milk Magic churns with chaos. Here, it's not just blood that curdles. A secret map awaits the hero brave enough to enter this overthrown factory.",
       "items": [
         "Attractorb",
@@ -80661,7 +80661,7 @@ window.VS_DATA = {
     },
     {
       "name": "Gallo Tower",
-      "icon": "assets/icons/stages/gallo_tower.png?v=e69e38d4",
+      "icon": "assets/icons/stages/gallo_tower.png?v=5e7df9a0",
       "description": "An edifice of science and sorcery where horror was made manifest in the name of progress. Its many artifacts and experiments may lead us to what we seek.",
       "items": [
         "Bracer",
@@ -80675,7 +80675,7 @@ window.VS_DATA = {
     },
     {
       "name": "Cappella Magna",
-      "icon": "assets/icons/stages/cappella_magna.png?v=29fc6b98",
+      "icon": "assets/icons/stages/cappella_magna.png?v=6227acc4",
       "description": "Conceited were they that ruled from so high yet stooped so low. This nexus of debased purity is the perfect place to find a vampire. Probably.",
       "items": [
         "Crown",
@@ -80690,7 +80690,7 @@ window.VS_DATA = {
     },
     {
       "name": "Il Molise",
-      "icon": "assets/icons/stages/il_molise.png?v=27876f42",
+      "icon": "assets/icons/stages/il_molise.png?v=dc63b7b4",
       "description": "The flowers seem to sing here, calling out to weary heroes. Is such an unspoilt place even real? Does it matter? Is there roast chicken?",
       "items": [
         "Silver Ring",
@@ -80702,7 +80702,7 @@ window.VS_DATA = {
     },
     {
       "name": "Moongolow",
-      "icon": "assets/icons/stages/moongolow.png?v=3470dfe2",
+      "icon": "assets/icons/stages/moongolow.png?v=4264019a",
       "description": "Legend tells of a city swallowed by the sea under a full moon's callous watch. Home to mysteries unknown, we ought to see what lies within its walls.",
       "items": [
         "Hollow Heart",
@@ -80730,14 +80730,14 @@ window.VS_DATA = {
     },
     {
       "name": "Holy Forbidden",
-      "icon": "assets/icons/stages/holy_forbidden.png?v=6117e3dc",
+      "icon": "assets/icons/stages/holy_forbidden.png?v=e480f073",
       "description": "Wait, you can see this too? This isn't right...",
       "items": [],
       "conditional": []
     },
     {
       "name": "Green Acres",
-      "icon": "assets/icons/stages/green_acres.png?v=cfd67503",
+      "icon": "assets/icons/stages/green_acres.png?v=df5a6815",
       "description": "Fate changes by the minute in a realm where mortals can only trespass. What rewards wait those who challenge its rules? Treasure? Glory? Poultry?",
       "items": [
         "Silver Ring",
@@ -80749,7 +80749,7 @@ window.VS_DATA = {
     },
     {
       "name": "The Bone Zone",
-      "icon": "assets/icons/stages/the_bone_zone.png?v=e8baf4a1",
+      "icon": "assets/icons/stages/the_bone_zone.png?v=a3e2cadb",
       "description": "Calcified carnage awaits where the dead go to live. If we speak unholy vespers we will open the way, but should we not go home? Have we not dug too deep?",
       "items": [
         "Silver Ring",
@@ -80761,7 +80761,7 @@ window.VS_DATA = {
     },
     {
       "name": "Boss Rash",
-      "icon": "assets/icons/stages/boss_rash.png?v=4369f583",
+      "icon": "assets/icons/stages/boss_rash.png?v=4dfe4fa3",
       "description": "The monsters want entertainment, and if we win their game, the loot is ours for the taking. Let us face these recycled assets and do what we do best... survive!",
       "items": [],
       "conditional": [
@@ -80794,7 +80794,7 @@ window.VS_DATA = {
     },
     {
       "name": "Whiteout",
-      "icon": "assets/icons/stages/whiteout.png?v=5609e2c9",
+      "icon": "assets/icons/stages/whiteout.png?v=b9d81284",
       "description": "Arctic mirages and a slow, constant snowstorm make this great glacier a hostile environment. Nonetheless, the myths of a powerful weapon, a mysterious potion, and a cursed woman who hates hot springs, make for strong lures.",
       "items": [
         "Glass Fandango",
@@ -80810,7 +80810,7 @@ window.VS_DATA = {
     },
     {
       "name": "The Lycaeum",
-      "icon": "assets/icons/stages/the_lycaeum.png?v=0bb8ebe8",
+      "icon": "assets/icons/stages/the_lycaeum.png?v=a8aee40c",
       "description": "Myths are murmured of a school submerged beneath a sunlit lake. In silent depths strange fish survive, while at its peak vile evil thrives.",
       "items": [
         "Attractorb",
@@ -80827,7 +80827,7 @@ window.VS_DATA = {
     },
     {
       "name": "The Coop",
-      "icon": "assets/icons/stages/the_coop.png?v=e6b05629",
+      "icon": "assets/icons/stages/the_coop.png?v=98009a64",
       "description": "A farm for fear itself, the beasts reared here have turned from tasty morsels to terrifying monsters after realising the deadly power of cooperation.",
       "items": [
         "Parm Aegis",
@@ -80841,7 +80841,7 @@ window.VS_DATA = {
     },
     {
       "name": "Space 54",
-      "icon": "assets/icons/stages/space_54.png?v=9d0f3f51",
+      "icon": "assets/icons/stages/space_54.png?v=a682d774",
       "description": "The 54th ritual is complete, and space itself has folded under the weight of an otherworldly will. This veil between cosmic planes is dimensionally misaligned, phasing in unlikely friends, nightmarish foes, and a curio of immense chaotic potential.",
       "items": [
         "Candelabrador",
@@ -80856,14 +80856,14 @@ window.VS_DATA = {
     },
     {
       "name": "Carlo Cart",
-      "icon": "assets/icons/stages/carlo_cart.png?v=ececb511",
+      "icon": "assets/icons/stages/carlo_cart.png?v=a94bf571",
       "description": "Once known as the “King Bible” underground train station, these tunnels beneath the Laborratory now host chaotic, clandestine, and incredibly dangerous go-kart races run by the lizardman King Carlo.",
       "items": [],
       "conditional": []
     },
     {
       "name": "Laborratory",
-      "icon": "assets/icons/stages/laborratory.png?v=0e7be453",
+      "icon": "assets/icons/stages/laborratory.png?v=f2e4dbcf",
       "description": "Formerly the foundry where the famed anti-vampiric weaponologist Santa Ladonna created many trinkets, the Laborratory now lies abandoned. Whispers echo that Santa fled from this makeshift workshop when her experimental alchemy somehow opened a door that was never supposed to be breached.",
       "items": [
         "Santa Javelin",
@@ -80883,7 +80883,7 @@ window.VS_DATA = {
     },
     {
       "name": "Westwoods",
-      "icon": "assets/icons/stages/westwoods.png?v=a4da8f49",
+      "icon": "assets/icons/stages/westwoods.png?v=cec893cc",
       "description": "Greed's gone green. Arcane avarice is transforming these once serene woods into a ghoulish gambling den. Welcome to the Cursino, where you need not be a vampire to fear the stakes.",
       "items": [
         "Magi-Stone",
@@ -80895,7 +80895,7 @@ window.VS_DATA = {
     },
     {
       "name": "Bat Country",
-      "icon": "assets/icons/stages/bat_country.png?v=fbe7895a",
+      "icon": "assets/icons/stages/bat_country.png?v=ab2c2be7",
       "description": "We can't stop here.",
       "items": [
         "Gold Ring"
@@ -80904,7 +80904,7 @@ window.VS_DATA = {
     },
     {
       "name": "Astral Stair",
-      "icon": "assets/icons/stages/astral_stair.png?v=9f4ecf52",
+      "icon": "assets/icons/stages/astral_stair.png?v=21138805",
       "description": "A highway used to reach other worlds and dimensions. It's dangerous to venture through alone, but you probably won't listen to me anyway, will you?",
       "items": [
         "Phiera Der Tuphello",
@@ -80914,7 +80914,7 @@ window.VS_DATA = {
     },
     {
       "name": "Mazerella",
-      "icon": "assets/icons/stages/mazerella.png?v=ee79f068",
+      "icon": "assets/icons/stages/mazerella.png?v=7b0f983f",
       "description": "A lactose labyrinth lies buried in the buttery basement of the Dairy Plant. Home to minotaurs and governed by Trickle-down milkonomics. Grabbing the bull by the horns and cheesing it through this mad maze is the only winning formula.",
       "items": [
         "Axe",
@@ -80932,7 +80932,7 @@ window.VS_DATA = {
     },
     {
       "name": "Tiny Bridge",
-      "icon": "assets/icons/stages/tiny_bridge.png?v=56c68ff1",
+      "icon": "assets/icons/stages/tiny_bridge.png?v=951738de",
       "description": "Two opposing factions abruptly stopped fighting over this little bridge. No doubt the source of this cessation will turn out to be harmless.",
       "items": [
         "Wings",
@@ -80944,21 +80944,21 @@ window.VS_DATA = {
     },
     {
       "name": "Eudaimonia Machine",
-      "icon": "assets/icons/stages/eudaimonia_machine.png?v=0a683c05",
+      "icon": "assets/icons/stages/eudaimonia_machine.png?v=cc6795e1",
       "description": "A space between spaces. The culmination of something, or simply another beginning? Tag, you're it.",
       "items": [],
       "conditional": []
     },
     {
       "name": "Room 1665",
-      "icon": "assets/icons/stages/room_1665.png?v=f433f09e",
+      "icon": "assets/icons/stages/room_1665.png?v=f7388c24",
       "description": "Seemingly bottomless, the down-reaching doors of this huge, infernal contraption open only when fed the blood of monsters. Summoned by the baneful behavior of a long forgotten clan, the unfathomable depths of these haunted halls whisper with a putrid power that yearns for innocent souls to play with.",
       "items": [],
       "conditional": []
     },
     {
       "name": "Mt.Moonspell",
-      "icon": "assets/icons/stages/mt.moonspell.png?v=b12769e7",
+      "icon": "assets/icons/stages/mt.moonspell.png?v=610073e7",
       "description": "Ancestral home of a fallen clan, now overrun by yokai and oni. In this world where the sun doesn't shine, the night is victorious.",
       "items": [
         "Spinach",
@@ -80973,7 +80973,7 @@ window.VS_DATA = {
     },
     {
       "name": "Red Moon Manor",
-      "icon": "assets/icons/stages/red_moon_manor.png?v=31470e7a",
+      "icon": "assets/icons/stages/red_moon_manor.png?v=7ecd4277",
       "description": "The mythical place sought by the vile Bloodmoon Clan, said to hide terrible secrets. The relentless pursuit of immortality of its original founders, through atrocious rituals, spawned awful abominations.",
       "items": [
         "108 Bocce",
@@ -80996,7 +80996,7 @@ window.VS_DATA = {
     },
     {
       "name": "Lake Foscari",
-      "icon": "assets/icons/stages/lake_foscari.png?v=171cbf2b",
+      "icon": "assets/icons/stages/lake_foscari.png?v=94b11d0f",
       "description": "An enchanted forest stuffed with fae mysteries and mythological entities. The perfect place to have an average adventure with zero complications.",
       "items": [
         "Armor",
@@ -81015,7 +81015,7 @@ window.VS_DATA = {
     },
     {
       "name": "Abyss Foscari",
-      "icon": "assets/icons/stages/abyss_foscari.png?v=739372b8",
+      "icon": "assets/icons/stages/abyss_foscari.png?v=19e726ec",
       "description": "Sealed by Luminaire in ancient times to contain the darkness within, these underground ruins are now accessible, but so is the outside world to the evil from the depths.",
       "items": [
         "Armor",
@@ -81034,7 +81034,7 @@ window.VS_DATA = {
     },
     {
       "name": "Polus Replica",
-      "icon": "assets/icons/stages/polus_replica.png?v=9a37fc82",
+      "icon": "assets/icons/stages/polus_replica.png?v=4866c00a",
       "description": "Summoned to a mysterious science station amongst the stars, survival is far from certain. Extraterrestrial evil and inter-dimensional duplicity lurk behind every space rock.",
       "items": [
         "Lifesign Scan",
@@ -81050,7 +81050,7 @@ window.VS_DATA = {
     },
     {
       "name": "Neo Galuga",
-      "icon": "assets/icons/stages/neo_galuga.png?v=5518f00d",
+      "icon": "assets/icons/stages/neo_galuga.png?v=623aed25",
       "description": "Join Contra Force to run and gun across the relentlessly horizontal width of Galuga, from the jungle to Neo City and through the horrors lurking beyond. Let's survive determinedly!",
       "items": [
         "Arcana Treasure Chest",
@@ -81065,14 +81065,14 @@ window.VS_DATA = {
     },
     {
       "name": "Hectic Highway",
-      "icon": "assets/icons/stages/hectic_highway.png?v=4312897f",
+      "icon": "assets/icons/stages/hectic_highway.png?v=1ae943bd",
       "description": "Contra Force, rev your jetbikes – its time to drive fast, and fire faster. Red falcon traitors are invading the C-1 Highway for some treasonable reason, and we need you to defend our crucial infrastructure.",
       "items": [],
       "conditional": []
     },
     {
       "name": "Ode to Castlevania",
-      "icon": "assets/icons/stages/ode_to_castlevania.png?v=99d9d72a",
+      "icon": "assets/icons/stages/ode_to_castlevania.png?v=a3000a52",
       "description": "As myriad humans from all over the world joined their vespers in unison, the forces of chaos resonated and granted them their dark wish. The King of Terror raises yet again, and with him his demon castle: Castlevania.",
       "items": [
         "Sinestro Custos",
@@ -81109,7 +81109,7 @@ window.VS_DATA = {
     },
     {
       "name": "Emerald Diorama",
-      "icon": "assets/icons/stages/emerald_diorama.png?v=c328c9bf",
+      "icon": "assets/icons/stages/emerald_diorama.png?v=3ce14141",
       "description": "A miniature replica of a system of interconnected worlds. Emerald Waves guide travellers to their destined paths.",
       "items": [
         "Emerald Rapture",
@@ -81134,7 +81134,7 @@ window.VS_DATA = {
     },
     {
       "name": "Ante Chamber",
-      "icon": "assets/icons/stages/ante_chamber.png?v=21be3332",
+      "icon": "assets/icons/stages/ante_chamber.png?v=b989960a",
       "description": "Fearsome fools flock to this extradimensional card carnival, where survival is a high-stakes game. The beastly buffoons that prowl this floating funhouse aren’t bluffing, so play your cards right or the joke will be on you.",
       "items": [
         "Outer Saboteur",
