@@ -9,7 +9,7 @@ each divergence is signed off BEFORE Phase 3 flips build-data.mjs to the merged 
 - …crit-capable (critChance/critMul): **191**
 - …with a limit-break table: **342**
 - …sealable = true: **370**
-- app-only (no datamine stats, e.g. pickups/Chaos): **42**
+- app-only (no datamine stats, e.g. pickups/Chaos): **36**
 
 ## rarity discrepancies (app vs datamine): 209
 The app currently defaults many evolved weapons to rarity 0 (the hand-CSV never carried it);
@@ -229,7 +229,7 @@ the datamine has the real value. Datamine wins in Phase 3.
 
 ## category discrepancies (app vs game flags): 0
 
-## level-up text discrepancies: 55 lines on 36 weapons
+## level-up text discrepancies: 34 lines on 33 weapons
 | weapon | lv | app | game |
 |---|---:|---|---|
 | Penshin Fatcha | 1 | A selection of aquatic armaments that can evolve endlessly. (Default) | A selection of aquatic armaments that can evolve endlessly. |
@@ -266,37 +266,10 @@ the datamine has the real value. Datamine wins in Phase 3.
 | Insatiable | 1 | Creates a purple zone with a skull centered slightly above the character. | — |
 | Acquazzone | 1 | Attacks enemies on the lower half of the screen. | — |
 | Shaft Orb | 1 | — | - |
-| Garneton | 2 | — | Fires 1 more projectile. |
-| Garneton | 3 | — | Base Area up by 20%. Base Damage up by 10. |
-| Garneton | 4 | — | Base Area up by 20%. Passes through 1 more enemy. |
-| Garneton | 5 | — | Fires 1 more projectile. |
-| Garneton | 6 | — | Base Area up by 20%. Base Damage up by 10. |
-| Garneton | 7 | — | Base Area up by 20%. Passes through 1 more enemy. |
-| Garneton | 8 | — | Cooldown reduced by 1 seconds. |
-| Mart-Hello | 2 | — | Fires 1 more projectile. |
-| Mart-Hello | 3 | — | Base Damage up by 10. |
-| Mart-Hello | 4 | — | Projectiles bounce 1 more time. Base Damage up by 10. |
-| Mart-Hello | 5 | — | Fires 1 more projectile. |
-| Mart-Hello | 6 | — | Base Damage up by 10. |
-| Mart-Hello | 7 | — | Projectiles bounce 1 more time. Base Damage up by 10. |
-| Mart-Hello | 8 | — | Fires 1 more projectile. |
-| Vergamena | 2 | — | Effect lasts 0.5 seconds longer. Cooldown reduced by 0.5 seconds. |
-| Vergamena | 3 | — | Fires 1 more projectile. Base Damage up by 10. |
-| Vergamena | 4 | — | Base Area up by 15%. Base Speed up by 40%. |
-| Vergamena | 5 | — | Fires 1 more projectile. Base Damage up by 10. |
-| Vergamena | 6 | — | Effect lasts 0.5 seconds longer. Cooldown reduced by 0.5 seconds. |
-| Vergamena | 7 | — | Fires 1 more projectile. Base Damage up by 10. |
-| Vergamena | 8 | — | Base Area up by 15%. Base Speed up by 40%. |
 
-## limit-break discrepancies: 9
+## limit-break discrepancies: 3
 | weapon | app | game |
 |---|---|---|
 | Speculo Anura | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Duration 1 (w100, max 5.0 seconds); Amount 1 (w1, max 10) | — |
 | Horse Cartridge | Might 0.20.05 (w10); Area 0.025 (w5, max 5); Speed 0.05 (w10, max 3); Amount 1 (w1, max 10); Pierce 1 (w5, max 20) | — |
 | Sanctuary | Might 0.025 (w10); Area 0.025 (w5, max 5); Amount 1 (w1, max 10); Duration 100ms (w100, max 5 seconds); Speed 0.05 (w10, max 3) | — |
-| Garneton | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
-| Carnagon Heart | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
-| Mart-Hello | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Pierce +1 (w5, max 10); Amount +1 (w1, max 20) |
-| Hammer-Dah | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Amount +1 (w1, max 20) |
-| Vergamena | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 6000); Amount +1 (w1, max 20) |
-| One Disserting Angel | — | Might +0.5% (w10); Area +2.5% (w10, max 10); Speed +5% (w10, max 3); Duration +100% (w1, max 6000); Amount +1 (w1, max 20) |

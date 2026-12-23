@@ -62829,8 +62829,8 @@ window.VS_DATA = {
       ]
     },
     {
-      "name": "Nduja Fritta Tanto",
-      "icon": "assets/icons/weapons/nduja_fritta_tanto.png?v=956dbafa",
+      "name": "Nduja Fritta",
+      "icon": "assets/icons/weapons/nduja_fritta.png?v=145d7359",
       "sprite": "",
       "category": "Special",
       "method": "Pickup",
@@ -62842,7 +62842,7 @@ window.VS_DATA = {
       "trans_conditions": "",
       "trans_result": null,
       "requirements": [],
-      "final_state": "Nduja Fritta Tanto",
+      "final_state": "Nduja Fritta",
       "ode_category": null,
       "arcana_ratings": {},
       "rarity": 0,
@@ -63142,7 +63142,7 @@ window.VS_DATA = {
     },
     {
       "name": "Friendship Amulet",
-      "icon": "assets/icons/weapons/friendship_amulet.png?v=83bad115",
+      "icon": "assets/icons/weapons/friendship_amulet.png?v=31de7c62",
       "sprite": "",
       "category": "Special",
       "method": "Pickup",
@@ -63497,38 +63497,6 @@ window.VS_DATA = {
       ]
     },
     {
-      "name": "Cheese",
-      "icon": "assets/icons/weapons/cheese.png?v=369f210a",
-      "sprite": "",
-      "category": "Special",
-      "method": "Pickup",
-      "description": "Heals 30 HP, summons werewolves.",
-      "level_ups": [
-        "Heals 30 HP, summons werewolves."
-      ],
-      "limit_break": [],
-      "trans_conditions": "",
-      "trans_result": null,
-      "requirements": [],
-      "final_state": "Cheese",
-      "ode_category": null,
-      "arcana_ratings": {},
-      "rarity": 0,
-      "affinity_groups": [
-        {
-          "key": "primary",
-          "items": [
-            "-"
-          ]
-        }
-      ],
-      "affinity": [
-        "-"
-      ],
-      "conflict": [],
-      "arcana": []
-    },
-    {
       "name": "Corn",
       "icon": "assets/icons/weapons/corn.png?v=22e98b02",
       "sprite": "",
@@ -63659,40 +63627,8 @@ window.VS_DATA = {
       "arcana": []
     },
     {
-      "name": "Lavatrix Machina",
-      "icon": "assets/icons/weapons/lavatrix_machina.png?v=b0ccd65b",
-      "sprite": "",
-      "category": "Special",
-      "method": "Pickup",
-      "description": "All pickups, light sources, and stage items are pulled to the player. Spins enemies around the screen.",
-      "level_ups": [
-        "All pickups, light sources, and stage items are pulled to the player. Spins enemies around the screen."
-      ],
-      "limit_break": [],
-      "trans_conditions": "",
-      "trans_result": null,
-      "requirements": [],
-      "final_state": "Lavatrix Machina",
-      "ode_category": null,
-      "arcana_ratings": {},
-      "rarity": 0,
-      "affinity_groups": [
-        {
-          "key": "primary",
-          "items": [
-            "-"
-          ]
-        }
-      ],
-      "affinity": [
-        "-"
-      ],
-      "conflict": [],
-      "arcana": []
-    },
-    {
       "name": "Little Heart",
-      "icon": "assets/icons/weapons/little_heart.png?v=fe2f6104",
+      "icon": "assets/icons/weapons/little_heart.png?v=2bb86c9f",
       "sprite": "",
       "category": "Special",
       "method": "Pickup",
@@ -63723,38 +63659,6 @@ window.VS_DATA = {
       "arcana": [
         "Victorian Horror (XVIII)"
       ]
-    },
-    {
-      "name": "Pie",
-      "icon": "assets/icons/weapons/pie.png?v=26e6cdf9",
-      "sprite": "",
-      "category": "Special",
-      "method": "Pickup",
-      "description": "Heals 30 HP.",
-      "level_ups": [
-        "Heals 30 HP."
-      ],
-      "limit_break": [],
-      "trans_conditions": "",
-      "trans_result": null,
-      "requirements": [],
-      "final_state": "Pie",
-      "ode_category": null,
-      "arcana_ratings": {},
-      "rarity": 0,
-      "affinity_groups": [
-        {
-          "key": "primary",
-          "items": [
-            "-"
-          ]
-        }
-      ],
-      "affinity": [
-        "-"
-      ],
-      "conflict": [],
-      "arcana": []
     },
     {
       "name": "Scorched Soul",
@@ -63789,40 +63693,8 @@ window.VS_DATA = {
       "arcana": []
     },
     {
-      "name": "Starry Heavens",
-      "icon": "assets/icons/weapons/starry_heavens.png?v=b9fb82bb",
-      "sprite": "",
-      "category": "Special",
-      "method": "Pickup",
-      "description": "All enemies are frozen for 10 seconds and take damage periodically, unable to damage the player. They still move towards the player.",
-      "level_ups": [
-        "All enemies are frozen for 10 seconds and take damage periodically, unable to damage the player. They still move towards the player."
-      ],
-      "limit_break": [],
-      "trans_conditions": "",
-      "trans_result": null,
-      "requirements": [],
-      "final_state": "Starry Heavens",
-      "ode_category": null,
-      "arcana_ratings": {},
-      "rarity": 0,
-      "affinity_groups": [
-        {
-          "key": "primary",
-          "items": [
-            "-"
-          ]
-        }
-      ],
-      "affinity": [
-        "-"
-      ],
-      "conflict": [],
-      "arcana": []
-    },
-    {
       "name": "Survarot",
-      "icon": "assets/icons/weapons/survarot.png?v=96bf3c43",
+      "icon": "assets/icons/weapons/survarot.png?v=6e30fa57",
       "sprite": "",
       "category": "Special",
       "method": "Pickup",
@@ -63835,70 +63707,6 @@ window.VS_DATA = {
       "trans_result": null,
       "requirements": [],
       "final_state": "Survarot",
-      "ode_category": null,
-      "arcana_ratings": {},
-      "rarity": 0,
-      "affinity_groups": [
-        {
-          "key": "primary",
-          "items": [
-            "-"
-          ]
-        }
-      ],
-      "affinity": [
-        "-"
-      ],
-      "conflict": [],
-      "arcana": []
-    },
-    {
-      "name": "Weird Souls Purifier",
-      "icon": "assets/icons/weapons/weird_souls_purifier.png?v=8d2b32aa",
-      "sprite": "",
-      "category": "Special",
-      "method": "Pickup",
-      "description": "Kills all enemies that are not immune to it.",
-      "level_ups": [
-        "Kills all enemies that are not immune to it."
-      ],
-      "limit_break": [],
-      "trans_conditions": "",
-      "trans_result": null,
-      "requirements": [],
-      "final_state": "Weird Souls Purifier",
-      "ode_category": null,
-      "arcana_ratings": {},
-      "rarity": 0,
-      "affinity_groups": [
-        {
-          "key": "primary",
-          "items": [
-            "-"
-          ]
-        }
-      ],
-      "affinity": [
-        "-"
-      ],
-      "conflict": [],
-      "arcana": []
-    },
-    {
-      "name": "World Eater",
-      "icon": "assets/icons/weapons/world_eater.png?v=1dd906ab",
-      "sprite": "",
-      "category": "Special",
-      "method": "Pickup",
-      "description": "Destroys all enemies in sight and turn them into Little Hearts.",
-      "level_ups": [
-        "Destroys all enemies in sight and turn them into Little Hearts."
-      ],
-      "limit_break": [],
-      "trans_conditions": "",
-      "trans_result": null,
-      "requirements": [],
-      "final_state": "World Eater",
       "ode_category": null,
       "arcana_ratings": {},
       "rarity": 0,
@@ -64334,7 +64142,7 @@ window.VS_DATA = {
     },
     {
       "name": "Ruler Sword Body",
-      "icon": "assets/icons/weapons/ruler_sword_body.png?v=62857077",
+      "icon": "assets/icons/weapons/ruler_sword_body.png?v=16af503a",
       "sprite": "",
       "category": "Special",
       "method": "Hidden",
@@ -66283,7 +66091,7 @@ window.VS_DATA = {
         "Nitesco",
         "Anura",
         "Dark Frogamorphosis",
-        "Nduja Fritta Tanto",
+        "Nduja Fritta",
         "Sorbetto"
       ],
       "scaling": [],
@@ -67733,7 +67541,7 @@ window.VS_DATA = {
       "affects_explicit": [
         "Meal Ticket",
         "Floor Chicken",
-        "Nduja Fritta Tanto",
+        "Nduja Fritta",
         "Sorbetto",
         "Wall Chicken"
       ],
@@ -68197,7 +68005,7 @@ window.VS_DATA = {
         "Magnet",
         "Gilded Clover",
         "Gold Finger",
-        "Nduja Fritta Tanto",
+        "Nduja Fritta",
         "Rerollo",
         "Sorbetto",
         "Coin Bag",
@@ -68513,7 +68321,7 @@ window.VS_DATA = {
         "Rings of Calamity",
         "Infernolatro",
         "NaneInferno",
-        "Nduja Fritta Tanto"
+        "Nduja Fritta"
       ],
       "scaling": [],
       "reference_scaling": [],
@@ -69420,7 +69228,7 @@ window.VS_DATA = {
           "objects": [
             "Count Olrox"
           ],
-          "blurb": "Gains a Nduja Fritta Tanto effect during the duration of Megalo State."
+          "blurb": "Gains a Nduja Fritta effect during the duration of Megalo State."
         },
         {
           "objects": [
@@ -69502,7 +69310,7 @@ window.VS_DATA = {
             "Power of Sire",
             "Infernolatro",
             "NaneInferno",
-            "Nduja Fritta Tanto"
+            "Nduja Fritta"
           ],
           "blurb": "Deals Fire damage that is supported by Heir of Fate (XIX), this damage is not supported by Heart of Fire (XIX).",
           "conditions": [
@@ -69800,7 +69608,7 @@ window.VS_DATA = {
             "Nitesco",
             "Anura",
             "Dark Frogamorphosis",
-            "Nduja Fritta Tanto",
+            "Nduja Fritta",
             "Sorbetto"
           ],
           "blurb": "With Gemini (I) active, a counterpart of the base weapon is added."

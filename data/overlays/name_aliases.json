@@ -2,6 +2,16 @@
   "_comment": "Curated app-name -> WID dispositions for the datamine join (MIGRATION_PLAN.md Phase 1). \"aliases\" force an app display-name to a specific WID (overrides auto-matching). \"app_only\" are app editorial/pickup entries with NO datamine weapon-stats (excluded from the factual pipeline, no warning). \"collision_overrides\" pin an ambiguous shared real_name to a chosen WID.",
   "aliases": {},
   "_character_aliases": "App character name -> CharacterData id (or id/SKINTYPE) where the game's names differ or also match hidden follower records; read by tools/icons-from-game.mjs.",
+  "_item_aliases": "App pickup name -> ItemData id where the names differ or several records match (the picture comes from it); app_only entries stay out of the weapon-stats pipeline. Ruler Sword Body takes the Ruler Sword character's game sprite (user 2026-12-22).",
+  "item_aliases": {
+    "Little Heart": "LITTLEHEART",
+    "Nduja Fritta": "NFT",
+    "Friendship Amulet": "FRIENDSHIP",
+    "Survarot": "SV_DRAFT1"
+  },
+  "sprite_from_character": {
+    "Ruler Sword Body": "Ruler Sword"
+  },
   "_stage_aliases": "App stage name -> StageData id where the game's stage-select name differs (the card shows the game's text).",
   "stage_aliases": {
     "Eudaimonia Machine": "MACHINE"
@@ -22,7 +32,6 @@
     "Chaos Lazulia",
     "Chaos Malachite",
     "Chaos Rosalia",
-    "Cheese",
     "Coin Bag",
     "Corn",
     "Crystallized Soul",
@@ -38,25 +47,20 @@
     "Grenade",
     "Heart Refresh",
     "Karma Coin",
-    "Lavatrix Machina",
     "Little Clover",
     "Little Heart",
     "Mirror of Truth",
-    "Nduja Fritta Tanto",
+    "Nduja Fritta",
     "Orologion",
-    "Pie",
     "Rapid Fire",
     "Rerollo",
     "Rich Coin Bag",
     "Rosary",
     "Ruler Sword Body",
     "Scorched Soul",
-    "Starry Heavens",
     "Survarot",
     "Treasure Chest",
     "Vacuum",
-    "Wall Chicken",
-    "Weird Souls Purifier",
-    "World Eater"
+    "Wall Chicken"
   ]
 }

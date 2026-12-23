@@ -121,21 +121,26 @@ function buildManifest() {
   for (const [iid, v] of Object.entries(items)) (itemByName[v.name] ??= []).push(iid);
 
   const out = {}, unresolved = [];
+  const spriteFromChar = readJson(join(REPO_ROOT, 'data/overlays/name_aliases.json')).sprite_from_character ?? {};
+  const deferred = [];
   const add = (kind, entry, resolve) => {
     const file = entry.icon.split('?')[0];
     const r = resolve();
     if (r.error) { unresolved.push({ kind, name: entry.name, why: r.error }); return; }
+    if (r.deferred) { deferred.push({ kind, entry, from: r.deferred }); return; }
     if (!r.texture || !r.sprite) { unresolved.push({ kind, name: entry.name, why: `${r.id}: no texture/frameName` }); return; }
     out[`${kind}:${entry.name}`] = { kind, name: entry.name, file, ...r };
   };
   const fromWid = wid => ({ id: wid, source: 'WeaponData', ...weaponTile(weaponsAll[wid].levels[0]) });
+  const itemAliases = readJson(join(REPO_ROOT, 'data/overlays/name_aliases.json')).item_aliases ?? {};
   const fromItemName = name => {
-    const hit = itemByName[name] ?? [];
+    const hit = itemAliases[name] ? [itemAliases[name]] : itemByName[name] ?? [];
     if (hit.length !== 1) return { error: `no WeaponData; ItemData name match ${hit.length}` };
     return { id: hit[0], source: 'ItemData', ...itemTile(items[hit[0]]) };
   };
   for (const w of D.weapons) add('weapon', w, () => {
     const wid = bridge[w.name]?.wid;
+    if (spriteFromChar[w.name]) return { deferred: spriteFromChar[w.name] };
     return wid && weaponsAll[wid] ? fromWid(wid) : fromItemName(w.name);
   });
   for (const p of D.passives) add('passive', p, () => {
@@ -221,6 +226,14 @@ function buildManifest() {
         weapon: weaponsAll[sd.startingWeapon ?? rec.startingWeapon]
           ? weaponTile(weaponsAll[sd.startingWeapon ?? rec.startingWeapon].levels[0]) : null } };
   });
+  // app-only entries drawn with a character's game sprite (name_aliases.json sprite_from_character): bare still at 4x
+  for (const d of deferred) {
+    const c = out[`character:${d.from}`];
+    if (!c) { unresolved.push({ kind: d.kind, name: d.entry.name, why: `no character tile ${d.from}` }); continue; }
+    out[`${d.kind}:${d.entry.name}`] = { kind: d.kind, name: d.entry.name, id: c.id, source: 'CharacterData (sprite_from_character)',
+      texture: c.texture, sprite: c.still, frame: null, frame_from: `${d.from} sprite`, scale: CHAR_SCALE,
+      file: d.entry.icon.split('?')[0] };
+  }
   // Stages: app name = I2 stageLang stageName (else the record's) of a StageData record; picture uiTexture/uiFrame.
   const stageRecs = {};
   for (const f of [join(base, 'STAGE_DATA.json'), ...readdirSync(base).filter(f => /^stageData_.*\.json$/.test(f)).map(f => join(base, f))])

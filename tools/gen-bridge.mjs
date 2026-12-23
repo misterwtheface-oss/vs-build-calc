@@ -9,10 +9,11 @@
  *
  * Matching precedence (transparent — each result carries `matched_by`):
  *   1. curated alias           (data/overlays/name_aliases.json "aliases")           → matched_by:"alias"
- *   2. exact unique real_name  (weapons_all.json real_name, no collision)            → matched_by:"exact"
- *   3. collision real_name     (shared real_name; resolved by rule or override)      → matched_by:"collision-*"
- *   4. normalized secondary    (real_name/name/wid/frameName, alnum-lowered, unique) → matched_by:"normalized"
- *   5. declared app_only       (overlay "app_only", or unresolved Special category)  → wid:null, matched_by:"app-only"
+ *   2. declared app_only       (overlay "app_only"; beats every automatic match)     → wid:null, matched_by:"app-only"
+ *   3. exact unique real_name  (weapons_all.json real_name, no collision)            → matched_by:"exact"
+ *   4. collision real_name     (shared real_name; resolved by rule or override)      → matched_by:"collision-*"
+ *   5. normalized secondary    (real_name/name/wid/frameName, alnum-lowered, unique) → matched_by:"normalized"
+ *      then an unresolved Special-category entry                                     → wid:null, matched_by:"app-only"
  *   6. unresolved              → reported as an ERROR (needs a curated disposition)
  *
  * The datamine lives OUTSIDE the app repo (sibling dirs). Its root defaults to REPO_ROOT/..
@@ -95,6 +96,11 @@ for (const { name, category } of appWeapons) {
   if (alias.aliases && alias.aliases[name]) {
     bridge[name] = { ...info(alias.aliases[name]), matched_by: 'alias' }; report.alias++; continue;
   }
+  // a declared disposition beats every automatic match: a pickup may share its name with a weapon
+  // (Nduja Fritta the pickup ≠ NDUJA; Rapid Fire the pickup ≠ FB_RAPIDFIRE)
+  if (appOnly.has(name)) {
+    bridge[name] = { wid: null, class: null, source: null, real_name: null, matched_by: 'app-only' }; report.appOnly++; continue;
+  }
   const exact = byRealName.get(name);
   if (exact && exact.length === 1) { bridge[name] = { ...info(exact[0]), matched_by: 'exact' }; report.exact++; continue; }
   if (exact && exact.length > 1) {
@@ -104,9 +110,6 @@ for (const { name, category } of appWeapons) {
     report[override ? 'collisionOverride' : 'collisionAuto']++;
     report.collisions.push({ name, chosen, candidates: exact, override: !!override });
     continue;
-  }
-  if (appOnly.has(name)) {   // a declared disposition beats the fuzzy match below (Rapid Fire the pickup ≠ FB_RAPIDFIRE)
-    bridge[name] = { wid: null, class: null, source: null, real_name: null, matched_by: 'app-only' }; report.appOnly++; continue;
   }
   const nk = normIndex.get(norm(name));
   if (nk && nk.size === 1) { bridge[name] = { ...info([...nk][0]), matched_by: 'normalized' }; report.normalized++; continue; }
