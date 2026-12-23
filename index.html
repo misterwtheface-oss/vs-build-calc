@@ -2385,9 +2385,10 @@
   // character unchanged below the threshold, else a shallow clone with the swapped sprite paths.
   const EVOLVE_LEVEL = 80;
   const EVOLVED_SPRITES = {
-    'Mortaccio':     { sprite_static: 'assets/icons/characters/mortaccio_evolved_sprite.png?v=1434292b',     sprite_gif: 'assets/icons/characters/mortaccio_evolved_sprite.gif?v=2220f23c' },
-    "O'Sole Meeo":   { sprite_static: 'assets/icons/characters/osole_meeo_evolved_sprite.png?v=1595158f',    sprite_gif: 'assets/icons/characters/osole_meeo_evolved_sprite.gif?v=b88cb5af' },
+    'Mortaccio':     { sprite_static: 'assets/icons/characters/mortaccio_evolved_sprite.png?v=b48676bd',     sprite_gif: 'assets/icons/characters/mortaccio_evolved_sprite.gif?v=807a6359' },
+    "O'Sole Meeo":   { sprite_static: 'assets/icons/characters/osole_meeo_evolved_sprite.png?v=115e9160',    sprite_gif: 'assets/icons/characters/osole_meeo_evolved_sprite.gif?v=2a33acaf' },
     'Yatta Cavallo': { sprite_static: 'assets/icons/characters/yatta_cavallo_evolved_sprite.png?v=11cf9753', sprite_gif: 'assets/icons/characters/yatta_cavallo_evolved_sprite.gif?v=8c759a09' },
+    'Bianca Ramba':  { sprite_static: 'assets/icons/characters/bianca_ramba_evolved_sprite.png?v=6a25a37c', sprite_gif: 'assets/icons/characters/bianca_ramba_evolved_sprite.gif?v=ac117154' },
   };
   function evolvedChar(char, level) {
     const evo = char && (level ?? 1) >= EVOLVE_LEVEL && EVOLVED_SPRITES[char.name];

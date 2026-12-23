@@ -17069,6 +17069,209 @@
    "file": "assets/icons/characters/yatta_cavallo_evolved_sprite.png",
    "gif": "assets/icons/characters/yatta_cavallo_evolved_sprite.gif"
   },
+  "evolved:Bianca Ramba": {
+   "kind": "evolved",
+   "name": "Bianca Ramba",
+   "id": "MARIA",
+   "source": "CharacterController morph (L3)",
+   "texture": "anima",
+   "sprite": "Kahrahmbah_i01",
+   "frames": [
+    "Kahrahmbah_i01",
+    "Kahrahmbah_i02",
+    "Kahrahmbah_i03",
+    "Kahrahmbah_i04",
+    "Kahrahmbah_i05"
+   ],
+   "still": "Kahrahmbah_i01",
+   "fps": 8,
+   "pivot": [
+    0.5,
+    0
+   ],
+   "scale": 4,
+   "frame": null,
+   "frame_from": "level-80 morph 5f",
+   "file": "assets/icons/characters/bianca_ramba_evolved_sprite.png",
+   "gif": "assets/icons/characters/bianca_ramba_evolved_sprite.gif"
+  },
+  "evolved:Mortaccio": {
+   "kind": "evolved",
+   "name": "Mortaccio",
+   "id": "MORTACCIO",
+   "source": "CharacterController morph (L3)",
+   "texture": "anima",
+   "sprite": "Gash_body_i01",
+   "frames": [
+    "Gash_body_i01"
+   ],
+   "still": "Gash_body_i01",
+   "fps": 24,
+   "layers": [
+    {
+     "frames": [
+      "Gash_body_i01"
+     ],
+     "fps": 1,
+     "at": [
+      0,
+      0
+     ],
+     "pivot": [
+      0.5,
+      0
+     ]
+    },
+    {
+     "frames": [
+      "Gash_head_i01",
+      "Gash_head_i02",
+      "Gash_head_i03",
+      "Gash_head_i04",
+      "Gash_head_i05"
+     ],
+     "fps": 24,
+     "at": [
+      21,
+      70
+     ],
+     "origin": [
+      0,
+      0
+     ]
+    }
+   ],
+   "scale": 4,
+   "frame": null,
+   "frame_from": "level-80 morph 2 layers",
+   "file": "assets/icons/characters/mortaccio_evolved_sprite.png",
+   "gif": "assets/icons/characters/mortaccio_evolved_sprite.gif"
+  },
+  "evolved:O'Sole Meeo": {
+   "kind": "evolved",
+   "name": "O'Sole Meeo",
+   "id": "TATANKA",
+   "source": "CharacterController morph (L3)",
+   "texture": "anima",
+   "sprite": "Flex_01",
+   "frames": [
+    "Flex_01",
+    "Flex_02",
+    "Flex_03",
+    "Flex_04",
+    "Flex_05",
+    "Flex_06",
+    "Flex_07",
+    "Flex_08"
+   ],
+   "still": "Flex_01",
+   "fps": 8,
+   "layers": [
+    {
+     "frames": [
+      "Flex_01",
+      "Flex_02",
+      "Flex_03",
+      "Flex_04",
+      "Flex_05",
+      "Flex_06",
+      "Flex_07",
+      "Flex_08"
+     ],
+     "fps": 8,
+     "at": [
+      0,
+      0
+     ],
+     "origin": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "frames": [
+      "FlexPond_01",
+      "FlexPond_02",
+      "FlexPond_03",
+      "FlexPond_04",
+      "FlexPond_05",
+      "FlexPond_06",
+      "FlexPond_07",
+      "FlexPond_08"
+     ],
+     "fps": 8,
+     "at": [
+      0,
+      0
+     ],
+     "origin": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "frames": [
+      "FlexGrass_01"
+     ],
+     "fps": 8,
+     "at": [
+      0,
+      0
+     ],
+     "origin": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "frames": [
+      "FlexSplash_01",
+      "FlexSplash_02",
+      "FlexSplash_03",
+      "FlexSplash_04",
+      "FlexSplash_05",
+      "FlexSplash_06",
+      "FlexSplash_07",
+      "FlexSplash_08"
+     ],
+     "fps": 8,
+     "at": [
+      0,
+      0
+     ],
+     "origin": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "frames": [
+      "FlexFlower_01",
+      "FlexFlower_02",
+      "FlexFlower_03",
+      "FlexFlower_04",
+      "FlexFlower_05",
+      "FlexFlower_06",
+      "FlexFlower_07",
+      "FlexFlower_08"
+     ],
+     "fps": 8,
+     "at": [
+      0,
+      0
+     ],
+     "origin": [
+      0.5,
+      1
+     ]
+    }
+   ],
+   "scale": 4,
+   "frame": null,
+   "frame_from": "level-80 morph 5 layers",
+   "file": "assets/icons/characters/osole_meeo_evolved_sprite.png",
+   "gif": "assets/icons/characters/osole_meeo_evolved_sprite.gif"
+  },
   "stage:Mad Forest": {
    "kind": "stage",
    "name": "Mad Forest",
