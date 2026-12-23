@@ -1807,7 +1807,7 @@
   <div id="overlay-root" class="hidden"></div>
   <div id="detail-overlay-root" class="hidden"></div>
 
-  <script src="data/data.js?v=cd3bb302"></script>
+  <script src="data/data.js?v=778a4e6d"></script>
   <script src="builds/builds.js?v=8b3a3eae"></script>
   <script src="builds/validate.js?v=9b17f076"></script>
   <script>
@@ -1843,16 +1843,16 @@
 
   const EMPTY_ICONS = {
     char:    'assets/icons/characters/empty.png?v=b6f70bbf',
-    weapon:  'assets/icons/weapons/empty.png?v=052ed213',
-    passive: 'assets/icons/passives/empty.png?v=052ed213',
-    arcana:  'assets/icons/arcana/empty_arcana.png?v=483bdf5b',
+    weapon:  'assets/icons/weapons/empty.png?v=b220cca7',
+    passive: 'assets/icons/passives/empty.png?v=b220cca7',
+    arcana:  'assets/icons/arcana/empty_arcana.png?v=e98ce250',
     stage:   'assets/icons/stages/empty.png?v=f2eacd6e',
   };
   const EMPTY_ICON = EMPTY_ICONS.passive;
 
   // Icons for special stage-item pickups that aren't weapons/passives in the data.
   const STAGE_ITEM_ICONS = {
-    'Arcana Treasure Chest': 'assets/icons/weapons/arcana_treasure_chest.png?v=b42c705f',
+    'Arcana Treasure Chest': 'assets/icons/weapons/arcana_treasure_chest.png?v=04f58722',
   };
 
   // Stages come from D.stages (built from stages.csv); populated on load.
@@ -3742,7 +3742,7 @@
     const imgTag = `<img src="${esc(icon)}" alt="${item ? esc(item.name) : ''}" onerror="this.src='${emptyIcon}'">`;
     const slotAction = hidden ? (item ? 'view-hidden' : '') : item ? 'view-slot' : (locked ? '' : 'open-slot');
 
-    const lockIcon = locked ? `<img class="slot-lock" src="assets/icons/ui/locked.png?v=cb6e1f38" alt="">` : '';
+    const lockIcon = locked ? `<img class="slot-lock" src="assets/icons/ui/locked.png?v=03b710d0" alt="">` : '';
     const hiddenAttr = (hidden && item) ? `data-hidden-name="${esc(item.name)}"` : '';
     const infoAttr = infoName ? `data-info-name="${esc(infoName)}"` : '';
     const giftAttr = gift ? `data-gift="${gift}"` : '';
@@ -4524,7 +4524,7 @@
     const gASlots = state.arcana.map((arc, si) =>
       slotHTML(arc, { type:'arcana', playerIdx:0, slotIdx:si, transient: si >= BASE_ARCANA_SLOTS,
         // Darkana-only slots (Nameless Fool) show the empty_darkana placeholder until filled.
-        emptyIcon: isDarkanaSlot(si) ? 'assets/icons/arcana/empty_darkana.png?v=1a7ddfaf' : null })
+        emptyIcon: isDarkanaSlot(si) ? 'assets/icons/arcana/empty_darkana.png?v=59aa80ab' : null })
     ).join('');
     // Extra (character starting) arcana: locked, view-only, don't count toward the 3.
     const gExtraArcana = extraArcanaNames().map(nm =>
@@ -5083,7 +5083,7 @@
     const darkanaOnly = isDarkanaSlot(slotIdx);
     const tab    = darkanaOnly ? 'darkana' : state.ovl.arcanaTab; // 'arcana' | 'darkana'
     const groups = arcanaGroups();
-    const EMPTY_DARKANA = 'assets/icons/arcana/empty_darkana.png?v=1a7ddfaf';
+    const EMPTY_DARKANA = 'assets/icons/arcana/empty_darkana.png?v=59aa80ab';
 
     const tabLabel  = tab === 'arcana' ? 'Arcana' : 'Darkana';
     const switchLabel = tab === 'arcana' ? '→ Darkana' : '→ Arcana';
@@ -7332,7 +7332,7 @@
       const id      = 'pu-lv-' + stat.name.replace(/\W+/g, '_');
       return `<div class="pu-row${hasLevels ? '' : ' no-levels'}">
         <img class="pu-icon" src="${esc(stat.icon)}" alt="${esc(stat.name)}"
-          onerror="this.src='assets/icons/stats/template_stats.png?v=28a35087'">
+          onerror="this.src='assets/icons/stats/template_stats.png?v=699225fa'">
         <span class="pu-name" title="${esc(stat.description)}">${esc(stat.name)}</span>
         ${hasLevels ? `<div class="pu-level-ctrl">
           <button data-action="pu-level" data-stat="${esc(stat.name)}" data-delta="-1"
@@ -7597,7 +7597,7 @@
 
       return `<div class="${classes}" ${actionAttr} title="${tip}">
         <img class="seal-icon" src="${esc(icon)}" alt="${esc(name)}" onerror="this.src='${fallback}'">
-        <img class="seal-mark" src="assets/icons/ui/seal.png?v=0a244fb8" alt="">
+        <img class="seal-mark" src="assets/icons/ui/seal.png?v=3e1fc7a1" alt="">
       </div>`;
     }).join('');
 
@@ -7665,7 +7665,7 @@
 
     if (tab === 'arcana') {
       const sub = state.collection.arcanaTab; // 'arcana' | 'darkana'
-      const EMPTY_DARKANA = 'assets/icons/arcana/empty_darkana.png?v=1a7ddfaf';
+      const EMPTY_DARKANA = 'assets/icons/arcana/empty_darkana.png?v=59aa80ab';
       const curLabel    = sub === 'arcana' ? 'Arcana' : 'Darkana';
       const switchLabel = sub === 'arcana' ? '→ Darkana' : '→ Arcana';
       // Same toggle button + placement as the Arcana selector overlay (first grid cell).

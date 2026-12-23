@@ -28,6 +28,8 @@
  * Name = GetCharFirstName in Courier_HintedSmooth (TMP: size 19 auto-sized down to 14, faceInfo scale 1.5, ascent
  * 70.76/85, line 96.29/85, face dilate 0.3), rect top-stretch inset 13.52 units each side, 5 units below the top,
  * 52.8 high, left/top aligned, word-wrapped.
+ * Weapon full art (app `sprite`) = the game sprite the app file shows, bare (rule at WEAPON_ART). Stats = PowerUpData
+ * icon on the power-up frame (PROCEDURAL_MAP § Power-up tile). Empty slots / UI marks: UI_MARKS.
  *
  *   node tools/icons-from-game.mjs --manifest [--write] every app weapon, passive, arcana -> data/generated/icon_manifest.json
  *                                                       (report only without --write; unresolved listed, nothing
@@ -91,6 +93,24 @@ const EVOLVED = {
     flex('Flex_'), flex('FlexPond_'), { frames: ['FlexGrass_01'], fps: 8, at: [0, 0], origin: [0.5, 1] },
     flex('FlexSplash_'), flex('FlexFlower_')] },
 };
+// Placeholders and UI marks the app draws, each the game sprite with the same job. Empty tiles = the frame the game
+// draws around that kind (CollectionItemUI.SetData default frameB; PowerUpItem prefab frameD) with no icon, at the tile
+// size. Card backs: randomazzo "back" / "darkBack" (SpriteTextureDataHolderRandomazzo get_Back / get_Darkback; "deback"
+// is the grey back of ArcanaCardUI.SetGreyBackOnly) at CARD_SCALE. Seal: the Seal
+// power-up icon at the tile's icon scale. Lock: UI lock16 at the Collection LockedIcon ratio (x1.6 units/px against
+// the frame's 3.5 = 0.457 of a frame pixel; PROCEDURAL_MAP § Collection tile frame) -> 4 px per sprite px.
+// No game counterpart, so not routed: characters/empty, stages/empty (app grey/black boxes), ui/player_N (app badges).
+const UI_MARKS = [
+  { file: 'assets/icons/weapons/empty.png', texture: UI_SHEET, sprite: null, frame: 'frameB', frame_from: 'empty Collection tile' },
+  { file: 'assets/icons/passives/empty.png', texture: UI_SHEET, sprite: null, frame: 'frameB', frame_from: 'empty Collection tile' },
+  { file: 'assets/icons/weapons/arcana_treasure_chest.png', texture: 'tps_lossless_icons', sprite: 'BoxArcana', scale: 4,
+    id: 'STATS_TREASURE_5', frame_from: 'ItemData sprite, bare (stage pickup)' },
+  { file: 'assets/icons/stats/template_stats.png', texture: UI_SHEET, sprite: null, frame: 'frameD', frame_from: 'empty power-up tile' },
+  { file: 'assets/icons/arcana/empty_arcana.png', texture: 'randomazzo', sprite: 'back', scale: CARD_SCALE, frame_from: 'arcana card back' },
+  { file: 'assets/icons/arcana/empty_darkana.png', texture: 'randomazzo', sprite: 'darkBack', scale: CARD_SCALE, frame_from: 'darkana card back' },
+  { file: 'assets/icons/ui/seal.png', texture: 'tps_lossless_icons', sprite: 'seal', scale: ICON_SCALE, frame_from: 'Seal power-up icon' },
+  { file: 'assets/icons/ui/locked.png', texture: UI_SHEET, sprite: 'lock16', scale: 4, frame_from: 'Collection LockedIcon' },
+];
 
 const args = process.argv.slice(2);
 if (!args.length) { console.error('usage: node tools/icons-from-game.mjs --manifest [--write] | --render [dir] | --apply [dir] | --unrouted'); process.exit(2); }
@@ -279,6 +299,35 @@ function buildManifest() {
     return { id: hit[0], source: 'StageData', texture: e.uiTexture, sprite: e.uiFrame && stripPng(e.uiFrame), frame: null,
       frame_from: 'stage select (StageItemUI)', stage: { name: loc.stage?.[hit[0]]?.stageName ?? e.stageName } };
   });
+  // WEAPON_ART: weapon full art (app `sprite`, detail pages) = the same icon sprite as the tile, bare, at the tile's
+  // icon scale; data/overlays/weapon_art.json names the weapons whose art is another game sprite (familiars = follower).
+  const weaponArt = readJson(join(REPO_ROOT, 'data/overlays/weapon_art.json')).art;
+  for (const w of D.weapons) {
+    const t = out[`weapon:${w.name}`], file = w.sprite?.split('?')[0];
+    if (!t || !file || file === t.file) continue;
+    const a = weaponArt[w.name];
+    out[`weapon_sprite:${w.name}`] = { kind: 'weapon_sprite', name: w.name, file, id: t.id, source: t.source,
+      ...(a ? { texture: a.texture, sprite: a.sprite, scale: a.scale, frame_from: 'weapon_art.json' }
+        : { texture: t.texture, sprite: t.sprite, scale: ICON_SCALE, frame_from: 'bare icon' }), frame: null };
+  }
+  for (const n of Object.keys(weaponArt)) if (!out[`weapon_sprite:${n}`]) unresolved.push({ kind: 'weapon_sprite', name: n, why: 'weapon_art.json entry unused' });
+  // Stats = PowerUpData by name (name_aliases.json powerup_aliases where the app's name differs). PowerUpItemUI.SetData
+  // (L3, PROCEDURAL_MAP § Power-up tile): icon at the Collection scale on the prefab Frame (84 units) = frameD, or
+  // frameE when the record's isSpecial is set (no 1.17 record sets it; specialBG is a different field).
+  const powerups = readJson(join(base, 'POWERUP_DATA.json'));
+  const puAliases = readJson(join(REPO_ROOT, 'data/overlays/name_aliases.json')).powerup_aliases ?? {};
+  const puByName = {};
+  for (const [id, v] of Object.entries(powerups)) (puByName[norm(v[0].name)] ??= []).push(id);
+  for (const s of D.stats) add('stat', s, () => {
+    const hit = puAliases[s.name] ? [puAliases[s.name]] : puByName[norm(s.name)] ?? [];
+    if (hit.length !== 1) return { error: `PowerUpData name match ${hit.length}` };
+    const r = powerups[hit[0]][0];
+    return { id: hit[0], source: 'PowerUpData', texture: r.texture, sprite: stripPng(r.frameName),
+      frame: r.isSpecial ? 'frameE' : 'frameD', frame_from: r.isSpecial ? 'isSpecial (SetData)' : 'prefab Frame (PowerUpItem)' };
+  });
+  // Empty slots and UI marks: the game's own sprite for the same job (sprite null = the frame alone, an empty tile).
+  for (const u of UI_MARKS) out[`ui:${u.file}`] = { kind: 'ui', name: u.file.replace(/^assets\/icons\//, ''), source: 'UI sprite',
+    frame: null, scale: 1, ...u };
   const doc = { _comment: 'GENERATED by tools/icons-from-game.mjs --manifest — do not edit. App icon -> game sprite + '
     + 'Collection frame (L3 CollectionItemUI.SetData/SetItem). Render: --render.', datamine,
     _unresolved: unresolved, tiles: out };
@@ -348,7 +397,7 @@ function render(dir) {
     ? { frames: t.frames.map(sprite => ({ sheet: findSheet(t.texture), sprite })), fps: t.fps, icon_scale: t.scale, pivot: t.pivot,
         skip_missing: true, ignore_case: true, fallback: { sheet: findSheet(t.texture), sprite: t.still },
         out: join(dir, t.gif), still: join(dir, t.file), compare: compare(t) }
-    : { icon: { sheet: findSheet(t.texture), sprite: t.sprite }, frame: t.frame ? { sheet: ui, sprite: t.frame } : null,
+    : { icon: t.sprite ? { sheet: findSheet(t.texture), sprite: t.sprite } : null, frame: t.frame ? { sheet: ui, sprite: t.frame } : null,
         out: join(dir, t.file), ...size(t), compare: compare(t) };
   const res = run(tiles.map(job));
   tiles.forEach((t, i) => { t.diff = res[i].diff; });

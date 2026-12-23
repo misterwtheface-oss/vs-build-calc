@@ -16,6 +16,12 @@
   "stage_aliases": {
     "Eudaimonia Machine": "MACHINE"
   },
+  "_powerup_aliases": "App stat name -> PowerUpData id where the names differ (stat icons). Same icon and description as the game record.",
+  "powerup_aliases": {
+    "Preserve": "RECYCLE",
+    "Seal All": "SEAL4",
+    "Invulnerability Time": "INVUL"
+  },
   "character_aliases": {
     "Mask of the Red Death": "NOSTRO",
     "Bats Bats Bats": "BATSBATSBATS",

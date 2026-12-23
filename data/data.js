@@ -28578,7 +28578,7 @@ window.VS_DATA = {
     {
       "name": "Whip",
       "icon": "assets/icons/weapons/whip.png?v=96407c85",
-      "sprite": "assets/icons/weapons/whip_sprite.png?v=502b2d21",
+      "sprite": "assets/icons/weapons/whip_sprite.png?v=033558d5",
       "category": "Base",
       "method": "Evolution",
       "description": "Attacks horizontally, passes through enemies.",
@@ -28667,7 +28667,7 @@ window.VS_DATA = {
     {
       "name": "Bloody Tear",
       "icon": "assets/icons/weapons/bloody_tear.png?v=914aa5f2",
-      "sprite": "assets/icons/weapons/bloody_tear_sprite.png?v=1492d86c",
+      "sprite": "assets/icons/weapons/bloody_tear_sprite.png?v=c198f7b9",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Whip. Can deal critical damage and absorb HP.",
@@ -28779,7 +28779,7 @@ window.VS_DATA = {
     {
       "name": "Vento Sacro",
       "icon": "assets/icons/weapons/vento_sacro.png?v=a6c97268",
-      "sprite": "assets/icons/weapons/vento_sacro_sprite.png?v=9d31e684",
+      "sprite": "assets/icons/weapons/vento_sacro_sprite.png?v=41255460",
       "category": "Base",
       "method": "Union",
       "description": "Stronger with continuous movement. Can deal critical damage.",
@@ -28903,7 +28903,7 @@ window.VS_DATA = {
     {
       "name": "Fuwalafuwaloo",
       "icon": "assets/icons/weapons/fuwalafuwaloo.png?v=e3c01757",
-      "sprite": "assets/icons/weapons/fuwalafuwaloo_sprite.png?v=6ae9eb12",
+      "sprite": "assets/icons/weapons/fuwalafuwaloo_sprite.png?v=90be3311",
       "category": "Union",
       "method": null,
       "description": "Union of Vento Sacro and Bloody Tear. Critical hits might generate explosions.",
@@ -29030,7 +29030,7 @@ window.VS_DATA = {
     {
       "name": "Magic Wand",
       "icon": "assets/icons/weapons/magic_wand.png?v=8f916cf7",
-      "sprite": "assets/icons/weapons/magic_wand_sprite.png?v=89dc7ff0",
+      "sprite": "assets/icons/weapons/magic_wand_sprite.png?v=c0160763",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires at the nearest enemy.",
@@ -29138,7 +29138,7 @@ window.VS_DATA = {
     {
       "name": "Holy Wand",
       "icon": "assets/icons/weapons/holy_wand.png?v=dbaa560f",
-      "sprite": "assets/icons/weapons/holy_wand_sprite.png?v=b35b6086",
+      "sprite": "assets/icons/weapons/holy_wand_sprite.png?v=24ebf878",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Magic Wand. Fires with no delay.",
@@ -29239,7 +29239,7 @@ window.VS_DATA = {
     {
       "name": "Summon Spirit",
       "icon": "assets/icons/weapons/summon_spirit.png?v=a38351af",
-      "sprite": "assets/icons/weapons/summon_spirit_sprite.png?v=9ec2365f",
+      "sprite": "assets/icons/weapons/summon_spirit_sprite.png?v=c5e20d3e",
       "category": "Base",
       "method": "Union",
       "description": "Fires a homing projectile.",
@@ -29336,7 +29336,7 @@ window.VS_DATA = {
     {
       "name": "Spirit of Light",
       "icon": "assets/icons/weapons/spirit_of_light.png?v=92fd97b1",
-      "sprite": "assets/icons/weapons/spirit_of_light_sprite.png?v=64a6b770",
+      "sprite": "assets/icons/weapons/spirit_of_light_sprite.png?v=821a05c6",
       "category": "Union",
       "method": null,
       "description": "Union of Summon Spirit and Holy Wand. Fires homing spirits from a portal of light.",
@@ -29443,7 +29443,7 @@ window.VS_DATA = {
     {
       "name": "Knife",
       "icon": "assets/icons/weapons/knife.png?v=8b454ed8",
-      "sprite": "assets/icons/weapons/knife_sprite.png?v=16b9e05d",
+      "sprite": "assets/icons/weapons/knife_sprite.png?v=2e7869dd",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires quickly in the faced direction.",
@@ -29569,7 +29569,7 @@ window.VS_DATA = {
     {
       "name": "Thousand Edge",
       "icon": "assets/icons/weapons/thousand_edge.png?v=9e2d6d73",
-      "sprite": "assets/icons/weapons/thousand_edge_sprite.png?v=4be4e1bb",
+      "sprite": "assets/icons/weapons/thousand_edge_sprite.png?v=13bcb7cc",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Knife. Fires with no delay.",
@@ -29688,7 +29688,7 @@ window.VS_DATA = {
     {
       "name": "Valmanway",
       "icon": "assets/icons/weapons/valmanway.png?v=87478916",
-      "sprite": "assets/icons/weapons/valmanway_sprite.png?v=3eca4b2e",
+      "sprite": "assets/icons/weapons/valmanway_sprite.png?v=bcda06ad",
       "category": "Base",
       "method": "Union",
       "description": "Fires faster when moving.",
@@ -29769,7 +29769,7 @@ window.VS_DATA = {
     {
       "name": "Million Cut",
       "icon": "assets/icons/weapons/million_cut.png?v=fb78a8b5",
-      "sprite": "assets/icons/weapons/million_cut_sprite.png?v=86e73c12",
+      "sprite": "assets/icons/weapons/million_cut_sprite.png?v=82de7f06",
       "category": "Union",
       "method": null,
       "description": "Union of Valmanway and Thousand Edge. Slashes endlessly. Grows bigger with continuous movement.",
@@ -29888,7 +29888,7 @@ window.VS_DATA = {
     {
       "name": "Axe",
       "icon": "assets/icons/weapons/axe.png?v=ad40e511",
-      "sprite": "assets/icons/weapons/axe_sprite.png?v=4015add5",
+      "sprite": "assets/icons/weapons/axe_sprite.png?v=faf9206b",
       "category": "Base",
       "method": "Evolution",
       "description": "High damage, high Area scaling.",
@@ -30012,7 +30012,7 @@ window.VS_DATA = {
     {
       "name": "Death Spiral",
       "icon": "assets/icons/weapons/death_spiral.png?v=acd470ca",
-      "sprite": "assets/icons/weapons/death_spiral_sprite.png?v=7ed52c51",
+      "sprite": "assets/icons/weapons/death_spiral_sprite.png?v=c617488b",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Axe. Passes through enemies.",
@@ -30123,7 +30123,7 @@ window.VS_DATA = {
     {
       "name": "Dark Rift",
       "icon": "assets/icons/weapons/dark_rift.png?v=0759652f",
-      "sprite": "assets/icons/weapons/dark_rift_sprite.png?v=64fe28d8",
+      "sprite": "assets/icons/weapons/dark_rift_sprite.png?v=4e10b82e",
       "category": "Base",
       "method": "Union",
       "description": "Generates vertical damaging zones.",
@@ -30204,7 +30204,7 @@ window.VS_DATA = {
     {
       "name": "Legacy of Death: Soul River",
       "icon": "assets/icons/weapons/legacy_of_death_soul.png?v=8ac11bb5",
-      "sprite": "assets/icons/weapons/legacy_of_death_soul_sprite.png?v=f97eb4bd",
+      "sprite": "assets/icons/weapons/legacy_of_death_soul_sprite.png?v=7f94e189",
       "category": "Union",
       "method": null,
       "description": "Union of Dark Rift and Death Spiral. Death becomes you.",
@@ -30321,7 +30321,7 @@ window.VS_DATA = {
     {
       "name": "Cross",
       "icon": "assets/icons/weapons/cross.png?v=3cd9556c",
-      "sprite": "assets/icons/weapons/cross_sprite.png?v=d3971316",
+      "sprite": "assets/icons/weapons/cross_sprite.png?v=48f318f3",
       "category": "Base",
       "method": "Evolution",
       "description": "Aims at nearest enemy, has boomerang effect.",
@@ -30431,7 +30431,7 @@ window.VS_DATA = {
     {
       "name": "Heaven Sword",
       "icon": "assets/icons/weapons/heaven_sword.png?v=95087210",
-      "sprite": "assets/icons/weapons/heaven_sword_sprite.png?v=491e3e7b",
+      "sprite": "assets/icons/weapons/heaven_sword_sprite.png?v=293196a4",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Cross. Can deal critical damage.",
@@ -30540,7 +30540,7 @@ window.VS_DATA = {
     {
       "name": "Grand Cross",
       "icon": "assets/icons/weapons/grand_cross.png?v=dd45f2e7",
-      "sprite": "assets/icons/weapons/grand_cross_sprite.png?v=3cca4a60",
+      "sprite": "assets/icons/weapons/grand_cross_sprite.png?v=68704298",
       "category": "Base",
       "method": "Union",
       "description": "Summons holy light.",
@@ -30618,7 +30618,7 @@ window.VS_DATA = {
     {
       "name": "Arch Angle",
       "icon": "assets/icons/weapons/arch_angle.png?v=5876df39",
-      "sprite": "assets/icons/weapons/arch_angle_sprite.png?v=21dbdc0b",
+      "sprite": "assets/icons/weapons/arch_angle_sprite.png?v=96fc6c72",
       "category": "Union",
       "method": null,
       "description": "Union of Grand Cross and Heaven Sword. Central beam pulses when crosses pass through it.",
@@ -30725,7 +30725,7 @@ window.VS_DATA = {
     {
       "name": "King Bible",
       "icon": "assets/icons/weapons/king_bible.png?v=8e052e8e",
-      "sprite": "assets/icons/weapons/king_bible_sprite.png?v=1d203d80",
+      "sprite": "assets/icons/weapons/king_bible_sprite.png?v=db116a82",
       "category": "Base",
       "method": "Evolution",
       "description": "Orbits around the character.",
@@ -30837,7 +30837,7 @@ window.VS_DATA = {
     {
       "name": "Unholy Vespers",
       "icon": "assets/icons/weapons/unholy_vespers.png?v=5c02a307",
-      "sprite": "assets/icons/weapons/unholy_vespers_sprite.png?v=9a0b21fa",
+      "sprite": "assets/icons/weapons/unholy_vespers_sprite.png?v=a2f12c2f",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved King Bible. Never ends.",
@@ -30930,7 +30930,7 @@ window.VS_DATA = {
     {
       "name": "Icebrand",
       "icon": "assets/icons/weapons/icebrand.png?v=e556f538",
-      "sprite": "assets/icons/weapons/icebrand_sprite.png?v=7767dc08",
+      "sprite": "assets/icons/weapons/icebrand_sprite.png?v=b7baa730",
       "category": "Base",
       "method": "Union",
       "description": "Fires lingering projectiles. Might freeze enemies.",
@@ -31032,7 +31032,7 @@ window.VS_DATA = {
     {
       "name": "Ninth Circle",
       "icon": "assets/icons/weapons/ninth_circle.png?v=e7a02562",
-      "sprite": "assets/icons/weapons/ninth_circle_sprite.png?v=77870a8d",
+      "sprite": "assets/icons/weapons/ninth_circle_sprite.png?v=69283b76",
       "category": "Union",
       "method": null,
       "description": "Union of Icebrand and Unholy Vespers. Hell truly has frozen over.",
@@ -31126,7 +31126,7 @@ window.VS_DATA = {
     {
       "name": "Fire Wand",
       "icon": "assets/icons/weapons/fire_wand.png?v=9569f930",
-      "sprite": "assets/icons/weapons/fire_wand_sprite.png?v=8a43e7a7",
+      "sprite": "assets/icons/weapons/fire_wand_sprite.png?v=5e1f01d7",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires at a random enemy, deals heavy damage.",
@@ -31246,7 +31246,7 @@ window.VS_DATA = {
     {
       "name": "Hellfire",
       "icon": "assets/icons/weapons/hellfire.png?v=355ddd38",
-      "sprite": "assets/icons/weapons/hellfire_sprite.png?v=85ad4971",
+      "sprite": "assets/icons/weapons/hellfire_sprite.png?v=950c14fb",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Fire Wand. Passes through enemies.",
@@ -31361,7 +31361,7 @@ window.VS_DATA = {
     {
       "name": "Aura Blast",
       "icon": "assets/icons/weapons/aura_blast.png?v=f30d24a5",
-      "sprite": "assets/icons/weapons/aura_blast_sprite.png?v=45f6ed5a",
+      "sprite": "assets/icons/weapons/aura_blast_sprite.png?v=61ad8f52",
       "category": "Base",
       "method": "Union",
       "description": "Generates explosions sideways.",
@@ -31448,7 +31448,7 @@ window.VS_DATA = {
     {
       "name": "Kardía Phlegeton",
       "icon": "assets/icons/weapons/kardia_phlegeton.png?v=405995dc",
-      "sprite": "assets/icons/weapons/kardia_phlegeton_sprite.png?v=ce3c6451",
+      "sprite": "assets/icons/weapons/kardia_phlegeton_sprite.png?v=d3710b74",
       "category": "Union",
       "method": null,
       "description": "Union of Aura Blast and Hellfire. Calls forth a massive volcanic eruption.",
@@ -31561,7 +31561,7 @@ window.VS_DATA = {
     {
       "name": "Garlic",
       "icon": "assets/icons/weapons/garlic.png?v=97c5bc5b",
-      "sprite": "assets/icons/weapons/garlic_sprite.png?v=5fe6f7ae",
+      "sprite": "assets/icons/weapons/garlic_sprite.png?v=10b6ba2e",
       "category": "Base",
       "method": "Evolution",
       "description": "Damages nearby enemies. Reduces resistance to knockback and freeze.",
@@ -31660,7 +31660,7 @@ window.VS_DATA = {
     {
       "name": "Soul Eater",
       "icon": "assets/icons/weapons/soul_eater.png?v=7b01100f",
-      "sprite": "assets/icons/weapons/soul_eater_sprite.png?v=9e9400d5",
+      "sprite": "assets/icons/weapons/soul_eater_sprite.png?v=3238b1dd",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Garlic. Steals hearts. Power increases when recovering HP.",
@@ -31767,7 +31767,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Anura",
       "icon": "assets/icons/weapons/speculo_anura.png?v=91eecfe1",
-      "sprite": "assets/icons/weapons/speculo_anura_sprite.png?v=9d57f100",
+      "sprite": "assets/icons/weapons/speculo_anura_sprite.png?v=9fa639ff",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Summons frogs that damage enemies as they jump.",
@@ -31863,7 +31863,7 @@ window.VS_DATA = {
     {
       "name": "Anura",
       "icon": "assets/icons/weapons/anura.png?v=91eecfe1",
-      "sprite": "assets/icons/weapons/anura_sprite.png?v=9d57f100",
+      "sprite": "assets/icons/weapons/anura_sprite.png?v=9fa639ff",
       "category": "Base",
       "method": "Union",
       "description": "Summons frogs that damage enemies as they jump.",
@@ -31963,7 +31963,7 @@ window.VS_DATA = {
     {
       "name": "Dark Frogamorphosis",
       "icon": "assets/icons/weapons/dark_frogamorphosis.png?v=2c1f9ff2",
-      "sprite": "assets/icons/weapons/dark_frogamorphosis_sprite.png?v=73bc870e",
+      "sprite": "assets/icons/weapons/dark_frogamorphosis_sprite.png?v=e016b6a8",
       "category": "Union",
       "method": null,
       "description": "Union of Anura and Soul Eater. May actually eat enemies.",
@@ -32084,7 +32084,7 @@ window.VS_DATA = {
     {
       "name": "Santa Water",
       "icon": "assets/icons/weapons/santa_water.png?v=2f0350c1",
-      "sprite": "assets/icons/weapons/santa_water_sprite.png?v=c0dab17e",
+      "sprite": "assets/icons/weapons/santa_water_sprite.png?v=86475e50",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates damaging zones.",
@@ -32212,7 +32212,7 @@ window.VS_DATA = {
     {
       "name": "La Borra",
       "icon": "assets/icons/weapons/la_borra.png?v=135a0391",
-      "sprite": "assets/icons/weapons/la_borra_sprite.png?v=05e9a47a",
+      "sprite": "assets/icons/weapons/la_borra_sprite.png?v=34793be1",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Santa Water. Damaging zones follow you and grow when they move.",
@@ -32323,7 +32323,7 @@ window.VS_DATA = {
     {
       "name": "Hydro Storm",
       "icon": "assets/icons/weapons/hydro_storm.png?v=ccca1b46",
-      "sprite": "assets/icons/weapons/hydro_storm_sprite.png?v=a4a2e635",
+      "sprite": "assets/icons/weapons/hydro_storm_sprite.png?v=2e186573",
       "category": "Base",
       "method": "Union",
       "description": "Generates damaging waves based on Projectile Speed and Duration.",
@@ -32402,7 +32402,7 @@ window.VS_DATA = {
     {
       "name": "Hydro Pump Climax",
       "icon": "assets/icons/weapons/hydro_pump_climax.png?v=40a8ffcd",
-      "sprite": "assets/icons/weapons/hydro_pump_climax_sprite.png?v=f7d2feb6",
+      "sprite": "assets/icons/weapons/hydro_pump_climax_sprite.png?v=2ab8788d",
       "category": "Union",
       "method": null,
       "description": "Union of Hydro Storm and La Borra. It never rains but it pours.",
@@ -32519,7 +32519,7 @@ window.VS_DATA = {
     {
       "name": "Runetracer",
       "icon": "assets/icons/weapons/runetracer.png?v=842c8de7",
-      "sprite": "assets/icons/weapons/runetracer_sprite.png?v=4ebf1ab7",
+      "sprite": "assets/icons/weapons/runetracer_sprite.png?v=2ed4da03",
       "category": "Base",
       "method": "Evolution",
       "description": "Passes through enemies, bounces around.",
@@ -32637,7 +32637,7 @@ window.VS_DATA = {
     {
       "name": "NO FUTURE",
       "icon": "assets/icons/weapons/no_future.png?v=315b415b",
-      "sprite": "assets/icons/weapons/no_future_sprite.png?v=17ee04af",
+      "sprite": "assets/icons/weapons/no_future_sprite.png?v=53b2c9ff",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Runetracer. Explodes when bouncing and in retaliation.",
@@ -32751,7 +32751,7 @@ window.VS_DATA = {
     {
       "name": "Troll Bomb",
       "icon": "assets/icons/weapons/troll_bomb.png?v=3453bf89",
-      "sprite": "assets/icons/weapons/troll_bomb_sprite.png?v=a9e5c6c3",
+      "sprite": "assets/icons/weapons/troll_bomb_sprite.png?v=ed8d97f6",
       "category": "Base",
       "method": "Union",
       "description": "This one doesn't bounce.",
@@ -32822,7 +32822,7 @@ window.VS_DATA = {
     {
       "name": "Carnage Heart",
       "icon": "assets/icons/weapons/carnage_heart.png?v=809f943d",
-      "sprite": "assets/icons/weapons/carnage_heart_sprite.png?v=9c771d5c",
+      "sprite": "assets/icons/weapons/carnage_heart_sprite.png?v=11e22907",
       "category": "Union",
       "method": null,
       "description": "Union of Troll Bomb and NO FUTURE. This one does in fact bounce.",
@@ -32936,7 +32936,7 @@ window.VS_DATA = {
     {
       "name": "Lightning Ring",
       "icon": "assets/icons/weapons/lightning_ring.png?v=a38573bc",
-      "sprite": "assets/icons/weapons/lightning_ring_sprite.png?v=3074eca3",
+      "sprite": "assets/icons/weapons/lightning_ring_sprite.png?v=9429feb2",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes at random enemies.",
@@ -33056,7 +33056,7 @@ window.VS_DATA = {
     {
       "name": "Thunder Loop",
       "icon": "assets/icons/weapons/thunder_loop.png?v=5203b6a2",
-      "sprite": "assets/icons/weapons/thunder_loop_sprite.png?v=43d7c6f5",
+      "sprite": "assets/icons/weapons/thunder_loop_sprite.png?v=5cfd26a9",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Lightning Ring. Projectiles strike twice.",
@@ -33159,7 +33159,7 @@ window.VS_DATA = {
     {
       "name": "Sword Brothers",
       "icon": "assets/icons/weapons/sword_brothers.png?v=5b311e58",
-      "sprite": "assets/icons/weapons/sword_brothers_sprite.png?v=7fe2d75a",
+      "sprite": "assets/icons/weapons/sword_brothers_sprite.png?v=5aedb4b1",
       "category": "Base",
       "method": "Union",
       "description": "Grants a brief moment of Invulnerability and generates a damaging wave.",
@@ -33222,7 +33222,7 @@ window.VS_DATA = {
     {
       "name": "Vjaya Sisters",
       "icon": "assets/icons/weapons/vjaya_sisters.png?v=ebcb630f",
-      "sprite": "assets/icons/weapons/vjaya_sisters_sprite.png?v=69f4e767",
+      "sprite": "assets/icons/weapons/vjaya_sisters_sprite.png?v=a2ea3a0b",
       "category": "Union",
       "method": null,
       "description": "Union of Sword Brothers and Thunder Loop. Lightning triggers sword explosions with brief Invulnerability.",
@@ -33327,7 +33327,7 @@ window.VS_DATA = {
     {
       "name": "Pentagram",
       "icon": "assets/icons/weapons/pentagram.png?v=b3bc205e",
-      "sprite": "assets/icons/weapons/pentagram_sprite.png?v=ecbfeb7e",
+      "sprite": "assets/icons/weapons/pentagram_sprite.png?v=644b80b5",
       "category": "Base",
       "method": "Evolution",
       "description": "Erases everything in sight.",
@@ -33407,7 +33407,7 @@ window.VS_DATA = {
     {
       "name": "Gorgeous Moon",
       "icon": "assets/icons/weapons/gorgeous_moon.png?v=7f1e15bb",
-      "sprite": "assets/icons/weapons/gorgeous_moon_sprite.png?v=c2824fd4",
+      "sprite": "assets/icons/weapons/gorgeous_moon_sprite.png?v=22e7b72f",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Pentagram. Generates extra gems and gathers all of them.",
@@ -33478,7 +33478,7 @@ window.VS_DATA = {
     {
       "name": "Summon Spirit Tornado",
       "icon": "assets/icons/weapons/summon_spirit_tornado.png?v=a55866fa",
-      "sprite": "assets/icons/weapons/summon_spirit_tornado_sprite.png?v=67fee9be",
+      "sprite": "assets/icons/weapons/summon_spirit_tornado_sprite.png?v=4799a23f",
       "category": "Base",
       "method": "Union",
       "description": "Summons spirits that will occasionally pick up XP gems for you.",
@@ -33563,7 +33563,7 @@ window.VS_DATA = {
     {
       "name": "Venus Crescent",
       "icon": "assets/icons/weapons/venus_crescent.png?v=445fd357",
-      "sprite": "assets/icons/weapons/venus_crescent_sprite.png?v=fede03b2",
+      "sprite": "assets/icons/weapons/venus_crescent_sprite.png?v=8e6bb8e5",
       "category": "Union",
       "method": null,
       "description": "Union of Summon Spirit Tornado and Gorgeous Moon. Love, Beauty and Light.",
@@ -33624,7 +33624,7 @@ window.VS_DATA = {
     {
       "name": "Peachone",
       "icon": "assets/icons/weapons/peachone.png?v=bb1c28eb",
-      "sprite": "assets/icons/weapons/peachone_sprite.png?v=28479e79",
+      "sprite": "assets/icons/weapons/peachone_sprite.png?v=98ffc9bc",
       "category": "Base",
       "method": "Union",
       "description": "Bombards in a circling zone.",
@@ -33733,7 +33733,7 @@ window.VS_DATA = {
     {
       "name": "Cygnus",
       "icon": "assets/icons/weapons/cygnus.png?v=84baaa34",
-      "sprite": "assets/icons/weapons/cygnus_sprite.png?v=e8265ad9",
+      "sprite": "assets/icons/weapons/cygnus_sprite.png?v=356ae369",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Bombards in a circling zone.",
@@ -33807,7 +33807,7 @@ window.VS_DATA = {
     {
       "name": "Ebony Wings",
       "icon": "assets/icons/weapons/ebony_wings.png?v=680fabab",
-      "sprite": "assets/icons/weapons/ebony_wings_sprite.png?v=d149177f",
+      "sprite": "assets/icons/weapons/ebony_wings_sprite.png?v=8c967f0c",
       "category": "Base",
       "method": "Union",
       "description": "Bombards in a circling zone.",
@@ -33916,7 +33916,7 @@ window.VS_DATA = {
     {
       "name": "Zhar Ptytsia",
       "icon": "assets/icons/weapons/zhar_ptytsia.png?v=2e7c5215",
-      "sprite": "assets/icons/weapons/zhar_ptytsia_sprite.png?v=1df91221",
+      "sprite": "assets/icons/weapons/zhar_ptytsia_sprite.png?v=bc903db3",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Bombards in a circling zone.",
@@ -33990,7 +33990,7 @@ window.VS_DATA = {
     {
       "name": "Vandalier",
       "icon": "assets/icons/weapons/vandalier.png?v=789f02e7",
-      "sprite": "assets/icons/weapons/vandalier_sprite.png?v=cd370a08",
+      "sprite": "assets/icons/weapons/vandalier_sprite.png?v=d8ddccc6",
       "category": "Union",
       "method": null,
       "description": "Union of Ebony Wings and Peachone.",
@@ -34100,7 +34100,7 @@ window.VS_DATA = {
     {
       "name": "Phiera Der Tuphello",
       "icon": "assets/icons/weapons/phiera_der_tuphello.png?v=8e1ab6bb",
-      "sprite": "assets/icons/weapons/phiera_der_tuphello_sprite.png?v=e5ae9b2a",
+      "sprite": "assets/icons/weapons/phiera_der_tuphello_sprite.png?v=7481085a",
       "category": "Base",
       "method": "Union",
       "description": "Fires quickly in four fixed directions.",
@@ -34217,7 +34217,7 @@ window.VS_DATA = {
     {
       "name": "Red Muscle",
       "icon": "assets/icons/weapons/red_muscle.png?v=169bceff",
-      "sprite": "assets/icons/weapons/red_muscle_sprite.png?v=b6b65a76",
+      "sprite": "assets/icons/weapons/red_muscle_sprite.png?v=bcd53353",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Fires quickly in four fixed directions.",
@@ -34291,7 +34291,7 @@ window.VS_DATA = {
     {
       "name": "Eight The Sparrow",
       "icon": "assets/icons/weapons/eight_the_sparrow.png?v=fc35e77b",
-      "sprite": "assets/icons/weapons/eight_the_sparrow_sprite.png?v=eed646d4",
+      "sprite": "assets/icons/weapons/eight_the_sparrow_sprite.png?v=d3a5a1fc",
       "category": "Base",
       "method": "Union",
       "description": "Fires quickly in four fixed directions.",
@@ -34408,7 +34408,7 @@ window.VS_DATA = {
     {
       "name": "Twice Upon a Time",
       "icon": "assets/icons/weapons/twice_upon_a_time.png?v=aa617bd7",
-      "sprite": "assets/icons/weapons/twice_upon_a_time_sprite.png?v=6edfb5b0",
+      "sprite": "assets/icons/weapons/twice_upon_a_time_sprite.png?v=ceb2bc31",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Fires quickly in four fixed directions.",
@@ -34482,7 +34482,7 @@ window.VS_DATA = {
     {
       "name": "Phieraggi",
       "icon": "assets/icons/weapons/phieraggi.png?v=f3353e5c",
-      "sprite": "assets/icons/weapons/phieraggi_sprite.png?v=989232bf",
+      "sprite": "assets/icons/weapons/phieraggi_sprite.png?v=1a05db10",
       "category": "Union",
       "method": null,
       "description": "Union of Phiera Der Tuphello and Eight The Sparrow. Scales with Revivals.",
@@ -34573,7 +34573,7 @@ window.VS_DATA = {
     {
       "name": "Gatti Amari",
       "icon": "assets/icons/weapons/gatti_amari.png?v=37d8c72f",
-      "sprite": "assets/icons/weapons/gatti_amari_sprite.png?v=e12f0945",
+      "sprite": "assets/icons/weapons/gatti_amari_sprite.png?v=4fff20be",
       "category": "Base",
       "method": "Evolution",
       "description": "Summons capricious projectiles. Might interact with pickups.",
@@ -34678,7 +34678,7 @@ window.VS_DATA = {
     {
       "name": "Flock Destroyer",
       "icon": "assets/icons/weapons/flock_destroyer.png?v=8e47bd56",
-      "sprite": "assets/icons/weapons/flock_destroyer_sprite.png?v=8f489155",
+      "sprite": "assets/icons/weapons/flock_destroyer_sprite.png?v=0a2310f1",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Summons capricious projectiles. Might interact with pickups.",
@@ -34740,7 +34740,7 @@ window.VS_DATA = {
     {
       "name": "Vicious Hunger",
       "icon": "assets/icons/weapons/vicious_hunger.png?v=f4c0afe0",
-      "sprite": "assets/icons/weapons/vicious_hunger_sprite.png?v=33ef18aa",
+      "sprite": "assets/icons/weapons/vicious_hunger_sprite.png?v=4bfe67f5",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Gatti Amari. Might turn anything into gold.",
@@ -34857,7 +34857,7 @@ window.VS_DATA = {
     {
       "name": "Soul Steal",
       "icon": "assets/icons/weapons/soul_steal.png?v=29541972",
-      "sprite": "assets/icons/weapons/soul_steal_sprite.png?v=6bb20535",
+      "sprite": "assets/icons/weapons/soul_steal_sprite.png?v=69203b67",
       "category": "Base",
       "method": "Union",
       "description": "Damages all enemies in sight and attempts to turn them into hearts.",
@@ -34932,7 +34932,7 @@ window.VS_DATA = {
     {
       "name": "Power of Lire",
       "icon": "assets/icons/weapons/power_of_lire.png?v=305eda6b",
-      "sprite": "assets/icons/weapons/power_of_lire_sprite.png?v=13d7d75b",
+      "sprite": "assets/icons/weapons/power_of_lire_sprite.png?v=a4056a44",
       "category": "Union",
       "method": null,
       "description": "Union of Soul Steal and Vicious Hunger. Devours enemies with insatiable greed.",
@@ -34995,7 +34995,7 @@ window.VS_DATA = {
     {
       "name": "Song of Mana",
       "icon": "assets/icons/weapons/song_of_mana.png?v=b8a8bd66",
-      "sprite": "assets/icons/weapons/song_of_mana_sprite.png?v=e1fe9bd3",
+      "sprite": "assets/icons/weapons/song_of_mana_sprite.png?v=a9fd85d6",
       "category": "Base",
       "method": "Evolution",
       "description": "Attacks vertically, passes through enemies.",
@@ -35095,7 +35095,7 @@ window.VS_DATA = {
     {
       "name": "Mannajja",
       "icon": "assets/icons/weapons/mannajja.png?v=ff79b66a",
-      "sprite": "assets/icons/weapons/mannajja_sprite.png?v=cceae338",
+      "sprite": "assets/icons/weapons/mannajja_sprite.png?v=c8831a5d",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Song of Mana. Might slow enemies down.",
@@ -35182,7 +35182,7 @@ window.VS_DATA = {
     {
       "name": "Arrow of Goth",
       "icon": "assets/icons/weapons/arrow_of_goth.png?v=ec6576aa",
-      "sprite": "assets/icons/weapons/arrow_of_goth_sprite.png?v=1ba92ff0",
+      "sprite": "assets/icons/weapons/arrow_of_goth_sprite.png?v=67aa7a40",
       "category": "Base",
       "method": "Union",
       "description": "Critical hits maximise amount of projectiles.",
@@ -35269,7 +35269,7 @@ window.VS_DATA = {
     {
       "name": "Dies Irae",
       "icon": "assets/icons/weapons/dies_irae.png?v=07738329",
-      "sprite": "assets/icons/weapons/dies_irae_sprite.png?v=70b1fccd",
+      "sprite": "assets/icons/weapons/dies_irae_sprite.png?v=3ee0d2b8",
       "category": "Union",
       "method": null,
       "description": "Union of Arrow of Goth and Mannajja. Alamaric Snipers rain down arrows, even more so on critical hit.",
@@ -35378,7 +35378,7 @@ window.VS_DATA = {
     {
       "name": "Shadow Pinion",
       "icon": "assets/icons/weapons/shadow_pinion.png?v=eb7b2755",
-      "sprite": "assets/icons/weapons/shadow_pinion_sprite.png?v=f59ad02a",
+      "sprite": "assets/icons/weapons/shadow_pinion_sprite.png?v=ab47e1df",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates damaging zones when moving, strikes when stopping.",
@@ -35488,7 +35488,7 @@ window.VS_DATA = {
     {
       "name": "Valkyrie Turner",
       "icon": "assets/icons/weapons/valkyrie_turner.png?v=db0d3ce0",
-      "sprite": "assets/icons/weapons/valkyrie_turner_sprite.png?v=392a3738",
+      "sprite": "assets/icons/weapons/valkyrie_turner_sprite.png?v=6f4c7e1b",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Shadow Pinion. Bigger, longer, faster, stronger.",
@@ -35592,7 +35592,7 @@ window.VS_DATA = {
     {
       "name": "Svarog Statue",
       "icon": "assets/icons/weapons/svarog_statue.png?v=25ab6ade",
-      "sprite": "assets/icons/weapons/svarog_statue_sprite.png?v=6013be7a",
+      "sprite": "assets/icons/weapons/svarog_statue_sprite.png?v=84f78842",
       "category": "Base",
       "method": "Union",
       "description": "Generates damaging zones when moving.",
@@ -35696,7 +35696,7 @@ window.VS_DATA = {
     {
       "name": "Darkness Illusion",
       "icon": "assets/icons/weapons/darkness_illusion.png?v=30e3c961",
-      "sprite": "assets/icons/weapons/darkness_illusion_sprite.png?v=a0fc0258",
+      "sprite": "assets/icons/weapons/darkness_illusion_sprite.png?v=6be55f74",
       "category": "Union",
       "method": null,
       "description": "Union of Svarog Statue and Valkyrie Turner. Crimson clones dance with you in the flames.",
@@ -35800,7 +35800,7 @@ window.VS_DATA = {
     {
       "name": "Clock Lancet",
       "icon": "assets/icons/weapons/clock_lancet.png?v=cd8bd94a",
-      "sprite": "assets/icons/weapons/clock_lancet_sprite.png?v=5bea3cb9",
+      "sprite": "assets/icons/weapons/clock_lancet_sprite.png?v=b8931894",
       "category": "Base",
       "method": "Evolution",
       "description": "Chance to freeze enemies in time.",
@@ -35881,7 +35881,7 @@ window.VS_DATA = {
     {
       "name": "Infinite Corridor",
       "icon": "assets/icons/weapons/infinite_corridor.png?v=290cdde6",
-      "sprite": "assets/icons/weapons/infinite_corridor_sprite.png?v=56fae5de",
+      "sprite": "assets/icons/weapons/infinite_corridor_sprite.png?v=300c681f",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Clock Lancet. Halves enemies' health.",
@@ -35941,7 +35941,7 @@ window.VS_DATA = {
     {
       "name": "Laurel",
       "icon": "assets/icons/weapons/laurel.png?v=25a4cf38",
-      "sprite": "assets/icons/weapons/laurel_sprite.png?v=f95b3f3b",
+      "sprite": "assets/icons/weapons/laurel_sprite.png?v=1db658a9",
       "category": "Base",
       "method": "Evolution",
       "description": "Shields from damage when active.",
@@ -36010,7 +36010,7 @@ window.VS_DATA = {
     {
       "name": "Crimson Shroud",
       "icon": "assets/icons/weapons/crimson_shroud.png?v=8879e3dc",
-      "sprite": "assets/icons/weapons/crimson_shroud_sprite.png?v=776e135c",
+      "sprite": "assets/icons/weapons/crimson_shroud_sprite.png?v=78091567",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Laurel. Caps incoming Damage at 10. Retaliates when losing charges.",
@@ -36066,7 +36066,7 @@ window.VS_DATA = {
     {
       "name": "Bone",
       "icon": "assets/icons/weapons/bone.png?v=11d908b2",
-      "sprite": "assets/icons/weapons/bone_sprite.png?v=3439eb4d",
+      "sprite": "assets/icons/weapons/bone_sprite.png?v=a4600300",
       "category": "Base",
       "method": "Evolution",
       "description": "Throws a bouncing projectile.",
@@ -36175,7 +36175,7 @@ window.VS_DATA = {
     {
       "name": "Anima of Mortaccio",
       "icon": "assets/icons/weapons/anima_of_mortaccio.png?v=1d5f7714",
-      "sprite": "assets/icons/weapons/anima_of_mortaccio_sprite.png?v=32d0a85b",
+      "sprite": "assets/icons/weapons/anima_of_mortaccio_sprite.png?v=a2d4469c",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Bone. Projectiles accelerate when bouncing.",
@@ -36274,7 +36274,7 @@ window.VS_DATA = {
     {
       "name": "Cherry Bomb",
       "icon": "assets/icons/weapons/cherry_bomb.png?v=d8e9beab",
-      "sprite": "assets/icons/weapons/cherry_bomb_sprite.png?v=661887ae",
+      "sprite": "assets/icons/weapons/cherry_bomb_sprite.png?v=7dfed6ab",
       "category": "Base",
       "method": "Evolution",
       "description": "Throws a bouncing projectile. Explodes, sometimes.",
@@ -36375,7 +36375,7 @@ window.VS_DATA = {
     {
       "name": "Yatta Daikarin",
       "icon": "assets/icons/weapons/yatta_daikarin.png?v=1fd4b4a7",
-      "sprite": "assets/icons/weapons/yatta_daikarin_sprite.png?v=220bd80f",
+      "sprite": "assets/icons/weapons/yatta_daikarin_sprite.png?v=cc6bf9ac",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Cherry Bomb. Generates extra explosions that can deal critical Luck-based damage.",
@@ -36470,7 +36470,7 @@ window.VS_DATA = {
     {
       "name": "Carréllo",
       "icon": "assets/icons/weapons/carrello.png?v=00b751d3",
-      "sprite": "assets/icons/weapons/carrello_sprite.png?v=7d33934b",
+      "sprite": "assets/icons/weapons/carrello_sprite.png?v=f8938ae7",
       "category": "Base",
       "method": "Evolution",
       "description": "Throws a bouncing projectile. Number of bounces affected by Amount.",
@@ -36597,7 +36597,7 @@ window.VS_DATA = {
     {
       "name": "Carozza!",
       "icon": "assets/icons/weapons/carozza!.png?v=e596fef9",
-      "sprite": "assets/icons/weapons/carozza!_sprite.png?v=87760730",
+      "sprite": "assets/icons/weapons/carozza!_sprite.png?v=50358e33",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Carréllo. Duration, Speed, and Area affect damage instead.",
@@ -36669,7 +36669,7 @@ window.VS_DATA = {
     {
       "name": "Celestial Dusting",
       "icon": "assets/icons/weapons/celestial_dusting.png?v=44a63fbf",
-      "sprite": "assets/icons/weapons/celestial_dusting_sprite.png?v=e2afa4a0",
+      "sprite": "assets/icons/weapons/celestial_dusting_sprite.png?v=3c0b919f",
       "category": "Base",
       "method": "Evolution",
       "description": "Throws a bouncing projectile. Cooldown reduces when moving.",
@@ -36790,7 +36790,7 @@ window.VS_DATA = {
     {
       "name": "Profusione D'Amore",
       "icon": "assets/icons/weapons/profusione_damore.png?v=22f4f9f9",
-      "sprite": "assets/icons/weapons/profusione_damore_sprite.png?v=c4f28c9e",
+      "sprite": "assets/icons/weapons/profusione_damore_sprite.png?v=f6f5bd8e",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Celestial Dusting. Projectiles generate a chain explosion at fixed intervals.",
@@ -36885,7 +36885,7 @@ window.VS_DATA = {
     {
       "name": "La Robba",
       "icon": "assets/icons/weapons/la_robba.png?v=ad1a8f90",
-      "sprite": "assets/icons/weapons/la_robba_sprite.png?v=8bdff13a",
+      "sprite": "assets/icons/weapons/la_robba_sprite.png?v=8318c8f7",
       "category": "Base",
       "method": null,
       "description": "Generates bouncing projectiles.",
@@ -36984,7 +36984,7 @@ window.VS_DATA = {
     {
       "name": "Greatest Jubilee",
       "icon": "assets/icons/weapons/greatest_jubilee.png?v=29bafbe3",
-      "sprite": "assets/icons/weapons/greatest_jubilee_sprite.png?v=01530b7b",
+      "sprite": "assets/icons/weapons/greatest_jubilee_sprite.png?v=71afccd3",
       "category": "Base",
       "method": null,
       "description": "Has a chance to summon light sources.",
@@ -37099,7 +37099,7 @@ window.VS_DATA = {
     {
       "name": "Bracelet",
       "icon": "assets/icons/weapons/bracelet.png?v=2db2be5e",
-      "sprite": "assets/icons/weapons/bracelet_sprite.png?v=a437b9b3",
+      "sprite": "assets/icons/weapons/bracelet_sprite.png?v=86ef5552",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires three projectiles at a random enemy.",
@@ -37199,7 +37199,7 @@ window.VS_DATA = {
     {
       "name": "Bi-Bracelet",
       "icon": "assets/icons/weapons/bi-bracelet.png?v=b669420b",
-      "sprite": "assets/icons/weapons/bi-bracelet_sprite.png?v=148aea6e",
+      "sprite": "assets/icons/weapons/bi-bracelet_sprite.png?v=089af627",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Fires three projectiles at a random enemy.",
@@ -37307,7 +37307,7 @@ window.VS_DATA = {
     {
       "name": "Tri-Bracelet",
       "icon": "assets/icons/weapons/tri-bracelet.png?v=27dd7aea",
-      "sprite": "assets/icons/weapons/tri-bracelet_sprite.png?v=3fbcdf7a",
+      "sprite": "assets/icons/weapons/tri-bracelet_sprite.png?v=e5fb99ab",
       "category": "Evolution",
       "method": "Union",
       "description": "Fires three projectiles at a random enemy.",
@@ -37425,7 +37425,7 @@ window.VS_DATA = {
     {
       "name": "Kaiser Knuckle",
       "icon": "assets/icons/weapons/kaiser_knuckle.png?v=57e9f817",
-      "sprite": "assets/icons/weapons/kaiser_knuckle_sprite.png?v=2a7369a9",
+      "sprite": "assets/icons/weapons/kaiser_knuckle_sprite.png?v=a7cda915",
       "category": "Base",
       "method": "Union",
       "description": "Throws a flurry of close-range punches.",
@@ -37503,7 +37503,7 @@ window.VS_DATA = {
     {
       "name": "Lapiste Tepisto",
       "icon": "assets/icons/weapons/lapiste_tepisto.png?v=61515ce5",
-      "sprite": "assets/icons/weapons/lapiste_tepisto_sprite.png?v=c0c5ac61",
+      "sprite": "assets/icons/weapons/lapiste_tepisto_sprite.png?v=87ae7b04",
       "category": "Union",
       "method": null,
       "description": "Union of Kaiser Knuckle and Tri-Bracelet. Launches a barrage of stony fists.",
@@ -37607,7 +37607,7 @@ window.VS_DATA = {
     {
       "name": "Candybox",
       "icon": "assets/icons/weapons/candybox.png?v=818c826f",
-      "sprite": "assets/icons/weapons/candybox_sprite.png?v=125eb56b",
+      "sprite": "assets/icons/weapons/candybox_sprite.png?v=a63f7b3c",
       "category": "Base",
       "method": "Gift",
       "description": "Allows you to choose any unlocked base weapon.",
@@ -37632,7 +37632,7 @@ window.VS_DATA = {
     {
       "name": "Super Candybox II Turbo",
       "icon": "assets/icons/weapons/super_candybox_ii_turbo.png?v=34be8d56",
-      "sprite": "assets/icons/weapons/super_candybox_ii_turbo_sprite.png?v=8f296bb4",
+      "sprite": "assets/icons/weapons/super_candybox_ii_turbo_sprite.png?v=58896208",
       "category": "Evolution",
       "method": null,
       "description": "Gift of Candybox. Allows to choose among a selection of advanced weapons.",
@@ -37655,7 +37655,7 @@ window.VS_DATA = {
     {
       "name": "Pako Battiliar",
       "icon": "assets/icons/weapons/pako_battiliar.png?v=9aabde0c",
-      "sprite": "assets/icons/weapons/pako_battiliar_sprite.png?v=dd773131",
+      "sprite": "assets/icons/weapons/pako_battiliar_sprite.png?v=ee8a7051",
       "category": "Base",
       "method": "Evolution",
       "description": "May retaliate when losing health.",
@@ -37762,7 +37762,7 @@ window.VS_DATA = {
     {
       "name": "Mazo Familiar",
       "icon": "assets/icons/weapons/mazo_familiar.png?v=1af9873e",
-      "sprite": "assets/icons/weapons/mazo_familiar_sprite.png?v=49ed05aa",
+      "sprite": "assets/icons/weapons/mazo_familiar_sprite.png?v=9d816968",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Pako Battiliar. Damage and Amount affected by Max Health.",
@@ -37860,7 +37860,7 @@ window.VS_DATA = {
     {
       "name": "Ammo Appalate",
       "icon": "assets/icons/weapons/ammo_appalate.png?v=e33d515c",
-      "sprite": "assets/icons/weapons/ammo_appalate_sprite.png?v=d483a9e1",
+      "sprite": "assets/icons/weapons/ammo_appalate_sprite.png?v=426ceb7e",
       "category": "Base",
       "method": "Evolution",
       "description": "Aims at an enemy in the faced direction. Stockpiles projectiles when enemies are out of range.",
@@ -37981,7 +37981,7 @@ window.VS_DATA = {
     {
       "name": "Horse Cartridge",
       "icon": "assets/icons/weapons/horse_cartridge.png?v=663ca444",
-      "sprite": "assets/icons/weapons/horse_cartridge_sprite.png?v=6fcad98a",
+      "sprite": "assets/icons/weapons/horse_cartridge_sprite.png?v=5d88b7b7",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Aims at an enemy opposite of the faced direction. Stockpiles projectiles when enemies are out of range.",
@@ -38090,7 +38090,7 @@ window.VS_DATA = {
     {
       "name": "Gunastrophe",
       "icon": "assets/icons/weapons/gunastrophe.png?v=e882c058",
-      "sprite": "assets/icons/weapons/gunastrophe_sprite.png?v=18f78d9f",
+      "sprite": "assets/icons/weapons/gunastrophe_sprite.png?v=3a64ff91",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Ammo Appalate. Fire unorthodox projectiles at enemies in sight.",
@@ -38184,7 +38184,7 @@ window.VS_DATA = {
     {
       "name": "Victory Sword",
       "icon": "assets/icons/weapons/victory_sword.png?v=619404ea",
-      "sprite": "assets/icons/weapons/victory_sword_sprite.png?v=74fd246f",
+      "sprite": "assets/icons/weapons/victory_sword_sprite.png?v=64824813",
       "category": "Base",
       "method": "Gift",
       "description": "Strikes with a combo attack at the nearest enemy. Retaliates.",
@@ -38289,7 +38289,7 @@ window.VS_DATA = {
     {
       "name": "Sole Solution",
       "icon": "assets/icons/weapons/sole_solution.png?v=b2904ce1",
-      "sprite": "assets/icons/weapons/sole_solution_sprite.png?v=ee4d4867",
+      "sprite": "assets/icons/weapons/sole_solution_sprite.png?v=867113e2",
       "category": "Evolution",
       "method": null,
       "description": "Gift of Victory Sword. The more enemies are defeated, the stronger it grows.",
@@ -38337,7 +38337,7 @@ window.VS_DATA = {
     {
       "name": "Flames of Misspell",
       "icon": "assets/icons/weapons/flames_of_misspell.png?v=9a1b5485",
-      "sprite": "assets/icons/weapons/flames_of_misspell_sprite.png?v=65a9a50c",
+      "sprite": "assets/icons/weapons/flames_of_misspell_sprite.png?v=e001aff3",
       "category": "Base",
       "method": "Evolution",
       "description": "Emits cones of flames.",
@@ -38441,7 +38441,7 @@ window.VS_DATA = {
     {
       "name": "Ashes of Muspell",
       "icon": "assets/icons/weapons/ashes_of_muspell.png?v=b3068cc9",
-      "sprite": "assets/icons/weapons/ashes_of_muspell_sprite.png?v=6da50158",
+      "sprite": "assets/icons/weapons/ashes_of_muspell_sprite.png?v=fbd0eb77",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Flames of Misspell. The more enemies are defeated, the stronger it grows.",
@@ -38538,7 +38538,7 @@ window.VS_DATA = {
     {
       "name": "Unearthly Bolt",
       "icon": "assets/icons/weapons/unearthly_bolt.png?v=d23de229",
-      "sprite": "assets/icons/weapons/unearthly_bolt_sprite.png?v=d2724705",
+      "sprite": "assets/icons/weapons/unearthly_bolt_sprite.png?v=003a7e38",
       "category": "Base",
       "method": "Evolution",
       "description": "Critical hits generate damaging zones. Revivals affect damage of consecutive critical hits.",
@@ -38619,7 +38619,7 @@ window.VS_DATA = {
     {
       "name": "Spirit Disturbance",
       "icon": "assets/icons/weapons/spirit_disturbance.png?v=ae574167",
-      "sprite": "assets/icons/weapons/spirit_disturbance_sprite.png?v=41697c1a",
+      "sprite": "assets/icons/weapons/spirit_disturbance_sprite.png?v=4d04b550",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Unearthly Bolt. Always deals critical hits.",
@@ -38683,7 +38683,7 @@ window.VS_DATA = {
     {
       "name": "Glass Fandango",
       "icon": "assets/icons/weapons/glass_fandango.png?v=c190bc47",
-      "sprite": "assets/icons/weapons/glass_fandango_sprite.png?v=0f30874c",
+      "sprite": "assets/icons/weapons/glass_fandango_sprite.png?v=c0a442f0",
       "category": "Base",
       "method": "Evolution",
       "description": "Stronger with movement, Orologions, and against frozen enemies.",
@@ -38767,7 +38767,7 @@ window.VS_DATA = {
     {
       "name": "Celestial Voulge",
       "icon": "assets/icons/weapons/celestial_voulge.png?v=f21c65e6",
-      "sprite": "assets/icons/weapons/celestial_voulge_sprite.png?v=2e26ab95",
+      "sprite": "assets/icons/weapons/celestial_voulge_sprite.png?v=1da2fc3d",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Glass Fandango. Might deal critical damage and freeze enemies. Turns Orologions into Starry Heavens.",
@@ -38856,7 +38856,7 @@ window.VS_DATA = {
     {
       "name": "Penshin Fatcha",
       "icon": "assets/icons/weapons/penshin_fatcha.png?v=2699289c",
-      "sprite": "assets/icons/weapons/penshin_fatcha_sprite.png?v=99e0c2e1",
+      "sprite": "assets/icons/weapons/penshin_fatcha_sprite.png?v=8db9e600",
       "category": "Base",
       "method": "Evolution",
       "description": "A selection of aquatic armaments that can evolve endlessly. (Default)|\nChoose a new form. Level up bonuses from all previous forms carry over to the new form. (Evolved",
@@ -38892,7 +38892,7 @@ window.VS_DATA = {
     {
       "name": "Tonno Subito",
       "icon": "assets/icons/weapons/tonno_subito.png?v=da158fb5",
-      "sprite": "assets/icons/weapons/tonno_subito_sprite.png?v=61433cb9",
+      "sprite": "assets/icons/weapons/tonno_subito_sprite.png?v=cd3f61f0",
       "category": "Base",
       "method": "Evolution",
       "description": "Basic tuna. Level up bonuses focus on Speed.",
@@ -38980,7 +38980,7 @@ window.VS_DATA = {
     {
       "name": "Tonnado",
       "icon": "assets/icons/weapons/tonnado.png?v=8d31dd93",
-      "sprite": "assets/icons/weapons/tonnado_sprite.png?v=ad2c417a",
+      "sprite": "assets/icons/weapons/tonnado_sprite.png?v=63a2b517",
       "category": "Base",
       "method": "Evolution",
       "description": "Whipped tuna. Level up bonuses focus on Duration.",
@@ -39068,7 +39068,7 @@ window.VS_DATA = {
     {
       "name": "Tonn'omoto",
       "icon": "assets/icons/weapons/tonnomoto.png?v=0ba15fb1",
-      "sprite": "assets/icons/weapons/tonnomoto_sprite.png?v=08b09806",
+      "sprite": "assets/icons/weapons/tonnomoto_sprite.png?v=54456211",
       "category": "Base",
       "method": "Evolution",
       "description": "Freshwater tuna. Level up bonuses focus on Cooldown.",
@@ -39156,7 +39156,7 @@ window.VS_DATA = {
     {
       "name": "Tonn'oddeeo",
       "icon": "assets/icons/weapons/tonnoddeeo.png?v=4c452bad",
-      "sprite": "assets/icons/weapons/tonnoddeeo_sprite.png?v=4d64d3d3",
+      "sprite": "assets/icons/weapons/tonnoddeeo_sprite.png?v=19650e37",
       "category": "Base",
       "method": "Evolution",
       "description": "Heavenly tuna. Level up bonuses focus on Amount.",
@@ -39244,7 +39244,7 @@ window.VS_DATA = {
     {
       "name": "Tonne",
       "icon": "assets/icons/weapons/tonne.png?v=ffa826e4",
-      "sprite": "assets/icons/weapons/tonne_sprite.png?v=2975cf63",
+      "sprite": "assets/icons/weapons/tonne_sprite.png?v=6cf3f99c",
       "category": "Base",
       "method": "Evolution",
       "description": "King-sized tuna. Level up bonuses focus on Area. Amount affects hit box frequency instead.",
@@ -39332,7 +39332,7 @@ window.VS_DATA = {
     {
       "name": "Unsurpassed",
       "icon": "assets/icons/weapons/unsurpassed.png?v=e2c6fe7f",
-      "sprite": "assets/icons/weapons/unsurpassed_sprite.png?v=8b2e4148",
+      "sprite": "assets/icons/weapons/unsurpassed_sprite.png?v=0a5b827a",
       "category": "Base",
       "method": "Evolution",
       "description": "Premium tuna. Level up bonuses focus on Might.",
@@ -39420,7 +39420,7 @@ window.VS_DATA = {
     {
       "name": "Miracle of Multiplication",
       "icon": "assets/icons/weapons/miracle_of_multiplication.png?v=ea0c86c2",
-      "sprite": "assets/icons/weapons/miracle_of_multiplication_sprite.png?v=c3589254",
+      "sprite": "assets/icons/weapons/miracle_of_multiplication_sprite.png?v=378590b7",
       "category": "Evolution",
       "method": null,
       "description": "Summons all tuna forms used this run, splitting all level up bonuses evenly. Cannot evolve.",
@@ -39509,7 +39509,7 @@ window.VS_DATA = {
     {
       "name": "Santa Javelin",
       "icon": "assets/icons/weapons/santa_javelin.png?v=157412be",
-      "sprite": "assets/icons/weapons/santa_javelin_sprite.png?v=be0eb5e2",
+      "sprite": "assets/icons/weapons/santa_javelin_sprite.png?v=d4fe118b",
       "category": "Base",
       "method": "Evolution",
       "description": "Duration affects Amount. Can deal critical damage.",
@@ -39649,7 +39649,7 @@ window.VS_DATA = {
     {
       "name": "Levelin'Eh",
       "icon": "assets/icons/weapons/levelineh.png?v=9f24e024",
-      "sprite": "assets/icons/weapons/levelineh_sprite.png?v=4fed83b3",
+      "sprite": "assets/icons/weapons/levelineh_sprite.png?v=e0bcb5bf",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Duration affects Amount. Can deal critical damage.",
@@ -39737,7 +39737,7 @@ window.VS_DATA = {
     {
       "name": "Seraphic Cry",
       "icon": "assets/icons/weapons/seraphic_cry.png?v=1fce664e",
-      "sprite": "assets/icons/weapons/seraphic_cry_sprite.png?v=d198efca",
+      "sprite": "assets/icons/weapons/seraphic_cry_sprite.png?v=fd89f246",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Santa Javelin. Critical damage affected by Luck. Turns Rosaries into Weird Souls Purifiers.",
@@ -39870,7 +39870,7 @@ window.VS_DATA = {
     {
       "name": "Gaze of Gaea",
       "icon": "assets/icons/weapons/gaze_of_gaea.png?v=4664b897",
-      "sprite": "assets/icons/weapons/gaze_of_gaea_sprite.png?v=91b155d3",
+      "sprite": "assets/icons/weapons/gaze_of_gaea_sprite.png?v=065abcec",
       "category": "Base",
       "method": "Evolution",
       "description": "Might Defang enemies.",
@@ -39956,7 +39956,7 @@ window.VS_DATA = {
     {
       "name": "Embrace of Gaea",
       "icon": "assets/icons/weapons/embrace_of_gaea.png?v=c41db23b",
-      "sprite": "assets/icons/weapons/embrace_of_gaea_sprite.png?v=2cc33fb1",
+      "sprite": "assets/icons/weapons/embrace_of_gaea_sprite.png?v=24e7c1f3",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Gaze of Gaea. Damage is increased while invulnerable. Retaliates.",
@@ -40046,7 +40046,7 @@ window.VS_DATA = {
     {
       "name": "Magi-Stone",
       "icon": "assets/icons/weapons/magi-stone.png?v=a8daf9c4",
-      "sprite": "assets/icons/weapons/magi-stone_sprite.png?v=7768e2df",
+      "sprite": "assets/icons/weapons/magi-stone_sprite.png?v=ea31eb88",
       "category": "Base",
       "method": "Evolution",
       "description": "Deals fixed damage based on Weapon Level.",
@@ -40140,7 +40140,7 @@ window.VS_DATA = {
     {
       "name": "Kyra-Stones",
       "icon": "assets/icons/weapons/kyra-stones.png?v=7412c140",
-      "sprite": "assets/icons/weapons/kyra-stones_sprite.png?v=df953df1",
+      "sprite": "assets/icons/weapons/kyra-stones_sprite.png?v=d4e28611",
       "category": "Evolution",
       "method": "Union",
       "description": "Evolved Magi-Stone. Damage increases when Player Level is above 80. Amount increases with visible enemies.",
@@ -40229,7 +40229,7 @@ window.VS_DATA = {
     {
       "name": "Descent into Misery",
       "icon": "assets/icons/weapons/descent_into_misery.png?v=8a9e5e6d",
-      "sprite": "assets/icons/weapons/descent_into_misery_sprite.png?v=814f8f18",
+      "sprite": "assets/icons/weapons/descent_into_misery_sprite.png?v=9ee91fff",
       "category": "Base",
       "method": "Union",
       "description": "Cursed item. Amount affects Damage. Critical hits or changing movement direction ensure extra attacks.",
@@ -40306,7 +40306,7 @@ window.VS_DATA = {
     {
       "name": "Shimmering Sands",
       "icon": "assets/icons/weapons/shimmering_sands.png?v=6b9ca14e",
-      "sprite": "assets/icons/weapons/shimmering_sands_sprite.png?v=5c321dff",
+      "sprite": "assets/icons/weapons/shimmering_sands_sprite.png?v=479fd0ef",
       "category": "Union",
       "method": null,
       "description": "Union of Kyra-Stones and Descent Into Misery. Quicksand drags enemies down to hell.",
@@ -40353,7 +40353,7 @@ window.VS_DATA = {
     {
       "name": "Phas3r",
       "icon": "assets/icons/weapons/phas3r.png?v=401b27e2",
-      "sprite": "assets/icons/weapons/phas3r_sprite.png?v=c7dd78c3",
+      "sprite": "assets/icons/weapons/phas3r_sprite.png?v=29ec52c4",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates thin damaging zones. High Amount scaling.",
@@ -40422,7 +40422,7 @@ window.VS_DATA = {
     {
       "name": "Photonstorm",
       "icon": "assets/icons/weapons/photonstorm.png?v=08415441",
-      "sprite": "assets/icons/weapons/photonstorm_sprite.png?v=cabbe6ee",
+      "sprite": "assets/icons/weapons/photonstorm_sprite.png?v=af79cac2",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Phas3r. Multiplies number of projectiles by up to 5, depending on Luck.",
@@ -40484,7 +40484,7 @@ window.VS_DATA = {
     {
       "name": "Arma Dio",
       "icon": "assets/icons/weapons/arma_dio.png?v=0c5531bf",
-      "sprite": "assets/icons/weapons/arma_dio_sprite.png?v=9779e6fd",
+      "sprite": "assets/icons/weapons/arma_dio_sprite.png?v=269548b2",
       "category": "Base",
       "method": null,
       "description": "Allows you to choose an extra passive weapon.",
@@ -40509,7 +40509,7 @@ window.VS_DATA = {
     {
       "name": "Chaos Rune",
       "icon": "assets/icons/weapons/chaos_rune.png?v=e9335a76",
-      "sprite": "assets/icons/weapons/chaos_rune_sprite.png?v=966313de",
+      "sprite": "assets/icons/weapons/chaos_rune_sprite.png?v=b31fb0fc",
       "category": "Base",
       "method": "Evolution",
       "description": "Speed and Duration affect the number of hit boxes instead.",
@@ -40591,7 +40591,7 @@ window.VS_DATA = {
     {
       "name": "Wicked Ruler",
       "icon": "assets/icons/weapons/wicked_ruler.png?v=c85d614e",
-      "sprite": "assets/icons/weapons/wicked_ruler_sprite.png?v=47044f21",
+      "sprite": "assets/icons/weapons/wicked_ruler_sprite.png?v=cabdd877",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Chaos Rune. Exerts control over wild magical forces.",
@@ -40664,7 +40664,7 @@ window.VS_DATA = {
     {
       "name": "Silver Wind",
       "icon": "assets/icons/weapons/silver_wind.png?v=9f68b65a",
-      "sprite": "assets/icons/weapons/silver_wind_sprite.png?v=af1cdb66",
+      "sprite": "assets/icons/weapons/silver_wind_sprite.png?v=07810c2c",
       "category": "Base",
       "method": "Evolution",
       "description": "Defeated enemies might drop hearts.",
@@ -40792,7 +40792,7 @@ window.VS_DATA = {
     {
       "name": "Festive Winds",
       "icon": "assets/icons/weapons/festive_winds.png?v=f9ba3877",
-      "sprite": "assets/icons/weapons/festive_winds_sprite.png?v=8fc3f0ea",
+      "sprite": "assets/icons/weapons/festive_winds_sprite.png?v=88736939",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Evolved Silver Wind. Weakens enemies defenses.",
@@ -40896,7 +40896,7 @@ window.VS_DATA = {
     {
       "name": "Argent Flow",
       "icon": "assets/icons/weapons/argent_flow.png?v=067608ab",
-      "sprite": "assets/icons/weapons/argent_flow_sprite.png?v=345e8021",
+      "sprite": "assets/icons/weapons/argent_flow_sprite.png?v=745095ad",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Festive Winds. Shreds enemies defenses.",
@@ -40998,7 +40998,7 @@ window.VS_DATA = {
     {
       "name": "108 Bocce",
       "icon": "assets/icons/weapons/108_bocce.png?v=d465a580",
-      "sprite": "assets/icons/weapons/108_bocce_sprite.png?v=7c27ed69",
+      "sprite": "assets/icons/weapons/108_bocce_sprite.png?v=bc74c247",
       "category": "Base",
       "method": "Union",
       "description": "Actually it's just 8. Damage affected by the difference between Curse and Luck.",
@@ -41074,7 +41074,7 @@ window.VS_DATA = {
     {
       "name": "108 Responsive Prayers",
       "icon": "assets/icons/weapons/108_responsive_prayers.png?v=6dc2ba07",
-      "sprite": "assets/icons/weapons/108_responsive_prayers_sprite.png?v=8ced1f42",
+      "sprite": "assets/icons/weapons/108_responsive_prayers_sprite.png?v=425b4aad",
       "category": "Base",
       "method": "Union",
       "description": "Actually it's just 16. Damage affected by the difference between Curse and Luck.",
@@ -41155,7 +41155,7 @@ window.VS_DATA = {
     {
       "name": "Road to Heaven",
       "icon": "assets/icons/weapons/road_to_heaven.png?v=51ebb286",
-      "sprite": "assets/icons/weapons/road_to_heaven_sprite.png?v=5ef92cc7",
+      "sprite": "assets/icons/weapons/road_to_heaven_sprite.png?v=aac2d350",
       "category": "Union",
       "method": null,
       "description": "Union of 108 Bocce and 108 Responsive Prayers. Activate 108 times to glimpse enlightenment.",
@@ -41220,7 +41220,7 @@ window.VS_DATA = {
     {
       "name": "Four Seasons",
       "icon": "assets/icons/weapons/four_seasons.png?v=65ace93c",
-      "sprite": "assets/icons/weapons/four_seasons_sprite.png?v=5cb9d744",
+      "sprite": "assets/icons/weapons/four_seasons_sprite.png?v=267a7d38",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates 4 explosions. Amount and Duration affect damage instead.",
@@ -41293,7 +41293,7 @@ window.VS_DATA = {
     {
       "name": "Godai Shuffle",
       "icon": "assets/icons/weapons/godai_shuffle.png?v=2c977aab",
-      "sprite": "assets/icons/weapons/godai_shuffle_sprite.png?v=2d780af0",
+      "sprite": "assets/icons/weapons/godai_shuffle_sprite.png?v=abad935f",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Four Seasons. Generates an additional explosion.",
@@ -41357,7 +41357,7 @@ window.VS_DATA = {
     {
       "name": "Summon Night",
       "icon": "assets/icons/weapons/summon_night.png?v=9695c476",
-      "sprite": "assets/icons/weapons/summon_night_sprite.png?v=b403a9ae",
+      "sprite": "assets/icons/weapons/summon_night_sprite.png?v=dd60d70e",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates damaging zones above the character.",
@@ -41440,7 +41440,7 @@ window.VS_DATA = {
     {
       "name": "Echo Night",
       "icon": "assets/icons/weapons/echo_night.png?v=1a48da27",
-      "sprite": "assets/icons/weapons/echo_night_sprite.png?v=ff5cdd2c",
+      "sprite": "assets/icons/weapons/echo_night_sprite.png?v=7e3292b6",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Summon Night. Also generates damaging zones below the character.",
@@ -41516,7 +41516,7 @@ window.VS_DATA = {
     {
       "name": "Mirage Robe",
       "icon": "assets/icons/weapons/mirage_robe.png?v=33e4328d",
-      "sprite": "assets/icons/weapons/mirage_robe_sprite.png?v=17828433",
+      "sprite": "assets/icons/weapons/mirage_robe_sprite.png?v=d14643d6",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates freezing static projectiles with a chance to explode.",
@@ -41615,7 +41615,7 @@ window.VS_DATA = {
     {
       "name": "J'Odore",
       "icon": "assets/icons/weapons/jodore.png?v=171f0b82",
-      "sprite": "assets/icons/weapons/jodore_sprite.png?v=bd95785c",
+      "sprite": "assets/icons/weapons/jodore_sprite.png?v=6a7a6b5a",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Mirage Robe. Projectiles move and confuse enemies.",
@@ -41713,7 +41713,7 @@ window.VS_DATA = {
     {
       "name": "Mille Bolle Blu",
       "icon": "assets/icons/weapons/mille_bolle_blu.png?v=73e6f1e1",
-      "sprite": "assets/icons/weapons/mille_bolle_blu_sprite.png?v=f1503301",
+      "sprite": "assets/icons/weapons/mille_bolle_blu_sprite.png?v=0ac500cb",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires lingering projectiles.",
@@ -41816,7 +41816,7 @@ window.VS_DATA = {
     {
       "name": "Boo Roo Boolle",
       "icon": "assets/icons/weapons/boo_roo_boolle.png?v=5848b51d",
-      "sprite": "assets/icons/weapons/boo_roo_boolle_sprite.png?v=187d6af4",
+      "sprite": "assets/icons/weapons/boo_roo_boolle_sprite.png?v=f9d36733",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Mille Bolle Blu. Projectiles can hit the same target more than once.",
@@ -41910,7 +41910,7 @@ window.VS_DATA = {
     {
       "name": "LunarMight",
       "icon": "assets/icons/weapons/lunarmight.png?v=813c74c5",
-      "sprite": "assets/icons/weapons/lunarmight_sprite.png?v=4ade8418",
+      "sprite": "assets/icons/weapons/lunarmight_sprite.png?v=0b6a4689",
       "category": "Base",
       "method": "Union",
       "description": "Generates a damaging zone that slightly increases Might.",
@@ -41984,7 +41984,7 @@ window.VS_DATA = {
     {
       "name": "LunarSight",
       "icon": "assets/icons/weapons/lunarsight.png?v=c86eb574",
-      "sprite": "assets/icons/weapons/lunarsight_sprite.png?v=bb346649",
+      "sprite": "assets/icons/weapons/lunarsight_sprite.png?v=ae6e7d39",
       "category": "Base",
       "method": "Union",
       "description": "Generates damaging zones that occasionally follow the character.",
@@ -42058,7 +42058,7 @@ window.VS_DATA = {
     {
       "name": "LunarBight",
       "icon": "assets/icons/weapons/lunarbight.png?v=864febd9",
-      "sprite": "assets/icons/weapons/lunarbight_sprite.png?v=671faa43",
+      "sprite": "assets/icons/weapons/lunarbight_sprite.png?v=23f078a2",
       "category": "Base",
       "method": "Union",
       "description": "Has a chance to slow down enemies hit.",
@@ -42132,7 +42132,7 @@ window.VS_DATA = {
     {
       "name": "LunarFlight",
       "icon": "assets/icons/weapons/lunarflight.png?v=c4f326a5",
-      "sprite": "assets/icons/weapons/lunarflight_sprite.png?v=9baa1b8e",
+      "sprite": "assets/icons/weapons/lunarflight_sprite.png?v=566e092a",
       "category": "Union",
       "method": null,
       "description": "Union of LunarMight, LunarSight, and LunarBight. Become one with the lunar glyphs.",
@@ -42186,7 +42186,7 @@ window.VS_DATA = {
     {
       "name": "Night Sword",
       "icon": "assets/icons/weapons/night_sword.png?v=13d6782c",
-      "sprite": "assets/icons/weapons/night_sword_sprite.png?v=6a8cc92b",
+      "sprite": "assets/icons/weapons/night_sword_sprite.png?v=0b6c80be",
       "category": "Base",
       "method": "Evolution",
       "description": "Retaliates with a bonus damage affected by Greed. Might steal hearts.",
@@ -42298,7 +42298,7 @@ window.VS_DATA = {
     {
       "name": "Muramasa",
       "icon": "assets/icons/weapons/muramasa.png?v=7971ea80",
-      "sprite": "assets/icons/weapons/muramasa_sprite.png?v=005cd291",
+      "sprite": "assets/icons/weapons/muramasa_sprite.png?v=a2b2faa2",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Night Sword. Enables critical hits and combo finisher. Drains Health.",
@@ -42419,7 +42419,7 @@ window.VS_DATA = {
     {
       "name": "Scarlet Needle",
       "icon": "assets/icons/weapons/scarlet_needle.png?v=c99ba34a",
-      "sprite": "assets/icons/weapons/scarlet_needle_sprite.png?v=fc303efa",
+      "sprite": "assets/icons/weapons/scarlet_needle_sprite.png?v=daba4f40",
       "category": "Base",
       "method": "Evolution",
       "description": "Damaging needles pin the nearest enemy in place.",
@@ -42510,7 +42510,7 @@ window.VS_DATA = {
     {
       "name": "Cardinal Rain",
       "icon": "assets/icons/weapons/cardinal_rain.png?v=51121394",
-      "sprite": "assets/icons/weapons/cardinal_rain_sprite.png?v=880835d1",
+      "sprite": "assets/icons/weapons/cardinal_rain_sprite.png?v=efa1b2ed",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Scarlet Needle. Endless rain can hit in any location.",
@@ -42592,7 +42592,7 @@ window.VS_DATA = {
     {
       "name": "Ashella",
       "icon": "assets/icons/weapons/ashella.png?v=c9e15649",
-      "sprite": "assets/icons/weapons/ashella_sprite.png?v=72ca0aeb",
+      "sprite": "assets/icons/weapons/ashella_sprite.png?v=991fef0c",
       "category": "Base",
       "method": "Evolution",
       "description": "Can deal critical hits.",
@@ -42681,7 +42681,7 @@ window.VS_DATA = {
     {
       "name": "Bloodlust",
       "icon": "assets/icons/weapons/bloodlust.png?v=d7b5f714",
-      "sprite": "assets/icons/weapons/bloodlust_sprite.png?v=6e41a2a5",
+      "sprite": "assets/icons/weapons/bloodlust_sprite.png?v=a3738a73",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Ashella. Critical damage affected by Amount.",
@@ -42768,7 +42768,7 @@ window.VS_DATA = {
     {
       "name": "Incineration",
       "icon": "assets/icons/weapons/incineration.png?v=82faac3b",
-      "sprite": "assets/icons/weapons/incineration_sprite.png?v=0f0c8148",
+      "sprite": "assets/icons/weapons/incineration_sprite.png?v=323e3821",
       "category": "Base",
       "method": "Evolution",
       "description": "Erases enemies in the faced direction.",
@@ -42833,7 +42833,7 @@ window.VS_DATA = {
     {
       "name": "Dust to Dust",
       "icon": "assets/icons/weapons/dust_to_dust.png?v=0db32b0e",
-      "sprite": "assets/icons/weapons/dust_to_dust_sprite.png?v=b76e59ca",
+      "sprite": "assets/icons/weapons/dust_to_dust_sprite.png?v=1e8d6485",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Incineration. Infernal ashes blow back, erasing enemies.",
@@ -42889,7 +42889,7 @@ window.VS_DATA = {
     {
       "name": "Screams from the Void",
       "icon": "assets/icons/weapons/screams_from_the_void.png?v=c57735c5",
-      "sprite": "assets/icons/weapons/screams_from_the_void_sprite.png?v=893b2377",
+      "sprite": "assets/icons/weapons/screams_from_the_void_sprite.png?v=bf685597",
       "category": "Base",
       "method": "Evolution",
       "description": "Unleash screams with high knockback. Retaliates.",
@@ -42955,7 +42955,7 @@ window.VS_DATA = {
     {
       "name": "Forbidden Siren",
       "icon": "assets/icons/weapons/forbidden_siren.png?v=af2e2d28",
-      "sprite": "assets/icons/weapons/forbidden_siren_sprite.png?v=5788c6b7",
+      "sprite": "assets/icons/weapons/forbidden_siren_sprite.png?v=fdbd538a",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Screams from the Void. Pulls and defangs enemies.",
@@ -43012,7 +43012,7 @@ window.VS_DATA = {
     {
       "name": "Blacken Firmament",
       "icon": "assets/icons/weapons/blacken_firmament.png?v=7d936c38",
-      "sprite": "assets/icons/weapons/blacken_firmament_sprite.png?v=c22a7794",
+      "sprite": "assets/icons/weapons/blacken_firmament_sprite.png?v=63779062",
       "category": "Base",
       "method": "Evolution",
       "description": "Erases a random enemy, occasionally leaving a damaging tear in reality.",
@@ -43110,7 +43110,7 @@ window.VS_DATA = {
     {
       "name": "Damnation",
       "icon": "assets/icons/weapons/damnation.png?v=dc27d229",
-      "sprite": "assets/icons/weapons/damnation_sprite.png?v=f0e2055d",
+      "sprite": "assets/icons/weapons/damnation_sprite.png?v=116f95a7",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Blacken Firmament. Draws enemies to ruin.",
@@ -43199,7 +43199,7 @@ window.VS_DATA = {
     {
       "name": "FireFall",
       "icon": "assets/icons/weapons/firefall.png?v=da34ec59",
-      "sprite": "assets/icons/weapons/firefall_sprite.png?v=83ef52a5",
+      "sprite": "assets/icons/weapons/firefall_sprite.png?v=a66b1351",
       "category": "Base",
       "method": "Union",
       "description": "Strikes at the furthest enemy. Damage further multiplied by Might.",
@@ -43263,7 +43263,7 @@ window.VS_DATA = {
     {
       "name": "FireBall",
       "icon": "assets/icons/weapons/fireball.png?v=456cc828",
-      "sprite": "assets/icons/weapons/fireball_sprite.png?v=932599d2",
+      "sprite": "assets/icons/weapons/fireball_sprite.png?v=23233ce6",
       "category": "Base",
       "method": "Union",
       "description": "Generates an expanding damaging zone. Damage multiplied by Area.",
@@ -43335,7 +43335,7 @@ window.VS_DATA = {
     {
       "name": "FireWall",
       "icon": "assets/icons/weapons/firewall.png?v=e02f3bc2",
-      "sprite": "assets/icons/weapons/firewall_sprite.png?v=3ba74ec9",
+      "sprite": "assets/icons/weapons/firewall_sprite.png?v=553c6d24",
       "category": "Base",
       "method": "Union",
       "description": "Generates a directional damaging zone. Greatly affected by Amount.",
@@ -43406,7 +43406,7 @@ window.VS_DATA = {
     {
       "name": "FireStall",
       "icon": "assets/icons/weapons/firestall.png?v=d7bd7a5b",
-      "sprite": "assets/icons/weapons/firestall_sprite.png?v=d9f4d1e9",
+      "sprite": "assets/icons/weapons/firestall_sprite.png?v=b9678681",
       "category": "Union",
       "method": null,
       "description": "Union of Firefall, FireWall, and Fireball. Grows stronger after every singularity.",
@@ -43479,7 +43479,7 @@ window.VS_DATA = {
     {
       "name": "SpellString",
       "icon": "assets/icons/weapons/spellstring.png?v=0d1b00d6",
-      "sprite": "assets/icons/weapons/spellstring_sprite.png?v=a6f712ce",
+      "sprite": "assets/icons/weapons/spellstring_sprite.png?v=1f0a6e14",
       "category": "Base",
       "method": "Union",
       "description": "Strikes at nearby enemies. Damage multiplied by Speed.",
@@ -43548,7 +43548,7 @@ window.VS_DATA = {
     {
       "name": "SpellStream",
       "icon": "assets/icons/weapons/spellstream.png?v=609e5522",
-      "sprite": "assets/icons/weapons/spellstream_sprite.png?v=53f1f511",
+      "sprite": "assets/icons/weapons/spellstream_sprite.png?v=ad4f601c",
       "category": "Base",
       "method": "Union",
       "description": "Generates an expanding damaging zone. Damage multiplied by Area.",
@@ -43624,7 +43624,7 @@ window.VS_DATA = {
     {
       "name": "SpellStrike",
       "icon": "assets/icons/weapons/spellstrike.png?v=6ff64bfe",
-      "sprite": "assets/icons/weapons/spellstrike_sprite.png?v=af6487ba",
+      "sprite": "assets/icons/weapons/spellstrike_sprite.png?v=af76b907",
       "category": "Base",
       "method": "Union",
       "description": "Strikes at the nearest enemy. Damage further multiplied by Might.",
@@ -43693,7 +43693,7 @@ window.VS_DATA = {
     {
       "name": "SpellStrom",
       "icon": "assets/icons/weapons/spellstrom.png?v=1672c0f0",
-      "sprite": "assets/icons/weapons/spellstrom_sprite.png?v=ad5b63ab",
+      "sprite": "assets/icons/weapons/spellstrom_sprite.png?v=9e41cfce",
       "category": "Union",
       "method": null,
       "description": "Union of SpellString, SpellStream, and SpellStrike. Grows stronger after every singularity.",
@@ -43769,7 +43769,7 @@ window.VS_DATA = {
     {
       "name": "Eskizzibur",
       "icon": "assets/icons/weapons/eskizzibur.png?v=f2ff1271",
-      "sprite": "assets/icons/weapons/eskizzibur_sprite.png?v=ba178095",
+      "sprite": "assets/icons/weapons/eskizzibur_sprite.png?v=5f5d9fe0",
       "category": "Base",
       "method": "Evolution",
       "description": "Attacks nearby enemies. Retaliates.",
@@ -43866,7 +43866,7 @@ window.VS_DATA = {
     {
       "name": "Legionnaire",
       "icon": "assets/icons/weapons/legionnaire.png?v=2a461eb6",
-      "sprite": "assets/icons/weapons/legionnaire_sprite.png?v=a7ffb5a1",
+      "sprite": "assets/icons/weapons/legionnaire_sprite.png?v=0f9998cd",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Eskizzibur. Generates additional projectiles that deal retaliatory damage.",
@@ -43969,7 +43969,7 @@ window.VS_DATA = {
     {
       "name": "Flash Arrow",
       "icon": "assets/icons/weapons/flash_arrow.png?v=8871b016",
-      "sprite": "assets/icons/weapons/flash_arrow_sprite.png?v=35c7cab8",
+      "sprite": "assets/icons/weapons/flash_arrow_sprite.png?v=2593f6d1",
       "category": "Base",
       "method": "Evolution",
       "description": "Can deal critical damage. Amount affects damage instead.",
@@ -44077,7 +44077,7 @@ window.VS_DATA = {
     {
       "name": "Millionaire",
       "icon": "assets/icons/weapons/millionaire.png?v=84738d35",
-      "sprite": "assets/icons/weapons/millionaire_sprite.png?v=c018dc9f",
+      "sprite": "assets/icons/weapons/millionaire_sprite.png?v=d9e6462a",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Flash Arrow. Fires additional projectiles based on Amount and when picking up gold coins.",
@@ -44186,7 +44186,7 @@ window.VS_DATA = {
     {
       "name": "Prismatic Missile",
       "icon": "assets/icons/weapons/prismatic_missile.png?v=3e03e9d0",
-      "sprite": "assets/icons/weapons/prismatic_missile_sprite.png?v=deab009d",
+      "sprite": "assets/icons/weapons/prismatic_missile_sprite.png?v=2531e1e6",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates explosions around the character. Affected by the first chosen Arcana between II, XIV, or XIX.",
@@ -44299,7 +44299,7 @@ window.VS_DATA = {
     {
       "name": "Luminaire",
       "icon": "assets/icons/weapons/luminaire.png?v=b92ecc13",
-      "sprite": "assets/icons/weapons/luminaire_sprite.png?v=f1578d29",
+      "sprite": "assets/icons/weapons/luminaire_sprite.png?v=c69b6dc4",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Prismatic Missile. Increases the value of gems and coins on the ground.",
@@ -44405,7 +44405,7 @@ window.VS_DATA = {
     {
       "name": "Shadow Servant",
       "icon": "assets/icons/weapons/shadow_servant.png?v=d4e5b39b",
-      "sprite": "assets/icons/weapons/shadow_servant_sprite.png?v=bceb2d32",
+      "sprite": "assets/icons/weapons/shadow_servant_sprite.png?v=b103da0b",
       "category": "Base",
       "method": "Evolution",
       "description": "Has a chance to slow enemies down.",
@@ -44504,7 +44504,7 @@ window.VS_DATA = {
     {
       "name": "Silver Sliver",
       "icon": "assets/icons/weapons/silver_sliver.png?v=eb376842",
-      "sprite": "assets/icons/weapons/silver_sliver_sprite.png?v=0dc66bd4",
+      "sprite": "assets/icons/weapons/silver_sliver_sprite.png?v=9f009ff2",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Counterpart to Shadow Servant and Ophion from Arcana I - Gemini.",
@@ -44566,7 +44566,7 @@ window.VS_DATA = {
     {
       "name": "Ophion",
       "icon": "assets/icons/weapons/ophion.png?v=b972c1ab",
-      "sprite": "assets/icons/weapons/ophion_sprite.png?v=5a94dfdb",
+      "sprite": "assets/icons/weapons/ophion_sprite.png?v=1c9d542c",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Shadow Servant. Has a chance to instantly kill enemies.",
@@ -44663,7 +44663,7 @@ window.VS_DATA = {
     {
       "name": "Party Popper",
       "icon": "assets/icons/weapons/party_popper.png?v=7c4b50ce",
-      "sprite": "assets/icons/weapons/party_popper_sprite.png?v=a80b99b9",
+      "sprite": "assets/icons/weapons/party_popper_sprite.png?v=f8c6d32c",
       "category": "Base",
       "method": null,
       "description": "Throws bouncing projectiles.",
@@ -44777,7 +44777,7 @@ window.VS_DATA = {
     {
       "name": "Party Pooper",
       "icon": "assets/icons/weapons/party_pooper.png?v=fd005e27",
-      "sprite": "assets/icons/weapons/party_pooper_sprite.png?v=7942646f",
+      "sprite": "assets/icons/weapons/party_pooper_sprite.png?v=7a896d4a",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Counterpart to Party Popper from Arcana I - Gemini.",
@@ -44851,7 +44851,7 @@ window.VS_DATA = {
     {
       "name": "Report!",
       "icon": "assets/icons/weapons/report!.png?v=cd0207c1",
-      "sprite": "assets/icons/weapons/report!_sprite.png?v=a4922b38",
+      "sprite": "assets/icons/weapons/report!_sprite.png?v=a5285e78",
       "category": "Base",
       "method": "Evolution",
       "description": "Damages enemies and pushes them away.",
@@ -44927,7 +44927,7 @@ window.VS_DATA = {
     {
       "name": "Emergency Meeting",
       "icon": "assets/icons/weapons/emergency_meeting.png?v=9b8e0476",
-      "sprite": "assets/icons/weapons/emergency_meeting_sprite.png?v=c6914ff0",
+      "sprite": "assets/icons/weapons/emergency_meeting_sprite.png?v=ec5f9ca8",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Report! Occasionally destroys all of one type of enemy.",
@@ -44994,7 +44994,7 @@ window.VS_DATA = {
     {
       "name": "Lucky Swipe",
       "icon": "assets/icons/weapons/lucky_swipe.png?v=40c6eec0",
-      "sprite": "assets/icons/weapons/lucky_swipe_sprite.png?v=08d18282",
+      "sprite": "assets/icons/weapons/lucky_swipe_sprite.png?v=90e12da7",
       "category": "Base",
       "method": "Evolution",
       "description": "The amount of attacks is affected by Amount and by low Luck.",
@@ -45080,7 +45080,7 @@ window.VS_DATA = {
     {
       "name": "Crossed Wires",
       "icon": "assets/icons/weapons/crossed_wires.png?v=1e4c91b4",
-      "sprite": "assets/icons/weapons/crossed_wires_sprite.png?v=0ebf41cd",
+      "sprite": "assets/icons/weapons/crossed_wires_sprite.png?v=15e74895",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Lucky Swipe. Attacks in up to four directions.",
@@ -45159,7 +45159,7 @@ window.VS_DATA = {
     {
       "name": "Lifesign Scan",
       "icon": "assets/icons/weapons/lifesign_scan.png?v=4933c767",
-      "sprite": "assets/icons/weapons/lifesign_scan_sprite.png?v=720acf22",
+      "sprite": "assets/icons/weapons/lifesign_scan_sprite.png?v=df067864",
       "category": "Base",
       "method": "Evolution",
       "description": "Restores HP based on Amount and Recovery.",
@@ -45240,7 +45240,7 @@ window.VS_DATA = {
     {
       "name": "Paranormal Scan",
       "icon": "assets/icons/weapons/paranormal_scan.png?v=a1672b32",
-      "sprite": "assets/icons/weapons/paranormal_scan_sprite.png?v=66bf0591",
+      "sprite": "assets/icons/weapons/paranormal_scan_sprite.png?v=d487a0bc",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Lifesign Scan. Periodically grants a random stat boost for the rest of the run.",
@@ -45333,7 +45333,7 @@ window.VS_DATA = {
     {
       "name": "Just Vent",
       "icon": "assets/icons/weapons/just_vent.png?v=91ae8632",
-      "sprite": "assets/icons/weapons/just_vent_sprite.png?v=7a6df285",
+      "sprite": "assets/icons/weapons/just_vent_sprite.png?v=0988e0e1",
       "category": "Base",
       "method": "Evolution",
       "description": "Destroys or heavily damages enemies. Amount affects how many times it can trigger.",
@@ -45409,7 +45409,7 @@ window.VS_DATA = {
     {
       "name": "Unjust Ejection",
       "icon": "assets/icons/weapons/unjust_ejection.png?v=3f532b35",
-      "sprite": "assets/icons/weapons/unjust_ejection_sprite.png?v=f546ce51",
+      "sprite": "assets/icons/weapons/unjust_ejection_sprite.png?v=2818129c",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Just Vent. Sucks in enemies.",
@@ -45484,7 +45484,7 @@ window.VS_DATA = {
     {
       "name": "Clear Debris",
       "icon": "assets/icons/weapons/clear_debris.png?v=e1ef5814",
-      "sprite": "assets/icons/weapons/clear_debris_sprite.png?v=ac9e7f7f",
+      "sprite": "assets/icons/weapons/clear_debris_sprite.png?v=e9fd10f3",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates projectile spawning zones that follow the player.",
@@ -45566,7 +45566,7 @@ window.VS_DATA = {
     {
       "name": "Clear Asteroids",
       "icon": "assets/icons/weapons/clear_asteroids.png?v=2bf283d3",
-      "sprite": "assets/icons/weapons/clear_asteroids_sprite.png?v=2d2f2f8a",
+      "sprite": "assets/icons/weapons/clear_asteroids_sprite.png?v=272d491e",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Clear Debris. Amount creates cluster explosions.",
@@ -45633,7 +45633,7 @@ window.VS_DATA = {
     {
       "name": "Sharp Tongue",
       "icon": "assets/icons/weapons/sharp_tongue.png?v=a21bacb7",
-      "sprite": "assets/icons/weapons/sharp_tongue_sprite.png?v=7bae3015",
+      "sprite": "assets/icons/weapons/sharp_tongue_sprite.png?v=3d09418f",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes enemies in front of you. Damage multiplied by Recovery.",
@@ -45727,7 +45727,7 @@ window.VS_DATA = {
     {
       "name": "Silver Tongue",
       "icon": "assets/icons/weapons/silver_tongue.png?v=a9898d68",
-      "sprite": "assets/icons/weapons/silver_tongue_sprite.png?v=b58a0f99",
+      "sprite": "assets/icons/weapons/silver_tongue_sprite.png?v=237294c8",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Strikes enemies behind you. Damage multiplied by Recovery.",
@@ -45794,7 +45794,7 @@ window.VS_DATA = {
     {
       "name": "Impostongue",
       "icon": "assets/icons/weapons/impostongue.png?v=8791ff6b",
-      "sprite": "assets/icons/weapons/impostongue_sprite.png?v=30e04948",
+      "sprite": "assets/icons/weapons/impostongue_sprite.png?v=6062b9b3",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Sharp Tongue. Deals high damage to the strongest enemy and anything in its path.",
@@ -45891,7 +45891,7 @@ window.VS_DATA = {
     {
       "name": "Science Rocks",
       "icon": "assets/icons/weapons/science_rocks.png?v=cb7982a1",
-      "sprite": "assets/icons/weapons/science_rocks_sprite.png?v=dbf2e538",
+      "sprite": "assets/icons/weapons/science_rocks_sprite.png?v=166dfd4a",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates zones that explode when touched by a player. Amount affects the number of explosion clusters.",
@@ -45980,7 +45980,7 @@ window.VS_DATA = {
     {
       "name": "Rocket Science",
       "icon": "assets/icons/weapons/rocket_science.png?v=6667d846",
-      "sprite": "assets/icons/weapons/rocket_science_sprite.png?v=3026bcde",
+      "sprite": "assets/icons/weapons/rocket_science_sprite.png?v=fc7d60af",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Science Rocks. Triggers a finisher when the right conditions are met.",
@@ -46058,7 +46058,7 @@ window.VS_DATA = {
     {
       "name": "Hats",
       "icon": "assets/icons/weapons/hats.png?v=46efa2e3",
-      "sprite": "assets/icons/weapons/hats_sprite.png?v=19225310",
+      "sprite": "assets/icons/weapons/hats_sprite.png?v=b49d15f3",
       "category": "Base",
       "method": null,
       "description": "Throws cute bouncing projectiles with random properties.",
@@ -46168,7 +46168,7 @@ window.VS_DATA = {
     {
       "name": "Long Gun",
       "icon": "assets/icons/weapons/long_gun.png?v=a5eadb53",
-      "sprite": "assets/icons/weapons/long_gun_sprite.png?v=ed206fc8",
+      "sprite": "assets/icons/weapons/long_gun_sprite.png?v=2d3f6cbb",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires constantly in the faced direction.",
@@ -46269,7 +46269,7 @@ window.VS_DATA = {
     {
       "name": "Prototype A",
       "icon": "assets/icons/weapons/prototype_a.png?v=1753c79f",
-      "sprite": "assets/icons/weapons/prototype_a_sprite.png?v=0227dd83",
+      "sprite": "assets/icons/weapons/prototype_a_sprite.png?v=7d1aa888",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Long Gun. Calls forth 2 drones for support fire.",
@@ -46377,7 +46377,7 @@ window.VS_DATA = {
     {
       "name": "Short Gun",
       "icon": "assets/icons/weapons/short_gun.png?v=57daec89",
-      "sprite": "assets/icons/weapons/short_gun_sprite.png?v=66ca1da2",
+      "sprite": "assets/icons/weapons/short_gun_sprite.png?v=c2cc2b9f",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires bursts of decaying projectiles horizontally.",
@@ -46479,7 +46479,7 @@ window.VS_DATA = {
     {
       "name": "Prototype B",
       "icon": "assets/icons/weapons/prototype_b.png?v=50dcce51",
-      "sprite": "assets/icons/weapons/prototype_b_sprite.png?v=54929396",
+      "sprite": "assets/icons/weapons/prototype_b_sprite.png?v=087e653a",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Short Gun. Calls forth 2 drones for support fire.",
@@ -46588,7 +46588,7 @@ window.VS_DATA = {
     {
       "name": "Spread Shot",
       "icon": "assets/icons/weapons/spread_shot.png?v=15d1c453",
-      "sprite": "assets/icons/weapons/spread_shot_sprite.png?v=ab66c326",
+      "sprite": "assets/icons/weapons/spread_shot_sprite.png?v=5bbbcc3b",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires in a wide spread in the faced direction.",
@@ -46697,7 +46697,7 @@ window.VS_DATA = {
     {
       "name": "Prototype C",
       "icon": "assets/icons/weapons/prototype_c.png?v=b28357c8",
-      "sprite": "assets/icons/weapons/prototype_c_sprite.png?v=93e8c3e2",
+      "sprite": "assets/icons/weapons/prototype_c_sprite.png?v=24c78da8",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Spread Shot. Calls forth 2 drones for support fire.",
@@ -46806,7 +46806,7 @@ window.VS_DATA = {
     {
       "name": "C-U-Laser",
       "icon": "assets/icons/weapons/c-u-laser.png?v=0d8e98b2",
-      "sprite": "assets/icons/weapons/c-u-laser_sprite.png?v=d9fa2b97",
+      "sprite": "assets/icons/weapons/c-u-laser_sprite.png?v=08b53a28",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires a piercing projectile in the faced direction.",
@@ -46907,7 +46907,7 @@ window.VS_DATA = {
     {
       "name": "Pronto Beam",
       "icon": "assets/icons/weapons/pronto_beam.png?v=8688b242",
-      "sprite": "assets/icons/weapons/pronto_beam_sprite.png?v=03bb8578",
+      "sprite": "assets/icons/weapons/pronto_beam_sprite.png?v=de6ff999",
       "category": "Evolution",
       "method": null,
       "description": "Evolved C-U-Laser. Lasers split into multiple beams when they hit.",
@@ -46998,7 +46998,7 @@ window.VS_DATA = {
     {
       "name": "Firearm",
       "icon": "assets/icons/weapons/firearm.png?v=cdc397cb",
-      "sprite": "assets/icons/weapons/firearm_sprite.png?v=9528b418",
+      "sprite": "assets/icons/weapons/firearm_sprite.png?v=a5892411",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires spinning projectiles at the nearest enemy.",
@@ -47092,7 +47092,7 @@ window.VS_DATA = {
     {
       "name": "Fire-L3GS",
       "icon": "assets/icons/weapons/fire-l3gs.png?v=296984a1",
-      "sprite": "assets/icons/weapons/fire-l3gs_sprite.png?v=cc1dac31",
+      "sprite": "assets/icons/weapons/fire-l3gs_sprite.png?v=a0ed4836",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Fire Arm. Fires again when destroying a light source or destructible item.",
@@ -47175,7 +47175,7 @@ window.VS_DATA = {
     {
       "name": "Sonic Bloom",
       "icon": "assets/icons/weapons/sonic_bloom.png?v=e770ba17",
-      "sprite": "assets/icons/weapons/sonic_bloom_sprite.png?v=d97073f9",
+      "sprite": "assets/icons/weapons/sonic_bloom_sprite.png?v=0227c0c3",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires growing projectiles in the faced direction.",
@@ -47286,7 +47286,7 @@ window.VS_DATA = {
     {
       "name": "Wave Beam",
       "icon": "assets/icons/weapons/wave_beam.png?v=266e8cf8",
-      "sprite": "assets/icons/weapons/wave_beam_sprite.png?v=936dd606",
+      "sprite": "assets/icons/weapons/wave_beam_sprite.png?v=d99521b3",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Sonic Bloom. Charges up a more powerful auto-aimed blast when standing still.",
@@ -47385,7 +47385,7 @@ window.VS_DATA = {
     {
       "name": "Homing Miss",
       "icon": "assets/icons/weapons/homing_miss.png?v=4d4d3f94",
-      "sprite": "assets/icons/weapons/homing_miss_sprite.png?v=5dcdf4f6",
+      "sprite": "assets/icons/weapons/homing_miss_sprite.png?v=99c77729",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires exploding projectiles that home in on enemies.",
@@ -47478,7 +47478,7 @@ window.VS_DATA = {
     {
       "name": "Multistage Missiles",
       "icon": "assets/icons/weapons/multistage_missiles.png?v=928568b4",
-      "sprite": "assets/icons/weapons/multistage_missiles_sprite.png?v=edb5ec14",
+      "sprite": "assets/icons/weapons/multistage_missiles_sprite.png?v=0aa53a3f",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Homing Miss. Projectiles split into smaller ones when they hit.",
@@ -47561,7 +47561,7 @@ window.VS_DATA = {
     {
       "name": "Diver Mines",
       "icon": "assets/icons/weapons/diver_mines.png?v=82ea6d34",
-      "sprite": "assets/icons/weapons/diver_mines_sprite.png?v=dbd9c571",
+      "sprite": "assets/icons/weapons/diver_mines_sprite.png?v=7d089b31",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires explosive projectiles that travel along walls.",
@@ -47653,7 +47653,7 @@ window.VS_DATA = {
     {
       "name": "Atmo-Torpedo",
       "icon": "assets/icons/weapons/atmo-torpedo.png?v=6d6297e7",
-      "sprite": "assets/icons/weapons/atmo-torpedo_sprite.png?v=e023d234",
+      "sprite": "assets/icons/weapons/atmo-torpedo_sprite.png?v=adf4e815",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Diver Mines. Creates damaging zones that attract enemies.",
@@ -47739,7 +47739,7 @@ window.VS_DATA = {
     {
       "name": "Blade Crossbow",
       "icon": "assets/icons/weapons/blade_crossbow.png?v=019869f0",
-      "sprite": "assets/icons/weapons/blade_crossbow_sprite.png?v=7e873f06",
+      "sprite": "assets/icons/weapons/blade_crossbow_sprite.png?v=3d4d00ca",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires homing projectiles that spin in place when they hit.",
@@ -47835,7 +47835,7 @@ window.VS_DATA = {
     {
       "name": "BFC2000-AD",
       "icon": "assets/icons/weapons/bfc2000-ad.png?v=439ddb1f",
-      "sprite": "assets/icons/weapons/bfc2000-ad_sprite.png?v=a94e9e8d",
+      "sprite": "assets/icons/weapons/bfc2000-ad_sprite.png?v=7f1312e5",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Blade Crossbow. Calls forth divine intervention with a Luck-based frequency.",
@@ -47917,7 +47917,7 @@ window.VS_DATA = {
     {
       "name": "Prism Lass",
       "icon": "assets/icons/weapons/prism_lass.png?v=05d14a0d",
-      "sprite": "assets/icons/weapons/prism_lass_sprite.png?v=8178e52d",
+      "sprite": "assets/icons/weapons/prism_lass_sprite.png?v=bc8e9897",
       "category": "Base",
       "method": "Evolution",
       "description": "Has a small chance to freeze enemies.",
@@ -48016,7 +48016,7 @@ window.VS_DATA = {
     {
       "name": "Prism Damsel",
       "icon": "assets/icons/weapons/prism_damsel.png?v=6b89364f",
-      "sprite": "assets/icons/weapons/prism_damsel_sprite.png?v=d0837241",
+      "sprite": "assets/icons/weapons/prism_damsel_sprite.png?v=1f0214ef",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Has a small chance to freeze enemies.",
@@ -48088,7 +48088,7 @@ window.VS_DATA = {
     {
       "name": "Time Warp",
       "icon": "assets/icons/weapons/time_warp.png?v=2b4a9ac3",
-      "sprite": "assets/icons/weapons/time_warp_sprite.png?v=2533344e",
+      "sprite": "assets/icons/weapons/time_warp_sprite.png?v=333ea846",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Prism Lass. May freeze, slow down, or DeFang enemies.",
@@ -48188,7 +48188,7 @@ window.VS_DATA = {
     {
       "name": "Metal Claw",
       "icon": "assets/icons/weapons/metal_claw.png?v=43b4439b",
-      "sprite": "assets/icons/weapons/metal_claw_sprite.png?v=c48ce77a",
+      "sprite": "assets/icons/weapons/metal_claw_sprite.png?v=fd1b2d08",
       "category": "Base",
       "method": "Evolution",
       "description": "Cooldown is affected by missing health.",
@@ -48274,7 +48274,7 @@ window.VS_DATA = {
     {
       "name": "Big Fuzzy Fist",
       "icon": "assets/icons/weapons/big_fuzzy_fist.png?v=11eaf32b",
-      "sprite": "assets/icons/weapons/big_fuzzy_fist_sprite.png?v=aba4ef6a",
+      "sprite": "assets/icons/weapons/big_fuzzy_fist_sprite.png?v=78d712ba",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Metal Claw. Pummels the most powerful enemies in sight.",
@@ -48342,7 +48342,7 @@ window.VS_DATA = {
     {
       "name": "Alchemy Whip",
       "icon": "assets/icons/weapons/alchemy_whip.png?v=70954d6b",
-      "sprite": "assets/icons/weapons/alchemy_whip_sprite.png?v=9d510d58",
+      "sprite": "assets/icons/weapons/alchemy_whip_sprite.png?v=a3944d9d",
       "category": "Base",
       "method": "Evolution",
       "description": "Grows stronger every time a boss enemy is defeated.",
@@ -48439,7 +48439,7 @@ window.VS_DATA = {
     {
       "name": "Vampire Killer",
       "icon": "assets/icons/weapons/vampire_killer.png?v=7fea5b14",
-      "sprite": "assets/icons/weapons/vampire_killer_sprite.png?v=f104d9d0",
+      "sprite": "assets/icons/weapons/vampire_killer_sprite.png?v=056a5463",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Alchemy Whip. Every 3rd activation fires additional projectiles. Intense sunlight incinerates boss enemies.",
@@ -48535,7 +48535,7 @@ window.VS_DATA = {
     {
       "name": "Wind Whip",
       "icon": "assets/icons/weapons/wind_whip.png?v=2c4672a2",
-      "sprite": "assets/icons/weapons/wind_whip_sprite.png?v=81d69ac9",
+      "sprite": "assets/icons/weapons/wind_whip_sprite.png?v=c2495ecc",
       "category": "Base",
       "method": "Evolution",
       "description": "Damage affected by Growth.",
@@ -48626,7 +48626,7 @@ window.VS_DATA = {
     {
       "name": "Spirit Tornado Tip",
       "icon": "assets/icons/weapons/spirit_tornado_tip.png?v=20f63734",
-      "sprite": "assets/icons/weapons/spirit_tornado_tip_sprite.png?v=72ceb9e1",
+      "sprite": "assets/icons/weapons/spirit_tornado_tip_sprite.png?v=c2e465d6",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Wind Whip. Every 7th activation summons a spirit that violently collects XP gems for you.",
@@ -48709,7 +48709,7 @@ window.VS_DATA = {
     {
       "name": "Platinum Whip",
       "icon": "assets/icons/weapons/platinum_whip.png?v=dad402b0",
-      "sprite": "assets/icons/weapons/platinum_whip_sprite.png?v=202ef2ce",
+      "sprite": "assets/icons/weapons/platinum_whip_sprite.png?v=623728e5",
       "category": "Base",
       "method": "Evolution",
       "description": "Every 3rd activation fires projectiles in fixed directions.",
@@ -48805,7 +48805,7 @@ window.VS_DATA = {
     {
       "name": "Cross Crasher Tip",
       "icon": "assets/icons/weapons/cross_crasher_tip.png?v=206e2b33",
-      "sprite": "assets/icons/weapons/cross_crasher_tip_sprite.png?v=9b99da7f",
+      "sprite": "assets/icons/weapons/cross_crasher_tip_sprite.png?v=a9249402",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Platinum Whip. Every 7th activation also fires special projectiles.",
@@ -48892,7 +48892,7 @@ window.VS_DATA = {
     {
       "name": "Dragon Water Whip",
       "icon": "assets/icons/weapons/dragon_water_whip.png?v=f5986ce2",
-      "sprite": "assets/icons/weapons/dragon_water_whip_sprite.png?v=00bf6f98",
+      "sprite": "assets/icons/weapons/dragon_water_whip_sprite.png?v=9686957a",
       "category": "Base",
       "method": "Evolution",
       "description": "Every 7th activation fires a snaking dragon projectile.",
@@ -49002,7 +49002,7 @@ window.VS_DATA = {
     {
       "name": "Hydrostormer Tip",
       "icon": "assets/icons/weapons/hydrostormer_tip.png?v=366b553f",
-      "sprite": "assets/icons/weapons/hydrostormer_tip_sprite.png?v=848ca935",
+      "sprite": "assets/icons/weapons/hydrostormer_tip_sprite.png?v=12a745c7",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Dragon Water Whip. Every 13th activation generates damaging waves based on Projectile Speed and Duration.",
@@ -49105,7 +49105,7 @@ window.VS_DATA = {
     {
       "name": "Sonic Whip",
       "icon": "assets/icons/weapons/sonic_whip.png?v=91cd5141",
-      "sprite": "assets/icons/weapons/sonic_whip_sprite.png?v=723acea3",
+      "sprite": "assets/icons/weapons/sonic_whip_sprite.png?v=a00079ac",
       "category": "Base",
       "method": "Evolution",
       "description": "Chance to instant kill based on curse.",
@@ -49203,7 +49203,7 @@ window.VS_DATA = {
     {
       "name": "Crissaegrim Tip",
       "icon": "assets/icons/weapons/crissaegrim_tip.png?v=43e1ad9d",
-      "sprite": "assets/icons/weapons/crissaegrim_tip_sprite.png?v=74e19a84",
+      "sprite": "assets/icons/weapons/crissaegrim_tip_sprite.png?v=42381d5c",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Sonic Whip. Every 5th activation also triggers a blast of damaging waves.",
@@ -49292,7 +49292,7 @@ window.VS_DATA = {
     {
       "name": "Jet Black Whip",
       "icon": "assets/icons/weapons/jet_black_whip.png?v=de090dfe",
-      "sprite": "assets/icons/weapons/jet_black_whip_sprite.png?v=7cb168b8",
+      "sprite": "assets/icons/weapons/jet_black_whip_sprite.png?v=e82811a7",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes at the nearest enemy and generates a linear damaging zone.",
@@ -49389,7 +49389,7 @@ window.VS_DATA = {
     {
       "name": "Mormegil Tip",
       "icon": "assets/icons/weapons/mormegil_tip.png?v=39c02ca3",
-      "sprite": "assets/icons/weapons/mormegil_tip_sprite.png?v=e98af840",
+      "sprite": "assets/icons/weapons/mormegil_tip_sprite.png?v=060dd266",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Jet Black Whip. Every 8th activation also triggers damaging zones.",
@@ -49479,7 +49479,7 @@ window.VS_DATA = {
     {
       "name": "Vibhuti Whip",
       "icon": "assets/icons/weapons/vibhuti_whip.png?v=fbc3271b",
-      "sprite": "assets/icons/weapons/vibhuti_whip_sprite.png?v=602f4473",
+      "sprite": "assets/icons/weapons/vibhuti_whip_sprite.png?v=926b33b5",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes at the nearest enemy and generates a cluster of explosions.",
@@ -49575,7 +49575,7 @@ window.VS_DATA = {
     {
       "name": "Daybreaker Tip",
       "icon": "assets/icons/weapons/daybreaker_tip.png?v=d3eb80c8",
-      "sprite": "assets/icons/weapons/daybreaker_tip_sprite.png?v=fc296cee",
+      "sprite": "assets/icons/weapons/daybreaker_tip_sprite.png?v=1cc5f93b",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Vibhuti Whip. Critical hits maximise amount of projectiles.",
@@ -49662,7 +49662,7 @@ window.VS_DATA = {
     {
       "name": "Vanitas Whip",
       "icon": "assets/icons/weapons/vanitas_whip.png?v=387a4425",
-      "sprite": "assets/icons/weapons/vanitas_whip_sprite.png?v=106d2546",
+      "sprite": "assets/icons/weapons/vanitas_whip_sprite.png?v=554b0d8d",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes at the nearest enemy and generates a perpendicular damaging zone. Zone damage affected by MaxHealth.",
@@ -49761,7 +49761,7 @@ window.VS_DATA = {
     {
       "name": "Aurablaster Tip",
       "icon": "assets/icons/weapons/aurablaster_tip.png?v=c8742bc2",
-      "sprite": "assets/icons/weapons/aurablaster_tip_sprite.png?v=b4fd237f",
+      "sprite": "assets/icons/weapons/aurablaster_tip_sprite.png?v=790415fc",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Vanitas Whip. Every 7th activation generates an explosion.",
@@ -49857,7 +49857,7 @@ window.VS_DATA = {
     {
       "name": "Shuriken",
       "icon": "assets/icons/weapons/shuriken.png?v=80b6e339",
-      "sprite": "assets/icons/weapons/shuriken_sprite.png?v=b16351b9",
+      "sprite": "assets/icons/weapons/shuriken_sprite.png?v=e75ee13e",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires projectiles in the faced direction.",
@@ -49969,7 +49969,7 @@ window.VS_DATA = {
     {
       "name": "Yagyu Shuriken",
       "icon": "assets/icons/weapons/yagyu_shuriken.png?v=62682ceb",
-      "sprite": "assets/icons/weapons/yagyu_shuriken_sprite.png?v=9416643c",
+      "sprite": "assets/icons/weapons/yagyu_shuriken_sprite.png?v=eeb8191d",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Shuriken. Fires with no delay.",
@@ -50072,7 +50072,7 @@ window.VS_DATA = {
     {
       "name": "Curved Knife",
       "icon": "assets/icons/weapons/curved_knife.png?v=777c32c3",
-      "sprite": "assets/icons/weapons/curved_knife_sprite.png?v=65fb45f0",
+      "sprite": "assets/icons/weapons/curved_knife_sprite.png?v=9e0cd575",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires a spinning projectile at a random enemy.",
@@ -50192,7 +50192,7 @@ window.VS_DATA = {
     {
       "name": "Bwaka Knife",
       "icon": "assets/icons/weapons/bwaka_knife.png?v=05c3c5ac",
-      "sprite": "assets/icons/weapons/bwaka_knife_sprite.png?v=4b52d053",
+      "sprite": "assets/icons/weapons/bwaka_knife_sprite.png?v=29e8a413",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Curved Knife. Projectiles bounce forever until Duration expires.",
@@ -50303,7 +50303,7 @@ window.VS_DATA = {
     {
       "name": "Javelin",
       "icon": "assets/icons/weapons/javelin.png?v=c3520b5b",
-      "sprite": "assets/icons/weapons/javelin_sprite.png?v=92ac3d7f",
+      "sprite": "assets/icons/weapons/javelin_sprite.png?v=f0753c6b",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires a penetrating projectile in a fixed direction.",
@@ -50421,7 +50421,7 @@ window.VS_DATA = {
     {
       "name": "Long Inus",
       "icon": "assets/icons/weapons/long_inus.png?v=0a222beb",
-      "sprite": "assets/icons/weapons/long_inus_sprite.png?v=6cf4110c",
+      "sprite": "assets/icons/weapons/long_inus_sprite.png?v=bf18d648",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Javelin. Projectiles reappear after leaving the screen.",
@@ -50524,7 +50524,7 @@ window.VS_DATA = {
     {
       "name": "Discus",
       "icon": "assets/icons/weapons/discus.png?v=c0b51ad4",
-      "sprite": "assets/icons/weapons/discus_sprite.png?v=72ce6269",
+      "sprite": "assets/icons/weapons/discus_sprite.png?v=5c0b7ee0",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires a defensive projectile.",
@@ -50609,7 +50609,7 @@ window.VS_DATA = {
     {
       "name": "Stellar Blade",
       "icon": "assets/icons/weapons/stellar_blade.png?v=ef1000d7",
-      "sprite": "assets/icons/weapons/stellar_blade_sprite.png?v=b4eff683",
+      "sprite": "assets/icons/weapons/stellar_blade_sprite.png?v=2fba34b0",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Discus. Travels along walls. Deals critical damage if the user is invulnerable.",
@@ -50694,7 +50694,7 @@ window.VS_DATA = {
     {
       "name": "Iron Ball",
       "icon": "assets/icons/weapons/iron_ball.png?v=edc3e81e",
-      "sprite": "assets/icons/weapons/iron_ball_sprite.png?v=a81f8c0e",
+      "sprite": "assets/icons/weapons/iron_ball_sprite.png?v=e0dcbd93",
       "category": "Base",
       "method": "Evolution",
       "description": "Damage affected by Armor",
@@ -50800,7 +50800,7 @@ window.VS_DATA = {
     {
       "name": "Wrecking Ball",
       "icon": "assets/icons/weapons/wrecking_ball.png?v=1da3f4ea",
-      "sprite": "assets/icons/weapons/wrecking_ball_sprite.png?v=817f5193",
+      "sprite": "assets/icons/weapons/wrecking_ball_sprite.png?v=48472fd6",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Iron Ball. Fires a very heavy projectile.",
@@ -50904,7 +50904,7 @@ window.VS_DATA = {
     {
       "name": "Silver Revolver",
       "icon": "assets/icons/weapons/silver_revolver.png?v=4e7a5707",
-      "sprite": "assets/icons/weapons/silver_revolver_sprite.png?v=741fc7e1",
+      "sprite": "assets/icons/weapons/silver_revolver_sprite.png?v=8148c39d",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires a powerful projectile, six times.",
@@ -50995,7 +50995,7 @@ window.VS_DATA = {
     {
       "name": "Jewel Gun",
       "icon": "assets/icons/weapons/jewel_gun.png?v=6750175b",
-      "sprite": "assets/icons/weapons/jewel_gun_sprite.png?v=1500871b",
+      "sprite": "assets/icons/weapons/jewel_gun_sprite.png?v=5831a3aa",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Silver Revolver. Critical hits instantly kill enemies and turn them into jewels.",
@@ -51081,7 +51081,7 @@ window.VS_DATA = {
     {
       "name": "Hand Grenade",
       "icon": "assets/icons/weapons/hand_grenade.png?v=ab223d16",
-      "sprite": "assets/icons/weapons/hand_grenade_sprite.png?v=fcbf6c3f",
+      "sprite": "assets/icons/weapons/hand_grenade_sprite.png?v=2aa93af8",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires an exploding projectile.",
@@ -51169,7 +51169,7 @@ window.VS_DATA = {
     {
       "name": "The RPG",
       "icon": "assets/icons/weapons/the_rpg.png?v=c6f18bcb",
-      "sprite": "assets/icons/weapons/the_rpg_sprite.png?v=a17880c6",
+      "sprite": "assets/icons/weapons/the_rpg_sprite.png?v=12d48ed7",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Hand Grenade. Explosions propagate.",
@@ -51248,7 +51248,7 @@ window.VS_DATA = {
     {
       "name": "Wine Glass",
       "icon": "assets/icons/weapons/wine_glass.png?v=75542a83",
-      "sprite": "assets/icons/weapons/wine_glass_sprite.png?v=42ed87b0",
+      "sprite": "assets/icons/weapons/wine_glass_sprite.png?v=817f572e",
       "category": "Base",
       "method": "Evolution",
       "description": "Throws an exploding projectile.",
@@ -51333,7 +51333,7 @@ window.VS_DATA = {
     {
       "name": "Meal Ticket",
       "icon": "assets/icons/weapons/meal_ticket.png?v=7bc901e0",
-      "sprite": "assets/icons/weapons/meal_ticket_sprite.png?v=2a63c8e5",
+      "sprite": "assets/icons/weapons/meal_ticket_sprite.png?v=806a937f",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Wine Glass. Soulful food deals Revival-based damage to unrefined palates.",
@@ -51415,7 +51415,7 @@ window.VS_DATA = {
     {
       "name": "Raging Fire",
       "icon": "assets/icons/weapons/raging_fire.png?v=e749d9be",
-      "sprite": "assets/icons/weapons/raging_fire_sprite.png?v=d245a42c",
+      "sprite": "assets/icons/weapons/raging_fire_sprite.png?v=5dab3b9f",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates an exploding damaging zone.",
@@ -51531,7 +51531,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Raging Fire",
       "icon": "assets/icons/weapons/speculo_raging_fire.png?v=e749d9be",
-      "sprite": "assets/icons/weapons/speculo_raging_fire_sprite.png?v=3fc48240",
+      "sprite": "assets/icons/weapons/speculo_raging_fire_sprite.png?v=5dab3b9f",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Mirrors both Raging Fire and Salamender.",
@@ -51612,7 +51612,7 @@ window.VS_DATA = {
     {
       "name": "Salamender",
       "icon": "assets/icons/weapons/salamender.png?v=20ca9aa7",
-      "sprite": "assets/icons/weapons/salamender_sprite.png?v=704865d5",
+      "sprite": "assets/icons/weapons/salamender_sprite.png?v=35cad47e",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Raging Fire. Also summons a snake of fire.",
@@ -51719,7 +51719,7 @@ window.VS_DATA = {
     {
       "name": "Ice Fang",
       "icon": "assets/icons/weapons/ice_fang.png?v=902018f8",
-      "sprite": "assets/icons/weapons/ice_fang_sprite.png?v=f9639b7c",
+      "sprite": "assets/icons/weapons/ice_fang_sprite.png?v=f1e6fc3b",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates damaging zones in a straight line.",
@@ -51827,7 +51827,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Ice Fang",
       "icon": "assets/icons/weapons/speculo_ice_fang.png?v=902018f8",
-      "sprite": "assets/icons/weapons/speculo_ice_fang_sprite.png?v=a9fd5eb6",
+      "sprite": "assets/icons/weapons/speculo_ice_fang_sprite.png?v=f1e6fc3b",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Mirrors both Ice Fang and Cocytus.",
@@ -51899,7 +51899,7 @@ window.VS_DATA = {
     {
       "name": "Cocytus",
       "icon": "assets/icons/weapons/cocytus.png?v=7af89112",
-      "sprite": "assets/icons/weapons/cocytus_sprite.png?v=6105dbf3",
+      "sprite": "assets/icons/weapons/cocytus_sprite.png?v=ac640a5f",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Ice Fang. Also triggers a freezing wind.",
@@ -51998,7 +51998,7 @@ window.VS_DATA = {
     {
       "name": "Gale Force",
       "icon": "assets/icons/weapons/gale_force.png?v=0983d13a",
-      "sprite": "assets/icons/weapons/gale_force_sprite.png?v=191c0d66",
+      "sprite": "assets/icons/weapons/gale_force_sprite.png?v=3c617e43",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires light-hitting projectiles backwards.",
@@ -52106,7 +52106,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Gale Force",
       "icon": "assets/icons/weapons/speculo_gale_force.png?v=0983d13a",
-      "sprite": "assets/icons/weapons/speculo_gale_force_sprite.png?v=e65bab3b",
+      "sprite": "assets/icons/weapons/speculo_gale_force_sprite.png?v=3c617e43",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Point symmetries both Gale Force and Pneuma Tempestas upside down.",
@@ -52164,7 +52164,7 @@ window.VS_DATA = {
     {
       "name": "Pneuma Tempestas",
       "icon": "assets/icons/weapons/pneuma_tempestas.png?v=868fd107",
-      "sprite": "assets/icons/weapons/pneuma_tempestas_sprite.png?v=dffd44e7",
+      "sprite": "assets/icons/weapons/pneuma_tempestas_sprite.png?v=80a09dea",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Gale Force. Also triggers a spinning tornado.",
@@ -52263,7 +52263,7 @@ window.VS_DATA = {
     {
       "name": "Rock Riot",
       "icon": "assets/icons/weapons/rock_riot.png?v=d29a97b2",
-      "sprite": "assets/icons/weapons/rock_riot_sprite.png?v=43c48040",
+      "sprite": "assets/icons/weapons/rock_riot_sprite.png?v=797ff239",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires projectiles from a fixed location.",
@@ -52373,7 +52373,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Rock Riot",
       "icon": "assets/icons/weapons/speculo_rock_riot.png?v=d29a97b2",
-      "sprite": "assets/icons/weapons/speculo_rock_riot_sprite.png?v=41e2f077",
+      "sprite": "assets/icons/weapons/speculo_rock_riot_sprite.png?v=797ff239",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Mirrors both Rock Riot and Gemma Torpor.",
@@ -52438,7 +52438,7 @@ window.VS_DATA = {
     {
       "name": "Gemma Torpor",
       "icon": "assets/icons/weapons/gemma_torpor.png?v=f1215dd2",
-      "sprite": "assets/icons/weapons/gemma_torpor_sprite.png?v=f43bf21e",
+      "sprite": "assets/icons/weapons/gemma_torpor_sprite.png?v=5655ac44",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Rock Riot. Also triggers a rain of crystals that can turn enemies into valuable jewels.",
@@ -52541,7 +52541,7 @@ window.VS_DATA = {
     {
       "name": "Fulgur",
       "icon": "assets/icons/weapons/fulgur.png?v=24f33d1d",
-      "sprite": "assets/icons/weapons/fulgur_sprite.png?v=cd39f49d",
+      "sprite": "assets/icons/weapons/fulgur_sprite.png?v=a51df2a5",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes at fixed locations.",
@@ -52653,7 +52653,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Fulgur",
       "icon": "assets/icons/weapons/speculo_fulgur.png?v=24f33d1d",
-      "sprite": "assets/icons/weapons/speculo_fulgur_sprite.png?v=1f1d047c",
+      "sprite": "assets/icons/weapons/speculo_fulgur_sprite.png?v=a51df2a5",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Mirrors Fulgur and doubles Tenebris Tonitrus.",
@@ -52731,7 +52731,7 @@ window.VS_DATA = {
     {
       "name": "Tenebris Tonitrus",
       "icon": "assets/icons/weapons/tenebris_tonitrus.png?v=10902bf9",
-      "sprite": "assets/icons/weapons/tenebris_tonitrus_sprite.png?v=db4b15b9",
+      "sprite": "assets/icons/weapons/tenebris_tonitrus_sprite.png?v=554cb8a5",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Fulgur. Also triggers ball lightnings.",
@@ -52834,7 +52834,7 @@ window.VS_DATA = {
     {
       "name": "Keremet Bubbles",
       "icon": "assets/icons/weapons/keremet_bubbles.png?v=9449e3cc",
-      "sprite": "assets/icons/weapons/keremet_bubbles_sprite.png?v=4bbdd9f9",
+      "sprite": "assets/icons/weapons/keremet_bubbles_sprite.png?v=085f77b7",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires slow moving damaging zones.",
@@ -52946,7 +52946,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Keremet Bubbles",
       "icon": "assets/icons/weapons/speculo_keremet_bubbles.png?v=9449e3cc",
-      "sprite": "assets/icons/weapons/speculo_keremet_bubbles_sprite.png?v=074bb0c9",
+      "sprite": "assets/icons/weapons/speculo_keremet_bubbles_sprite.png?v=085f77b7",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Copies Keremet Bubbles. Has no effect on Keremet Morbus.",
@@ -53024,7 +53024,7 @@ window.VS_DATA = {
     {
       "name": "Keremet Morbus",
       "icon": "assets/icons/weapons/keremet_morbus.png?v=e4a6af91",
-      "sprite": "assets/icons/weapons/keremet_morbus_sprite.png?v=e5799807",
+      "sprite": "assets/icons/weapons/keremet_morbus_sprite.png?v=19a73f5f",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Keremet Bubbles. Also triggers a slimy swarm that chases enemies down.",
@@ -53134,7 +53134,7 @@ window.VS_DATA = {
     {
       "name": "Hex",
       "icon": "assets/icons/weapons/hex.png?v=13d75f22",
-      "sprite": "assets/icons/weapons/hex_sprite.png?v=e72b58ef",
+      "sprite": "assets/icons/weapons/hex_sprite.png?v=a9548277",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates a moving damaging zone. Damage affected by Curse.",
@@ -53239,7 +53239,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Hex",
       "icon": "assets/icons/weapons/speculo_hex.png?v=13d75f22",
-      "sprite": "assets/icons/weapons/speculo_hex_sprite.png?v=a3a48286",
+      "sprite": "assets/icons/weapons/speculo_hex_sprite.png?v=a9548277",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Mirrors both Hex and Nightmare.",
@@ -53310,7 +53310,7 @@ window.VS_DATA = {
     {
       "name": "Nightmare",
       "icon": "assets/icons/weapons/nightmare.png?v=ffe36c7b",
-      "sprite": "assets/icons/weapons/nightmare_sprite.png?v=e586b8dc",
+      "sprite": "assets/icons/weapons/nightmare_sprite.png?v=b78b379f",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Hex. Also triggers a negative energy zone that doubles Curse when stepped into.",
@@ -53405,7 +53405,7 @@ window.VS_DATA = {
     {
       "name": "Refectio",
       "icon": "assets/icons/weapons/refectio.png?v=f597b05e",
-      "sprite": "assets/icons/weapons/refectio_sprite.png?v=a37b0c69",
+      "sprite": "assets/icons/weapons/refectio_sprite.png?v=542fedf6",
       "category": "Base",
       "method": "Evolution",
       "description": "Generates a damaging zone that also provides light healing.",
@@ -53515,7 +53515,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Refectio",
       "icon": "assets/icons/weapons/speculo_refectio.png?v=f597b05e",
-      "sprite": "assets/icons/weapons/speculo_refectio_sprite.png?v=0290beb8",
+      "sprite": "assets/icons/weapons/speculo_refectio_sprite.png?v=542fedf6",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Point symmetries Refectio. Has no effect on Sanctuary.",
@@ -53591,7 +53591,7 @@ window.VS_DATA = {
     {
       "name": "Sanctuary",
       "icon": "assets/icons/weapons/sanctuary.png?v=d8a5b6b0",
-      "sprite": "assets/icons/weapons/sanctuary_sprite.png?v=42067b00",
+      "sprite": "assets/icons/weapons/sanctuary_sprite.png?v=4dab150e",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Refectio. At fixed intervals, also fully heals characters and purifies all enemies in sight.",
@@ -53697,7 +53697,7 @@ window.VS_DATA = {
     {
       "name": "Mace",
       "icon": "assets/icons/weapons/mace.png?v=79128d46",
-      "sprite": "assets/icons/weapons/mace_sprite.png?v=19e8a024",
+      "sprite": "assets/icons/weapons/mace_sprite.png?v=c2a9f20a",
       "category": "Base",
       "method": "Evolution",
       "description": "Amount affects number of hits.",
@@ -53794,7 +53794,7 @@ window.VS_DATA = {
     {
       "name": "Stamazza",
       "icon": "assets/icons/weapons/stamazza.png?v=d7230c17",
-      "sprite": "assets/icons/weapons/stamazza_sprite.png?v=97af5ac4",
+      "sprite": "assets/icons/weapons/stamazza_sprite.png?v=54d53e26",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Mace. Has a catastrophically high critical damage multiplier.",
@@ -53886,7 +53886,7 @@ window.VS_DATA = {
     {
       "name": "Star Flail",
       "icon": "assets/icons/weapons/star_flail.png?v=52afe09a",
-      "sprite": "assets/icons/weapons/star_flail_sprite.png?v=a6be318f",
+      "sprite": "assets/icons/weapons/star_flail_sprite.png?v=ab8ac1b1",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires lingering projectiles. Damage multiplied by Recovery.",
@@ -53979,7 +53979,7 @@ window.VS_DATA = {
     {
       "name": "Moon Rod",
       "icon": "assets/icons/weapons/moon_rod.png?v=8565f7a6",
-      "sprite": "assets/icons/weapons/moon_rod_sprite.png?v=94ac3a0e",
+      "sprite": "assets/icons/weapons/moon_rod_sprite.png?v=5574dc91",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Star Flail. Projectiles are shot in the faced direction.",
@@ -54063,7 +54063,7 @@ window.VS_DATA = {
     {
       "name": "Alucard Spear",
       "icon": "assets/icons/weapons/alucard_spear.png?v=2f06dbfd",
-      "sprite": "assets/icons/weapons/alucard_spear_sprite.png?v=bbe28098",
+      "sprite": "assets/icons/weapons/alucard_spear_sprite.png?v=51d6ce2a",
       "category": "Base",
       "method": "Evolution",
       "description": "Executes a spinning attack when changing horizontal direction.",
@@ -54141,7 +54141,7 @@ window.VS_DATA = {
     {
       "name": "Thunderbolt Spear",
       "icon": "assets/icons/weapons/thunderbolt_spear.png?v=e2960826",
-      "sprite": "assets/icons/weapons/thunderbolt_spear_sprite.png?v=e6a47cba",
+      "sprite": "assets/icons/weapons/thunderbolt_spear_sprite.png?v=ae6f5937",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Alucard Spear. Every 7th activation triggers a special attack based on Speed.",
@@ -54213,7 +54213,7 @@ window.VS_DATA = {
     {
       "name": "Trident",
       "icon": "assets/icons/weapons/trident.png?v=40ef2402",
-      "sprite": "assets/icons/weapons/trident_sprite.png?v=cfc8d2d6",
+      "sprite": "assets/icons/weapons/trident_sprite.png?v=7b73270b",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes at fixed locations.",
@@ -54291,7 +54291,7 @@ window.VS_DATA = {
     {
       "name": "Gungnir-Souris",
       "icon": "assets/icons/weapons/gungnir-souris.png?v=9edc2e83",
-      "sprite": "assets/icons/weapons/gungnir-souris_sprite.png?v=10cfeda2",
+      "sprite": "assets/icons/weapons/gungnir-souris_sprite.png?v=edf14c86",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Trident. Critical hits also fire a damaging beam.",
@@ -54379,7 +54379,7 @@ window.VS_DATA = {
     {
       "name": "Iron Shield",
       "icon": "assets/icons/weapons/iron_shield.png?v=e1dfa34d",
-      "sprite": "assets/icons/weapons/iron_shield_sprite.png?v=1882156a",
+      "sprite": "assets/icons/weapons/iron_shield_sprite.png?v=34fdb73d",
       "category": "Base",
       "method": "Evolution",
       "description": "Retaliates by shooting lingering projectiles.",
@@ -54477,7 +54477,7 @@ window.VS_DATA = {
     {
       "name": "Dark Iron Shield",
       "icon": "assets/icons/weapons/dark_iron_shield.png?v=d3b44939",
-      "sprite": "assets/icons/weapons/dark_iron_shield_sprite.png?v=06fc5b27",
+      "sprite": "assets/icons/weapons/dark_iron_shield_sprite.png?v=527d57c9",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Iron Shield. Critical hits retaliate with spinning swords.",
@@ -54570,7 +54570,7 @@ window.VS_DATA = {
     {
       "name": "Guardian's Targe",
       "icon": "assets/icons/weapons/guardians_targe.png?v=183a7e83",
-      "sprite": "assets/icons/weapons/guardians_targe_sprite.png?v=a16f0c32",
+      "sprite": "assets/icons/weapons/guardians_targe_sprite.png?v=635fe61a",
       "category": "Base",
       "method": "Evolution",
       "description": "Summons defensive followers. Overhealing triggers additional follower's attacks.",
@@ -54661,7 +54661,7 @@ window.VS_DATA = {
     {
       "name": "Sacred Beasts Tower Shield",
       "icon": "assets/icons/weapons/sacred_beasts_tower_shield.png?v=7e320c1c",
-      "sprite": "assets/icons/weapons/sacred_beasts_tower_shield_sprite.png?v=ccfa651b",
+      "sprite": "assets/icons/weapons/sacred_beasts_tower_shield_sprite.png?v=7a2266a5",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Guardian's Targe. Overhealing also triggers a period of invulnerability.",
@@ -54743,7 +54743,7 @@ window.VS_DATA = {
     {
       "name": "Tyrfing",
       "icon": "assets/icons/weapons/tyrfing.png?v=cb1eea8a",
-      "sprite": "assets/icons/weapons/tyrfing_sprite.png?v=15ca2473",
+      "sprite": "assets/icons/weapons/tyrfing_sprite.png?v=c6d2fd91",
       "category": "Base",
       "method": "Evolution",
       "description": "Has boomerang effect, can deal critical damage.",
@@ -54847,7 +54847,7 @@ window.VS_DATA = {
     {
       "name": "Rune Sword",
       "icon": "assets/icons/weapons/rune_sword.png?v=9cc62a01",
-      "sprite": "assets/icons/weapons/rune_sword_sprite.png?v=acc4bb94",
+      "sprite": "assets/icons/weapons/rune_sword_sprite.png?v=62899df8",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Tyrfing. Critical damage also affected by Area, Speed, and Duration.",
@@ -54936,7 +54936,7 @@ window.VS_DATA = {
     {
       "name": "Alucart Sworb",
       "icon": "assets/icons/weapons/alucart_sworb.png?v=ef582092",
-      "sprite": "assets/icons/weapons/alucart_sworb_sprite.png?v=389f21ad",
+      "sprite": "assets/icons/weapons/alucart_sworb_sprite.png?v=18ecd644",
       "category": "Base",
       "method": "Evolution",
       "description": "Allegedly strikes at the nearest enemy.",
@@ -55012,7 +55012,7 @@ window.VS_DATA = {
     {
       "name": "Alucard Swords",
       "icon": "assets/icons/weapons/alucard_swords.png?v=fddacf4d",
-      "sprite": "assets/icons/weapons/alucard_swords_sprite.png?v=9f681752",
+      "sprite": "assets/icons/weapons/alucard_swords_sprite.png?v=f3e64199",
       "category": "Evolution",
       "method": "Gift",
       "description": "Evolved Alucart Sworb. Apparitions of the sword's true bearer seek out enemies.",
@@ -55079,7 +55079,7 @@ window.VS_DATA = {
     {
       "name": "Alucard Shield",
       "icon": "assets/icons/weapons/alucard_shield.png?v=4bbf42a8",
-      "sprite": "assets/icons/weapons/alucard_shield_sprite.png?v=b4b5955c",
+      "sprite": "assets/icons/weapons/alucard_shield_sprite.png?v=e840b7d4",
       "category": "Evolution",
       "method": null,
       "description": "Gift of Alucard Sword. Absorbs and triggers all other equipped evolutions. Hovering shield damages enemies.",
@@ -55156,7 +55156,7 @@ window.VS_DATA = {
     {
       "name": "Confodere",
       "icon": "assets/icons/weapons/confodere.png?v=7e32c40a",
-      "sprite": "assets/icons/weapons/confodere_sprite.png?v=5d25bcab",
+      "sprite": "assets/icons/weapons/confodere_sprite.png?v=c95ac410",
       "category": "Base",
       "method": "Evolution",
       "description": "Attacks nearby enemies. Speed affects damage.",
@@ -55244,7 +55244,7 @@ window.VS_DATA = {
     {
       "name": "Vol Confodere",
       "icon": "assets/icons/weapons/vol_confodere.png?v=9f450e6e",
-      "sprite": "assets/icons/weapons/vol_confodere_sprite.png?v=8cbe4783",
+      "sprite": "assets/icons/weapons/vol_confodere_sprite.png?v=3333c9d5",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Attacks nearby enemies. Speed affects damage.",
@@ -55338,7 +55338,7 @@ window.VS_DATA = {
     {
       "name": "Melio Confodere",
       "icon": "assets/icons/weapons/melio_confodere.png?v=153507ad",
-      "sprite": "assets/icons/weapons/melio_confodere_sprite.png?v=11c034ae",
+      "sprite": "assets/icons/weapons/melio_confodere_sprite.png?v=2f718e2c",
       "category": "Evolution",
       "method": null,
       "description": "Attacks nearby enemies. Speed affects Cooldown and damage.",
@@ -55432,7 +55432,7 @@ window.VS_DATA = {
     {
       "name": "Globus",
       "icon": "assets/icons/weapons/globus.png?v=d72f08ac",
-      "sprite": "assets/icons/weapons/globus_sprite.png?v=b0fc6e0c",
+      "sprite": "assets/icons/weapons/globus_sprite.png?v=f3eac528",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires two bouncing projectiles. Amount affects Duration.",
@@ -55534,7 +55534,7 @@ window.VS_DATA = {
     {
       "name": "Speculo Globus",
       "icon": "assets/icons/weapons/speculo_globus.png?v=d72f08ac",
-      "sprite": "assets/icons/weapons/speculo_globus_sprite.png?v=b0fc6e0c",
+      "sprite": "assets/icons/weapons/speculo_globus_sprite.png?v=f3eac528",
       "category": "Counterpart",
       "method": "Arcana",
       "description": "Obtained only through Arcana I - Gemini. Fires two bouncing projectiles. Amount affects Duration.",
@@ -55597,7 +55597,7 @@ window.VS_DATA = {
     {
       "name": "Nitesco",
       "icon": "assets/icons/weapons/nitesco.png?v=2f624fbc",
-      "sprite": "assets/icons/weapons/nitesco_sprite.png?v=eae93581",
+      "sprite": "assets/icons/weapons/nitesco_sprite.png?v=c5e4f31e",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Globus. Fires a piercing energy beam in the faced direction.",
@@ -55684,7 +55684,7 @@ window.VS_DATA = {
     {
       "name": "Optical Shot",
       "icon": "assets/icons/weapons/optical_shot.png?v=33e7c1dc",
-      "sprite": "assets/icons/weapons/optical_shot_sprite.png?v=a5c68a4c",
+      "sprite": "assets/icons/weapons/optical_shot_sprite.png?v=05c80cdc",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires two penetrating projectiles.",
@@ -55767,7 +55767,7 @@ window.VS_DATA = {
     {
       "name": "Acerbatus",
       "icon": "assets/icons/weapons/acerbatus.png?v=c0f46396",
-      "sprite": "assets/icons/weapons/acerbatus_sprite.png?v=cd165924",
+      "sprite": "assets/icons/weapons/acerbatus_sprite.png?v=a12800b9",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Optical Shot. Damage is affected by the amount of defeated enemies.",
@@ -55845,7 +55845,7 @@ window.VS_DATA = {
     {
       "name": "Dextro Custos",
       "icon": "assets/icons/weapons/dextro_custos.png?v=85aa4023",
-      "sprite": "assets/icons/weapons/dextro_custos_sprite.png?v=d8a1fe7b",
+      "sprite": "assets/icons/weapons/dextro_custos_sprite.png?v=177af79b",
       "category": "Base",
       "method": "Union",
       "description": "Summons Cerberus' fiery head in faced direction.",
@@ -55931,7 +55931,7 @@ window.VS_DATA = {
     {
       "name": "Sinestro Custos",
       "icon": "assets/icons/weapons/sinestro_custos.png?v=1a67187e",
-      "sprite": "assets/icons/weapons/sinestro_custos_sprite.png?v=ee6f2c97",
+      "sprite": "assets/icons/weapons/sinestro_custos_sprite.png?v=4f0b8958",
       "category": "Base",
       "method": "Union",
       "description": "Summons Cerberus' icy head in faced direction.",
@@ -56008,7 +56008,7 @@ window.VS_DATA = {
     {
       "name": "Centralis Custos",
       "icon": "assets/icons/weapons/centralis_custos.png?v=b42f501f",
-      "sprite": "assets/icons/weapons/centralis_custos_sprite.png?v=a179b344",
+      "sprite": "assets/icons/weapons/centralis_custos_sprite.png?v=ad03fd41",
       "category": "Base",
       "method": "Union",
       "description": "Summons Cerberus' vengeful head. Boosts Armor, Recovery and Cooldown when damaged.",
@@ -56087,7 +56087,7 @@ window.VS_DATA = {
     {
       "name": "Trinum Custodem",
       "icon": "assets/icons/weapons/trinum_custodem.png?v=96bce3aa",
-      "sprite": "assets/icons/weapons/trinum_custodem_sprite.png?v=93893767",
+      "sprite": "assets/icons/weapons/trinum_custodem_sprite.png?v=4a8a59e0",
       "category": "Union",
       "method": null,
       "description": "Union of Dextro Custos, Sinistro Custos, and Centralis Custos.",
@@ -56174,7 +56174,7 @@ window.VS_DATA = {
     {
       "name": "Dominus Anger",
       "icon": "assets/icons/weapons/dominus_anger.png?v=059862cc",
-      "sprite": "assets/icons/weapons/dominus_anger_sprite.png?v=7ddae870",
+      "sprite": "assets/icons/weapons/dominus_anger_sprite.png?v=6b876e52",
       "category": "Base",
       "method": "Union",
       "description": "Fires a penetrating projectile. Drains Health.",
@@ -56275,7 +56275,7 @@ window.VS_DATA = {
     {
       "name": "Dominus Hatred",
       "icon": "assets/icons/weapons/dominus_hatred.png?v=ea73dfc2",
-      "sprite": "assets/icons/weapons/dominus_hatred_sprite.png?v=e0a12f81",
+      "sprite": "assets/icons/weapons/dominus_hatred_sprite.png?v=9a244dfd",
       "category": "Base",
       "method": "Union",
       "description": "Fires projectiles from above. Drains Health.",
@@ -56369,7 +56369,7 @@ window.VS_DATA = {
     {
       "name": "Dominus Agony",
       "icon": "assets/icons/weapons/dominus_agony.png?v=8b5647bd",
-      "sprite": "assets/icons/weapons/dominus_agony_sprite.png?v=13da8355",
+      "sprite": "assets/icons/weapons/dominus_agony_sprite.png?v=d00d187d",
       "category": "Base",
       "method": "Union",
       "description": "Increases Might, Speed, Duration, and Area. Drains Health.",
@@ -56439,7 +56439,7 @@ window.VS_DATA = {
     {
       "name": "Power of Sire",
       "icon": "assets/icons/weapons/power_of_sire.png?v=8a10ed98",
-      "sprite": "assets/icons/weapons/power_of_sire_sprite.png?v=ae3547e4",
+      "sprite": "assets/icons/weapons/power_of_sire_sprite.png?v=333cf37c",
       "category": "Union",
       "method": null,
       "description": "Union of Dominus Anger, Dominus Hatred, and Dominus Agony. Deals critical damage to anything in sight. Drains health.",
@@ -56503,7 +56503,7 @@ window.VS_DATA = {
     {
       "name": "Sonic Dash",
       "icon": "assets/icons/weapons/sonic_dash.png?v=b2c23c47",
-      "sprite": "assets/icons/weapons/sonic_dash_sprite.png?v=37c31b5c",
+      "sprite": "assets/icons/weapons/sonic_dash_sprite.png?v=326d1618",
       "category": "Base",
       "method": "Evolution",
       "description": "Increases Move Speed by 10% per level and damages nearby enemies. Area and Speed increase damage.",
@@ -56601,7 +56601,7 @@ window.VS_DATA = {
     {
       "name": "Rapidus Fio",
       "icon": "assets/icons/weapons/rapidus_fio.png?v=39c311eb",
-      "sprite": "assets/icons/weapons/rapidus_fio_sprite.png?v=9e14d0e1",
+      "sprite": "assets/icons/weapons/rapidus_fio_sprite.png?v=8ab27090",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Sonic Dash. Also triggers a single shield charge.",
@@ -56690,7 +56690,7 @@ window.VS_DATA = {
     {
       "name": "Luminatio",
       "icon": "assets/icons/weapons/luminatio.png?v=40fdd026",
-      "sprite": "assets/icons/weapons/luminatio_sprite.png?v=5a9f41bb",
+      "sprite": "assets/icons/weapons/luminatio_sprite.png?v=a1b47ad6",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires spinning projectiles made of light.",
@@ -56781,7 +56781,7 @@ window.VS_DATA = {
     {
       "name": "Vol Luminatio",
       "icon": "assets/icons/weapons/vol_luminatio.png?v=17588497",
-      "sprite": "assets/icons/weapons/vol_luminatio_sprite.png?v=d8d4ffb5",
+      "sprite": "assets/icons/weapons/vol_luminatio_sprite.png?v=2379d6bc",
       "category": "Evolution",
       "method": "Gift",
       "description": "Evolved Luminatio. Damage, Speed, Area, and Duration affected by Growth.",
@@ -56871,7 +56871,7 @@ window.VS_DATA = {
     {
       "name": "Umbra",
       "icon": "assets/icons/weapons/umbra.png?v=c63ca12a",
-      "sprite": "assets/icons/weapons/umbra_sprite.png?v=8ff4404d",
+      "sprite": "assets/icons/weapons/umbra_sprite.png?v=e178785f",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires spinning projectiles made of darkness.",
@@ -56962,7 +56962,7 @@ window.VS_DATA = {
     {
       "name": "Vol Umbra",
       "icon": "assets/icons/weapons/vol_umbra.png?v=8c041c9d",
-      "sprite": "assets/icons/weapons/vol_umbra_sprite.png?v=fbd9595d",
+      "sprite": "assets/icons/weapons/vol_umbra_sprite.png?v=e8c6fb67",
       "category": "Evolution",
       "method": "Gift",
       "description": "Evolved Umbra. Damage, Speed, Area, and Duration affected by Magnet.",
@@ -57052,7 +57052,7 @@ window.VS_DATA = {
     {
       "name": "Universitas",
       "icon": "assets/icons/weapons/universitas.png?v=282d89dd",
-      "sprite": "assets/icons/weapons/universitas_sprite.png?v=313af96d",
+      "sprite": "assets/icons/weapons/universitas_sprite.png?v=5d4e9047",
       "category": "Evolution",
       "method": null,
       "description": "Gift of Vol Luminatio and Vol Umbra. Meteors rain down on enemies at fixed intervals.",
@@ -57124,7 +57124,7 @@ window.VS_DATA = {
     {
       "name": "Morning Star",
       "icon": "assets/icons/weapons/morning_star.png?v=3c0ca244",
-      "sprite": "assets/icons/weapons/morning_star_sprite.png?v=9b30c438",
+      "sprite": "assets/icons/weapons/morning_star_sprite.png?v=f1f562e0",
       "category": "Base",
       "method": null,
       "description": "Allows you to choose from a selection of magic whips.",
@@ -57156,7 +57156,7 @@ window.VS_DATA = {
     {
       "name": "Coat of Arms",
       "icon": "assets/icons/weapons/coat_of_arms.png?v=6c71d295",
-      "sprite": "assets/icons/weapons/coat_of_arms_sprite.png?v=938821d7",
+      "sprite": "assets/icons/weapons/coat_of_arms_sprite.png?v=27a440bc",
       "category": "Base",
       "method": null,
       "description": "Allows you to choose from a selection of vampire-killing tools.",
@@ -57188,7 +57188,7 @@ window.VS_DATA = {
     {
       "name": "Spectral Sword",
       "icon": "assets/icons/weapons/spectral_sword.png?v=f8ac2366",
-      "sprite": "assets/icons/weapons/spectral_sword_sprite.png?v=7a65be37",
+      "sprite": "assets/icons/weapons/spectral_sword_sprite.png?v=7721cdbc",
       "category": "Base",
       "method": null,
       "description": "Allows you to choose from a selection of magic weapons.",
@@ -57220,7 +57220,7 @@ window.VS_DATA = {
     {
       "name": "Belnades' Spellbook",
       "icon": "assets/icons/weapons/belnades_spellbook.png?v=dcdd0889",
-      "sprite": "assets/icons/weapons/belnades_spellbook_sprite.png?v=5b1b4bad",
+      "sprite": "assets/icons/weapons/belnades_spellbook_sprite.png?v=eb332479",
       "category": "Base",
       "method": null,
       "description": "Allows you to choose from a selection of spells.",
@@ -57252,7 +57252,7 @@ window.VS_DATA = {
     {
       "name": "Ebony Diabologue",
       "icon": "assets/icons/weapons/ebony_diabologue.png?v=50995ccd",
-      "sprite": "assets/icons/weapons/ebony_diabologue_sprite.png?v=abc048cd",
+      "sprite": "assets/icons/weapons/ebony_diabologue_sprite.png?v=36fcc50e",
       "category": "Base",
       "method": null,
       "description": "Allows you to choose from a selection of ambiguous powers.",
@@ -57284,7 +57284,7 @@ window.VS_DATA = {
     {
       "name": "Pocket Knife",
       "icon": "assets/icons/weapons/pocket_knife.png?v=dbc281ac",
-      "sprite": "assets/icons/weapons/pocket_knife_sprite.png?v=c9507df0",
+      "sprite": "assets/icons/weapons/pocket_knife_sprite.png?v=e9af6168",
       "category": "Base",
       "method": "Evolution",
       "description": "Throws a short-lived knife in the faced direction.",
@@ -57396,7 +57396,7 @@ window.VS_DATA = {
     {
       "name": "Claimh Solais",
       "icon": "assets/icons/weapons/claimh_solais.png?v=fa67ebb0",
-      "sprite": "assets/icons/weapons/claimh_solais_sprite.png?v=1a21e386",
+      "sprite": "assets/icons/weapons/claimh_solais_sprite.png?v=f6f38738",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Pocket Knife. Globally increases Might, Armor and Crit Damage for each enemy in sight.",
@@ -57491,7 +57491,7 @@ window.VS_DATA = {
     {
       "name": "Endo Gears",
       "icon": "assets/icons/weapons/endo_gears.png?v=c2f2e786",
-      "sprite": "assets/icons/weapons/endo_gears_sprite.png?v=1941bf49",
+      "sprite": "assets/icons/weapons/endo_gears_sprite.png?v=ae5adeb2",
       "category": "Base",
       "method": "Union",
       "description": "Also triggers other clockwork weapons. Damage increased by Amount and currently found Orologions.",
@@ -57581,7 +57581,7 @@ window.VS_DATA = {
     {
       "name": "Peri Pendulum",
       "icon": "assets/icons/weapons/peri_pendulum.png?v=50b4866a",
-      "sprite": "assets/icons/weapons/peri_pendulum_sprite.png?v=e2bdac24",
+      "sprite": "assets/icons/weapons/peri_pendulum_sprite.png?v=f7fbdc50",
       "category": "Base",
       "method": "Union",
       "description": "Also triggers other clockwork weapons. Damage increased by Amount and currently found Orologions.",
@@ -57671,7 +57671,7 @@ window.VS_DATA = {
     {
       "name": "Myo Lift",
       "icon": "assets/icons/weapons/myo_lift.png?v=cb9e200f",
-      "sprite": "assets/icons/weapons/myo_lift_sprite.png?v=746424ae",
+      "sprite": "assets/icons/weapons/myo_lift_sprite.png?v=30408257",
       "category": "Base",
       "method": "Union",
       "description": "Also triggers other clockwork weapons. Damage increased by Amount and currently found Orologions.",
@@ -57761,7 +57761,7 @@ window.VS_DATA = {
     {
       "name": "Epi Head",
       "icon": "assets/icons/weapons/epi_head.png?v=f2af7cd4",
-      "sprite": "assets/icons/weapons/epi_head_sprite.png?v=2b6f1f30",
+      "sprite": "assets/icons/weapons/epi_head_sprite.png?v=b9a25363",
       "category": "Base",
       "method": "Union",
       "description": "Also triggers other clockwork weapons. Damage increased by Amount and currently found Orologions.",
@@ -57851,7 +57851,7 @@ window.VS_DATA = {
     {
       "name": "Clock Tower",
       "icon": "assets/icons/weapons/clock_tower.png?v=4e55a9d1",
-      "sprite": "assets/icons/weapons/clock_tower_sprite.png?v=1c36bf1a",
+      "sprite": "assets/icons/weapons/clock_tower_sprite.png?v=43f75417",
       "category": "Union",
       "method": null,
       "description": "Union of Endo Gears, Peri Pendulum, Myo Lift, and Epi Heads.",
@@ -57906,7 +57906,7 @@ window.VS_DATA = {
     {
       "name": "Familiar Forge",
       "icon": "assets/icons/weapons/familiar_forge.png?v=d159c1cf",
-      "sprite": "assets/icons/weapons/familiar_forge_sprite.png?v=34074071",
+      "sprite": "assets/icons/weapons/familiar_forge_sprite.png?v=6f8d17ac",
       "category": "Base",
       "method": null,
       "description": "Allows you to summon a familiar.",
@@ -57938,7 +57938,7 @@ window.VS_DATA = {
     {
       "name": "Ukoback",
       "icon": "assets/icons/weapons/ukoback.png?v=2ee84a21",
-      "sprite": "assets/icons/weapons/ukoback_sprite.png?v=971efe54",
+      "sprite": "assets/icons/weapons/ukoback_sprite.png?v=3d28c1dc",
       "category": "Gift",
       "method": null,
       "description": "Runs toward and distract enemies. Attacks with a Svarog Statue (level 3)",
@@ -57970,7 +57970,7 @@ window.VS_DATA = {
     {
       "name": "Bitterfly",
       "icon": "assets/icons/weapons/bitterfly.png?v=010140e7",
-      "sprite": "assets/icons/weapons/bitterfly_sprite.png?v=01895812",
+      "sprite": "assets/icons/weapons/bitterfly_sprite.png?v=b185231e",
       "category": "Gift",
       "method": null,
       "description": "Stays close to the character. Attacks with a Garlic (level 7)",
@@ -58002,7 +58002,7 @@ window.VS_DATA = {
     {
       "name": "Alleged Ghost",
       "icon": "assets/icons/weapons/alleged_ghost.png?v=4ef5e893",
-      "sprite": "assets/icons/weapons/alleged_ghost_sprite.png?v=fe53f55c",
+      "sprite": "assets/icons/weapons/alleged_ghost_sprite.png?v=8b2cf33b",
       "category": "Gift",
       "method": null,
       "description": "Moves opposite to the character's movement and distract enemies. Attacks with a Summon Spirit (level 7)",
@@ -58034,7 +58034,7 @@ window.VS_DATA = {
     {
       "name": "Imp",
       "icon": "assets/icons/weapons/imp.png?v=ea84909a",
-      "sprite": "assets/icons/weapons/imp_sprite.png?v=345a4b1b",
+      "sprite": "assets/icons/weapons/imp_sprite.png?v=4de3e8b9",
       "category": "Gift",
       "method": null,
       "description": "Stays close to enemies. Attacks with a Trident (level 8)",
@@ -58069,7 +58069,7 @@ window.VS_DATA = {
     {
       "name": "Wood Rod",
       "icon": "assets/icons/weapons/wood_rod.png?v=d9ebd1b3",
-      "sprite": "assets/icons/weapons/wood_rod_sprite.png?v=98bafd22",
+      "sprite": "assets/icons/weapons/wood_rod_sprite.png?v=1704cd1a",
       "category": "Gift",
       "method": null,
       "description": "Follows the character's moving path. Attacks with a Fire Wand (level 2),  Lightning Ring (level 2), and Magic Wand (level 2)",
@@ -58101,7 +58101,7 @@ window.VS_DATA = {
     {
       "name": "Pumpkin",
       "icon": "assets/icons/weapons/pumpkin.png?v=1ac19260",
-      "sprite": "assets/icons/weapons/pumpkin_sprite.png?v=2a28d83d",
+      "sprite": "assets/icons/weapons/pumpkin_sprite.png?v=a9f2da78",
       "category": "Gift",
       "method": null,
       "description": "Runs away from the character and distract enemies. Attacks with a Curved Knife (level 8) and  Troll Bomb (level 1)",
@@ -58133,7 +58133,7 @@ window.VS_DATA = {
     {
       "name": "Faerie",
       "icon": "assets/icons/weapons/faerie.png?v=d1b95d65",
-      "sprite": "assets/icons/weapons/faerie_sprite.png?v=823c2dae",
+      "sprite": "assets/icons/weapons/faerie_sprite.png?v=a8a422f0",
       "category": "Gift",
       "method": null,
       "description": "Stays close to the character. Attacks with a Refectio (level 3)",
@@ -58165,7 +58165,7 @@ window.VS_DATA = {
     {
       "name": "Sacred Cardinal",
       "icon": "assets/icons/weapons/sacred_cardinal.png?v=a0e1b671",
-      "sprite": "assets/icons/weapons/sacred_cardinal_sprite.png?v=fa49cd14",
+      "sprite": "assets/icons/weapons/sacred_cardinal_sprite.png?v=f42d0f7e",
       "category": "Gift",
       "method": null,
       "description": "Stays close to the character. Attacks with a Raging Fire (level 3)",
@@ -58197,7 +58197,7 @@ window.VS_DATA = {
     {
       "name": "Sacred Dragon",
       "icon": "assets/icons/weapons/sacred_dragon.png?v=b58aaeb1",
-      "sprite": "assets/icons/weapons/sacred_dragon_sprite.png?v=f4425f03",
+      "sprite": "assets/icons/weapons/sacred_dragon_sprite.png?v=00f62dea",
       "category": "Gift",
       "method": null,
       "description": "Stays close to the character. Attacks with a Fulgur (level 3)",
@@ -58229,7 +58229,7 @@ window.VS_DATA = {
     {
       "name": "Sacred Tiger",
       "icon": "assets/icons/weapons/sacred_tiger.png?v=85a78f39",
-      "sprite": "assets/icons/weapons/sacred_tiger_sprite.png?v=26692ba9",
+      "sprite": "assets/icons/weapons/sacred_tiger_sprite.png?v=b4495e76",
       "category": "Gift",
       "method": null,
       "description": "Stays close to the character. Attacks with a Ice Fang (level 3)",
@@ -58261,7 +58261,7 @@ window.VS_DATA = {
     {
       "name": "Sacred Turtle",
       "icon": "assets/icons/weapons/sacred_turtle.png?v=a62907e7",
-      "sprite": "assets/icons/weapons/sacred_turtle_sprite.png?v=0e704aa0",
+      "sprite": "assets/icons/weapons/sacred_turtle_sprite.png?v=bf270c26",
       "category": "Gift",
       "method": null,
       "description": "Stays close to the character. Attacks with a Rock Riot (level 3)",
@@ -58293,7 +58293,7 @@ window.VS_DATA = {
     {
       "name": "Fleuret",
       "icon": "assets/icons/weapons/fleuret.png?v=1727c6bc",
-      "sprite": "assets/icons/weapons/fleuret_sprite.png?v=e5003e72",
+      "sprite": "assets/icons/weapons/fleuret_sprite.png?v=ab2e26b9",
       "category": "Base",
       "method": "Evolution",
       "description": "Speed affects damage. Can glimmer the \"Crystalline Carve\" tech.",
@@ -58375,7 +58375,7 @@ window.VS_DATA = {
     {
       "name": "Dress Sword",
       "icon": "assets/icons/weapons/dress_sword.png?v=71b77e20",
-      "sprite": "assets/icons/weapons/dress_sword_sprite.png?v=aab19eda",
+      "sprite": "assets/icons/weapons/dress_sword_sprite.png?v=fec83dc8",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Evolved Fleuret. Can glimmer the \"Shocking Rush\" tech.",
@@ -58457,7 +58457,7 @@ window.VS_DATA = {
     {
       "name": "Espada Ropera",
       "icon": "assets/icons/weapons/espada_ropera.png?v=d13d3c9c",
-      "sprite": "assets/icons/weapons/espada_ropera_sprite.png?v=8cdd109c",
+      "sprite": "assets/icons/weapons/espada_ropera_sprite.png?v=3c337563",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Dress Sword. Allows to glimmer the \"Mega Thrust\" tech.",
@@ -58532,7 +58532,7 @@ window.VS_DATA = {
     {
       "name": "Town Sword",
       "icon": "assets/icons/weapons/town_sword.png?v=b316c6aa",
-      "sprite": "assets/icons/weapons/town_sword_sprite.png?v=359ee8fb",
+      "sprite": "assets/icons/weapons/town_sword_sprite.png?v=2c22aa61",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes in the faced direction. Can glimmer the \"Swallow Slice\" tech.",
@@ -58610,7 +58610,7 @@ window.VS_DATA = {
     {
       "name": "Lordstar",
       "icon": "assets/icons/weapons/lordstar.png?v=6d7ef6a0",
-      "sprite": "assets/icons/weapons/lordstar_sprite.png?v=8453e4ce",
+      "sprite": "assets/icons/weapons/lordstar_sprite.png?v=d365877a",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Evolved Town Sword. Can glimmer the \"Airwave\" tech: damage x5.",
@@ -58688,7 +58688,7 @@ window.VS_DATA = {
     {
       "name": "Dayblade",
       "icon": "assets/icons/weapons/dayblade.png?v=e5ce7625",
-      "sprite": "assets/icons/weapons/dayblade_sprite.png?v=af10b96a",
+      "sprite": "assets/icons/weapons/dayblade_sprite.png?v=9ef505cc",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Lordstar. Can glimmer the \"Life Sprinkler\" tech.",
@@ -58759,7 +58759,7 @@ window.VS_DATA = {
     {
       "name": "Splashers",
       "icon": "assets/icons/weapons/splashers.png?v=2f012b46",
-      "sprite": "assets/icons/weapons/splashers_sprite.png?v=721b0b80",
+      "sprite": "assets/icons/weapons/splashers_sprite.png?v=8aa3472d",
       "category": "Base",
       "method": "Evolution",
       "description": "Duration affects damage. Can glimmer the \"Dual Whirlwind\" tech.",
@@ -58845,7 +58845,7 @@ window.VS_DATA = {
     {
       "name": "Pursuant Blades",
       "icon": "assets/icons/weapons/pursuant_blades.png?v=0e46fce9",
-      "sprite": "assets/icons/weapons/pursuant_blades_sprite.png?v=246079e9",
+      "sprite": "assets/icons/weapons/pursuant_blades_sprite.png?v=c04d4d79",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Splashers. Can glimmer the \"Dual Torrent\" tech.",
@@ -58928,7 +58928,7 @@ window.VS_DATA = {
     {
       "name": "Flamberge",
       "icon": "assets/icons/weapons/flamberge.png?v=13925637",
-      "sprite": "assets/icons/weapons/flamberge_sprite.png?v=3eeb0415",
+      "sprite": "assets/icons/weapons/flamberge_sprite.png?v=8f20be9a",
       "category": "Base",
       "method": "Evolution",
       "description": "Throws spinning swords upwards. Can glimmer the \"Bull Crush\" tech.",
@@ -59017,7 +59017,7 @@ window.VS_DATA = {
     {
       "name": "Zweihander",
       "icon": "assets/icons/weapons/zweihander.png?v=4eb0a7f3",
-      "sprite": "assets/icons/weapons/zweihander_sprite.png?v=ddec21c2",
+      "sprite": "assets/icons/weapons/zweihander_sprite.png?v=6096b275",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Evolved Flamberge. Can glimmer the \"Absetzen\" tech.",
@@ -59106,7 +59106,7 @@ window.VS_DATA = {
     {
       "name": "Galatyn",
       "icon": "assets/icons/weapons/galatyn.png?v=aaac6b44",
-      "sprite": "assets/icons/weapons/galatyn_sprite.png?v=2b02552d",
+      "sprite": "assets/icons/weapons/galatyn_sprite.png?v=2430c31e",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Zweihander. Can glimmer the \"Vandalize\" tech.",
@@ -59188,7 +59188,7 @@ window.VS_DATA = {
     {
       "name": "Punch",
       "icon": "assets/icons/weapons/punch.png?v=b8c1fa35",
-      "sprite": "assets/icons/weapons/punch_sprite.png?v=f6a0ed82",
+      "sprite": "assets/icons/weapons/punch_sprite.png?v=62a7c00b",
       "category": "Base",
       "method": "Evolution",
       "description": "Attacks sideways. Can glimmer the \"Raksha\" tech.",
@@ -59283,7 +59283,7 @@ window.VS_DATA = {
     {
       "name": "Pressure Point",
       "icon": "assets/icons/weapons/pressure_point.png?v=2a2abc28",
-      "sprite": "assets/icons/weapons/pressure_point_sprite.png?v=594a1467",
+      "sprite": "assets/icons/weapons/pressure_point_sprite.png?v=2ed1255c",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Evolved Punch. Can glimmer the \"Shenlong Firefist\" tech.",
@@ -59378,7 +59378,7 @@ window.VS_DATA = {
     {
       "name": "Gilded Hand",
       "icon": "assets/icons/weapons/gilded_hand.png?v=c372921b",
-      "sprite": "assets/icons/weapons/gilded_hand_sprite.png?v=4efe3d03",
+      "sprite": "assets/icons/weapons/gilded_hand_sprite.png?v=a6a34fe5",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Pressure Point. Can glimmer the \"Guanyin\" tech.",
@@ -59466,7 +59466,7 @@ window.VS_DATA = {
     {
       "name": "Kick",
       "icon": "assets/icons/weapons/kick.png?v=8d08e712",
-      "sprite": "assets/icons/weapons/kick_sprite.png?v=a9238ace",
+      "sprite": "assets/icons/weapons/kick_sprite.png?v=74bbf36e",
       "category": "Base",
       "method": "Evolution",
       "description": "Deal more damage when at full health. Can glimmer the \"Thunder Kick\" tech.",
@@ -59562,7 +59562,7 @@ window.VS_DATA = {
     {
       "name": "Triangle Kick",
       "icon": "assets/icons/weapons/triangle_kick.png?v=12ddb5cc",
-      "sprite": "assets/icons/weapons/triangle_kick_sprite.png?v=e1072478",
+      "sprite": "assets/icons/weapons/triangle_kick_sprite.png?v=2dd3e313",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Kick. Glimmers \"Triple Dragon\": damage affected by overheal total.",
@@ -59655,7 +59655,7 @@ window.VS_DATA = {
     {
       "name": "Saber Machine Gun",
       "icon": "assets/icons/weapons/saber_machine_gun.png?v=3240cea0",
-      "sprite": "assets/icons/weapons/saber_machine_gun_sprite.png?v=b59027c8",
+      "sprite": "assets/icons/weapons/saber_machine_gun_sprite.png?v=f08bda55",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires in the faced direction. Can glimmer the \"Shockwave\" tech.",
@@ -59761,7 +59761,7 @@ window.VS_DATA = {
     {
       "name": "Hecaton Machine Gun",
       "icon": "assets/icons/weapons/hecaton_machine_gun.png?v=109019c2",
-      "sprite": "assets/icons/weapons/hecaton_machine_gun_sprite.png?v=8fd2c0af",
+      "sprite": "assets/icons/weapons/hecaton_machine_gun_sprite.png?v=27b9fd6c",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Evolved Saber Machine Gun. Can glimmer the \"Bombarding Fire\" tech.",
@@ -59867,7 +59867,7 @@ window.VS_DATA = {
     {
       "name": "Divergence",
       "icon": "assets/icons/weapons/divergence.png?v=15ea1786",
-      "sprite": "assets/icons/weapons/divergence_sprite.png?v=6b60ef24",
+      "sprite": "assets/icons/weapons/divergence_sprite.png?v=f8ff3fa8",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Hecaton Machine Gun. Can Glimmer the \"Sunlight Shower\" tech.",
@@ -59966,7 +59966,7 @@ window.VS_DATA = {
     {
       "name": "Super Missile",
       "icon": "assets/icons/weapons/super_missile.png?v=825ea8ff",
-      "sprite": "assets/icons/weapons/super_missile_sprite.png?v=de10c969",
+      "sprite": "assets/icons/weapons/super_missile_sprite.png?v=f99e2a2c",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires exploding projectiles. Can glimmer the \"Ballistic Missiles\" tech.",
@@ -60064,7 +60064,7 @@ window.VS_DATA = {
     {
       "name": "Hydra Cannon",
       "icon": "assets/icons/weapons/hydra_cannon.png?v=3e2d41f1",
-      "sprite": "assets/icons/weapons/hydra_cannon_sprite.png?v=48009d5a",
+      "sprite": "assets/icons/weapons/hydra_cannon_sprite.png?v=0df76cad",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Evolved Super Missile. Can glimmer the \"Artificial Hailstorm\" tech.",
@@ -60163,7 +60163,7 @@ window.VS_DATA = {
     {
       "name": "Hyperion Bazooka",
       "icon": "assets/icons/weapons/hyperion_bazooka.png?v=3e1356d9",
-      "sprite": "assets/icons/weapons/hyperion_bazooka_sprite.png?v=ccddf7b3",
+      "sprite": "assets/icons/weapons/hyperion_bazooka_sprite.png?v=b4480335",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Hydra Cannon. Can glimmer the \"Cosmic Rave\" tech.",
@@ -60253,7 +60253,7 @@ window.VS_DATA = {
     {
       "name": "Eagle Gun",
       "icon": "assets/icons/weapons/eagle_gun.png?v=53b0cb77",
-      "sprite": "assets/icons/weapons/eagle_gun_sprite.png?v=411d91cd",
+      "sprite": "assets/icons/weapons/eagle_gun_sprite.png?v=7c3c7fcc",
       "category": "Base",
       "method": "Evolution",
       "description": "Fires at nearby enemies. Can glimmer the \"Falconfire\" tech.",
@@ -60348,7 +60348,7 @@ window.VS_DATA = {
     {
       "name": "Pendragon",
       "icon": "assets/icons/weapons/pendragon.png?v=9c746b26",
-      "sprite": "assets/icons/weapons/pendragon_sprite.png?v=cd0aba6e",
+      "sprite": "assets/icons/weapons/pendragon_sprite.png?v=b6441c51",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Eagle Gun. Can glimmer the \"Bounding Shot\" tech.",
@@ -60440,7 +60440,7 @@ window.VS_DATA = {
     {
       "name": "Khukuri",
       "icon": "assets/icons/weapons/khukuri.png?v=daab3ae6",
-      "sprite": "assets/icons/weapons/khukuri_sprite.png?v=d3ffd6e8",
+      "sprite": "assets/icons/weapons/khukuri_sprite.png?v=e890819a",
       "category": "Base",
       "method": "Evolution",
       "description": "Shadow clones strike nearby enemies. Can glimmer the \"Moonfall Slash\" tech.",
@@ -60549,7 +60549,7 @@ window.VS_DATA = {
     {
       "name": "Jetstream",
       "icon": "assets/icons/weapons/jetstream.png?v=fa7d2b99",
-      "sprite": "assets/icons/weapons/jetstream_sprite.png?v=1cbed024",
+      "sprite": "assets/icons/weapons/jetstream_sprite.png?v=8628f910",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Khukuri. Critical hits may give temporary invulnerability. Can glimmer the \"Kaleidoscope\" tech.",
@@ -60657,7 +60657,7 @@ window.VS_DATA = {
     {
       "name": "Twin Dragon",
       "icon": "assets/icons/weapons/twin_dragon.png?v=39e49ddb",
-      "sprite": "assets/icons/weapons/twin_dragon_sprite.png?v=8a967fec",
+      "sprite": "assets/icons/weapons/twin_dragon_sprite.png?v=fcb7d062",
       "category": "Base",
       "method": "Evolution",
       "description": "Attacks horizontally. Can glimmer the \"Gravedigger\" tech.",
@@ -60753,7 +60753,7 @@ window.VS_DATA = {
     {
       "name": "Gekkabijin",
       "icon": "assets/icons/weapons/gekkabijin.png?v=c0e9926d",
-      "sprite": "assets/icons/weapons/gekkabijin_sprite.png?v=85135ade",
+      "sprite": "assets/icons/weapons/gekkabijin_sprite.png?v=d0b90d2d",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Twin Dragon. Can glimmer the \"Scattered Petals\" tech.",
@@ -60855,7 +60855,7 @@ window.VS_DATA = {
     {
       "name": "Bullova",
       "icon": "assets/icons/weapons/bullova.png?v=445606d8",
-      "sprite": "assets/icons/weapons/bullova_sprite.png?v=12982cc7",
+      "sprite": "assets/icons/weapons/bullova_sprite.png?v=d3dbd870",
       "category": "Base",
       "method": "Evolution",
       "description": "Passes through enemies. Can glimmer the \"Hell's Fury\" tech.",
@@ -60954,7 +60954,7 @@ window.VS_DATA = {
     {
       "name": "Falconwind",
       "icon": "assets/icons/weapons/falconwind.png?v=ed2026c1",
-      "sprite": "assets/icons/weapons/falconwind_sprite.png?v=00d67ce7",
+      "sprite": "assets/icons/weapons/falconwind_sprite.png?v=f316e46d",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Bullova. Can glimmer the \"Reverse Delta\" tech.",
@@ -61057,7 +61057,7 @@ window.VS_DATA = {
     {
       "name": "Sanguine Star",
       "icon": "assets/icons/weapons/sanguine_star.png?v=ab1460c3",
-      "sprite": "assets/icons/weapons/sanguine_star_sprite.png?v=2261a9c6",
+      "sprite": "assets/icons/weapons/sanguine_star_sprite.png?v=13d8083d",
       "category": "Base",
       "method": "Evolution",
       "description": "Strikes at the nearest enemies. Can glimmer the \"Blood Rage\" tech: damage x2, area x2.",
@@ -61140,7 +61140,7 @@ window.VS_DATA = {
     {
       "name": "Blood Chalice",
       "icon": "assets/icons/weapons/blood_chalice.png?v=05784991",
-      "sprite": "assets/icons/weapons/blood_chalice_sprite.png?v=d15891b6",
+      "sprite": "assets/icons/weapons/blood_chalice_sprite.png?v=56fc0a7a",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Sanguine Star. Can glimmer the \"Scarlet Harbinger\" tech: damage affected by Greed, might steal hearts.",
@@ -61224,7 +61224,7 @@ window.VS_DATA = {
     {
       "name": "Glaive",
       "icon": "assets/icons/weapons/glaive.png?v=7c61789d",
-      "sprite": "assets/icons/weapons/glaive_sprite.png?v=b270b734",
+      "sprite": "assets/icons/weapons/glaive_sprite.png?v=41e6a5f2",
       "category": "Base",
       "method": "Evolution",
       "description": "Stabs in the faced direction. Can glimmer the \"Divine Lancer\" tech.",
@@ -61316,7 +61316,7 @@ window.VS_DATA = {
     {
       "name": "Feather Spear",
       "icon": "assets/icons/weapons/feather_spear.png?v=d5a4d7aa",
-      "sprite": "assets/icons/weapons/feather_spear_sprite.png?v=26a2c543",
+      "sprite": "assets/icons/weapons/feather_spear_sprite.png?v=ae21d969",
       "category": "Evolution",
       "method": "Evolution",
       "description": "Evolved Glaive. Can glimmer the \"Stardust\" tech.",
@@ -61408,7 +61408,7 @@ window.VS_DATA = {
     {
       "name": "Lohengrin",
       "icon": "assets/icons/weapons/lohengrin.png?v=4bf8de73",
-      "sprite": "assets/icons/weapons/lohengrin_sprite.png?v=83ced574",
+      "sprite": "assets/icons/weapons/lohengrin_sprite.png?v=b5e6985e",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Feather Spear. Can glimmer the \"Triumvirate\" tech: damage x3.",
@@ -61493,7 +61493,7 @@ window.VS_DATA = {
     {
       "name": "Spirit Rings",
       "icon": "assets/icons/weapons/spirit_rings.png?v=2154b417",
-      "sprite": "assets/icons/weapons/spirit_rings_sprite.png?v=1d56c116",
+      "sprite": "assets/icons/weapons/spirit_rings_sprite.png?v=ae8925e1",
       "category": "Base",
       "method": "Evolution",
       "description": "Triggers additional techs when Area, Speed, Duration, and/or Growth bonuses are at or above 155%.",
@@ -61605,7 +61605,7 @@ window.VS_DATA = {
     {
       "name": "Rings of Calamity",
       "icon": "assets/icons/weapons/rings_of_calamity.png?v=1dff9bc6",
-      "sprite": "assets/icons/weapons/rings_of_calamity_sprite.png?v=37cc0045",
+      "sprite": "assets/icons/weapons/rings_of_calamity_sprite.png?v=3dc05e80",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Spirit Rings. Also triggers the \"Chaos Disaster\" tech.",
@@ -61710,7 +61710,7 @@ window.VS_DATA = {
     {
       "name": "Emerald Rapture",
       "icon": "assets/icons/weapons/emerald_rapture.png?v=157ffaec",
-      "sprite": "assets/icons/weapons/emerald_rapture_sprite.png?v=1bf52677",
+      "sprite": "assets/icons/weapons/emerald_rapture_sprite.png?v=be563d14",
       "category": "Base",
       "method": "Evolution",
       "description": "Picks random enemies to teleport away, but they might not drop XP gems.",
@@ -61795,7 +61795,7 @@ window.VS_DATA = {
     {
       "name": "Emerald Wave",
       "icon": "assets/icons/weapons/emerald_wave.png?v=8a10d0d2",
-      "sprite": "assets/icons/weapons/emerald_wave_sprite.png?v=d8d45b08",
+      "sprite": "assets/icons/weapons/emerald_wave_sprite.png?v=2cd56c3d",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Emerald Rapture. Teleports any enemy on its path and they always drop their best XP gems.",
@@ -61873,7 +61873,7 @@ window.VS_DATA = {
     {
       "name": "Intuition",
       "icon": "assets/icons/weapons/intuition.png?v=6b034bea",
-      "sprite": "assets/icons/weapons/intuition_sprite.png?v=e759ce71",
+      "sprite": "assets/icons/weapons/intuition_sprite.png?v=7ed14248",
       "category": "Base",
       "method": null,
       "description": "Allows you to choose from a selection of weapons from Emerald Diorama.",
@@ -61896,7 +61896,7 @@ window.VS_DATA = {
     {
       "name": "Infernolatro",
       "icon": "assets/icons/weapons/infernolatro.png?v=fd950cfc",
-      "sprite": "assets/icons/weapons/infernolatro_sprite.png?v=9eb59b98",
+      "sprite": "assets/icons/weapons/infernolatro_sprite.png?v=ea7252ee",
       "category": "Base",
       "method": "Evolution",
       "description": "Creates a zone of flames in the faced direction. Empowered by enemy kills.",
@@ -61984,7 +61984,7 @@ window.VS_DATA = {
     {
       "name": "NaneInferno",
       "icon": "assets/icons/weapons/naneinferno.png?v=a6ffe0af",
-      "sprite": "assets/icons/weapons/naneinferno_sprite.png?v=61056731",
+      "sprite": "assets/icons/weapons/naneinferno_sprite.png?v=dfae0e3d",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Infernolatro. Adds a second zone. Zone effects multiply when combined.",
@@ -62066,7 +62066,7 @@ window.VS_DATA = {
     {
       "name": "Gros Michel",
       "icon": "assets/icons/weapons/gros_michel.png?v=fcef7405",
-      "sprite": "assets/icons/weapons/gros_michel_sprite.png?v=eb789803",
+      "sprite": "assets/icons/weapons/gros_michel_sprite.png?v=a35a6cd2",
       "category": "Base",
       "method": "Evolution",
       "description": "Flings curving bananas. 1 in 6 chance to critically hit and explode.",
@@ -62195,7 +62195,7 @@ window.VS_DATA = {
     {
       "name": "Cavendish",
       "icon": "assets/icons/weapons/cavendish.png?v=24982c20",
-      "sprite": "assets/icons/weapons/cavendish_sprite.png?v=2a2bf55c",
+      "sprite": "assets/icons/weapons/cavendish_sprite.png?v=6692c90a",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Gros Michel. Always crits. Always explodes. Other weapons crit more often.",
@@ -62301,7 +62301,7 @@ window.VS_DATA = {
     {
       "name": "Fibonacci Spritz",
       "icon": "assets/icons/weapons/fibonacci_spritz.png?v=3c0030c5",
-      "sprite": "assets/icons/weapons/fibonacci_spritz_sprite.png?v=e502964b",
+      "sprite": "assets/icons/weapons/fibonacci_spritz_sprite.png?v=692cc565",
       "category": "Base",
       "method": "Evolution",
       "description": "Creates a spiral spray of fizzy water. Has a chance to fire another equipped weapon.",
@@ -62387,7 +62387,7 @@ window.VS_DATA = {
     {
       "name": "Royal Flush",
       "icon": "assets/icons/weapons/royal_flush.png?v=d5640e57",
-      "sprite": "assets/icons/weapons/royal_flush_sprite.png?v=d5a3e789",
+      "sprite": "assets/icons/weapons/royal_flush_sprite.png?v=ca3dc0fc",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Fibonacci Spritz. Has a 55% chance to fire 1, 2, 3 or 5 other weapons.",
@@ -62463,7 +62463,7 @@ window.VS_DATA = {
     {
       "name": "Celestial Booster",
       "icon": "assets/icons/weapons/celestial_booster.png?v=74593e6b",
-      "sprite": "assets/icons/weapons/celestial_booster_sprite.png?v=a3f71eb0",
+      "sprite": "assets/icons/weapons/celestial_booster_sprite.png?v=78741fe5",
       "category": "Base",
       "method": "Evolution",
       "description": "Planets orbit around you. Damage increases by amount of coins collected this run.",
@@ -62544,7 +62544,7 @@ window.VS_DATA = {
     {
       "name": "Negative Space",
       "icon": "assets/icons/weapons/negative_space.png?v=c2ac0e4c",
-      "sprite": "assets/icons/weapons/negative_space_sprite.png?v=3ab5f9db",
+      "sprite": "assets/icons/weapons/negative_space_sprite.png?v=902542f9",
       "category": "Evolution",
       "method": null,
       "description": "Evolved Celestial Booster. Reveals secret planets. Planets occasionally turn negative.",
@@ -76650,7 +76650,7 @@ window.VS_DATA = {
     {
       "name": "Max Health",
       "key": "max_health",
-      "icon": "assets/icons/stats/max_health.png?v=caa80923",
+      "icon": "assets/icons/stats/max_health.png?v=c9bfd1c3",
       "description": "Determines the maximum amount of HP for the character.",
       "base_value": 100,
       "base_raw": "100 HP",
@@ -76672,7 +76672,7 @@ window.VS_DATA = {
     {
       "name": "Recovery",
       "key": "recovery",
-      "icon": "assets/icons/stats/recovery.png?v=4bd33ad8",
+      "icon": "assets/icons/stats/recovery.png?v=8df5d054",
       "description": "Determines how much HP is generated for the character per second.",
       "base_value": 0,
       "base_raw": "0",
@@ -76700,7 +76700,7 @@ window.VS_DATA = {
     {
       "name": "Armor",
       "key": "armor",
-      "icon": "assets/icons/stats/armor.png?v=f1369254",
+      "icon": "assets/icons/stats/armor.png?v=99a22202",
       "description": "Determines the amount of reduced incoming damage.",
       "base_value": 0,
       "base_raw": "0",
@@ -76725,7 +76725,7 @@ window.VS_DATA = {
     {
       "name": "Move Speed",
       "key": "move_speed",
-      "icon": "assets/icons/stats/move_speed.png?v=99a72f77",
+      "icon": "assets/icons/stats/move_speed.png?v=3fc5fc1b",
       "description": "Modifies the movement speed of the character.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76744,7 +76744,7 @@ window.VS_DATA = {
     {
       "name": "Might",
       "key": "might",
-      "icon": "assets/icons/stats/might.png?v=45a8cc7b",
+      "icon": "assets/icons/stats/might.png?v=0371ff07",
       "description": "Modifies the damage of all attacks.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76772,7 +76772,7 @@ window.VS_DATA = {
     {
       "name": "Area",
       "key": "area",
-      "icon": "assets/icons/stats/area.png?v=34d8f5fb",
+      "icon": "assets/icons/stats/area.png?v=fa11f0f5",
       "description": "Modifies the area of all attacks.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76791,7 +76791,7 @@ window.VS_DATA = {
     {
       "name": "Speed",
       "key": "speed",
-      "icon": "assets/icons/stats/speed.png?v=f522abba",
+      "icon": "assets/icons/stats/speed.png?v=d6450034",
       "description": "Modifies the movement speed of all projectiles.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76810,7 +76810,7 @@ window.VS_DATA = {
     {
       "name": "Duration",
       "key": "duration",
-      "icon": "assets/icons/stats/duration.png?v=96065675",
+      "icon": "assets/icons/stats/duration.png?v=bfde31e4",
       "description": "Modifies the duration of weapon effects.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76829,7 +76829,7 @@ window.VS_DATA = {
     {
       "name": "Amount",
       "key": "amount",
-      "icon": "assets/icons/stats/amount.png?v=ac080324",
+      "icon": "assets/icons/stats/amount.png?v=73024d87",
       "description": "Determines the amount of extra projectiles weapons have.",
       "base_value": 0,
       "base_raw": "0",
@@ -76845,7 +76845,7 @@ window.VS_DATA = {
     {
       "name": "Cooldown",
       "key": "cooldown",
-      "icon": "assets/icons/stats/cooldown.png?v=9b4d53a3",
+      "icon": "assets/icons/stats/cooldown.png?v=2ac6820a",
       "description": "Modifies the duration of the cooldown between attacks.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76864,7 +76864,7 @@ window.VS_DATA = {
     {
       "name": "Luck",
       "key": "luck",
-      "icon": "assets/icons/stats/luck.png?v=2913e3f0",
+      "icon": "assets/icons/stats/luck.png?v=383928ae",
       "description": "Modifies the chances of certain things, such as the drop chances of most Pickups and the chances of Treasure Chests being of higher quality.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76886,7 +76886,7 @@ window.VS_DATA = {
     {
       "name": "Growth",
       "key": "growth",
-      "icon": "assets/icons/stats/growth.png?v=f1b57ab8",
+      "icon": "assets/icons/stats/growth.png?v=a4305ff2",
       "description": "Modifies the amount of experience gained from collecting Experience Gems.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76914,7 +76914,7 @@ window.VS_DATA = {
     {
       "name": "Greed",
       "key": "greed",
-      "icon": "assets/icons/stats/greed.png?v=7154ae9b",
+      "icon": "assets/icons/stats/greed.png?v=38daab36",
       "description": "Modifies the amount of gold gained from Pickups and Treasure Chests.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76942,7 +76942,7 @@ window.VS_DATA = {
     {
       "name": "Curse",
       "key": "curse",
-      "icon": "assets/icons/stats/curse.png?v=2084e739",
+      "icon": "assets/icons/stats/curse.png?v=b802f99d",
       "description": "Modifies the enemies speed, health, quantity and frequency.",
       "base_value": 100,
       "base_raw": "100%",
@@ -76970,7 +76970,7 @@ window.VS_DATA = {
     {
       "name": "Magnet",
       "key": "magnet",
-      "icon": "assets/icons/stats/magnet.png?v=d4256c26",
+      "icon": "assets/icons/stats/magnet.png?v=1737517b",
       "description": "Determines the radius inside which Experience Gems and Pickups are collected.",
       "base_value": 30,
       "base_raw": "30",
@@ -76989,7 +76989,7 @@ window.VS_DATA = {
     {
       "name": "Revival",
       "key": "revival",
-      "icon": "assets/icons/stats/revival.png?v=deccff1d",
+      "icon": "assets/icons/stats/revival.png?v=ea1d0e32",
       "description": "Determines the amount of Extra Lives the player has.",
       "base_value": 0,
       "base_raw": "0",
@@ -77005,7 +77005,7 @@ window.VS_DATA = {
     {
       "name": "Omni",
       "key": "omni",
-      "icon": "assets/icons/stats/omni.png?v=f9901dc4",
+      "icon": "assets/icons/stats/omni.png?v=6455394d",
       "description": "Increases Might, Projectile Speed, Duration, and Area by 2% per rank (max +10%).",
       "base_value": 0,
       "base_raw": "0",
@@ -77048,7 +77048,7 @@ window.VS_DATA = {
     {
       "name": "Charm",
       "key": "charm",
-      "icon": "assets/icons/stats/charm.png?v=629fa313",
+      "icon": "assets/icons/stats/charm.png?v=837a3211",
       "description": "Increases the quantity of enemy waves by a flat amount.",
       "base_value": 0,
       "base_raw": "0",
@@ -77076,7 +77076,7 @@ window.VS_DATA = {
     {
       "name": "Defang",
       "key": "defang",
-      "icon": "assets/icons/stats/defang.png?v=694c4e32",
+      "icon": "assets/icons/stats/defang.png?v=8f91a00b",
       "description": "Makes a percentage of enemy spawns unable to deal damage.",
       "base_value": 0,
       "base_raw": "0%",
@@ -77104,7 +77104,7 @@ window.VS_DATA = {
     {
       "name": "Reroll",
       "key": "reroll",
-      "icon": "assets/icons/stats/reroll.png?v=fc24d1ea",
+      "icon": "assets/icons/stats/reroll.png?v=683918ed",
       "description": "Determines how many times the player can reroll level-up rewards.",
       "base_value": 0,
       "base_raw": "0",
@@ -77132,7 +77132,7 @@ window.VS_DATA = {
     {
       "name": "Skip",
       "key": "skip",
-      "icon": "assets/icons/stats/skip.png?v=8596f226",
+      "icon": "assets/icons/stats/skip.png?v=21faf165",
       "description": "Determines how many times the player can skip level-up rewards.",
       "base_value": 0,
       "base_raw": "0",
@@ -77160,7 +77160,7 @@ window.VS_DATA = {
     {
       "name": "Banish",
       "key": "banish",
-      "icon": "assets/icons/stats/banish.png?v=1aab844a",
+      "icon": "assets/icons/stats/banish.png?v=d8dec1b0",
       "description": "Determines how many times the player can banish level-up rewards.",
       "base_value": 0,
       "base_raw": "0",
@@ -77188,7 +77188,7 @@ window.VS_DATA = {
     {
       "name": "Preserve",
       "key": "preserve",
-      "icon": "assets/icons/stats/preserve.png?v=7b97d0c5",
+      "icon": "assets/icons/stats/preserve.png?v=8501c87f",
       "description": "Provides a chance to retain uses of Rerolls, Skips, and Banishes.",
       "base_value": 0,
       "base_raw": "0%",
@@ -77216,7 +77216,7 @@ window.VS_DATA = {
     {
       "name": "Seal I",
       "key": "seal_i",
-      "icon": "assets/icons/stats/seal_i.png?v=fcf0d410",
+      "icon": "assets/icons/stats/seal_i.png?v=8780a85f",
       "description": "Allows to Banish weapons from level-up choices or pick-ups from appearing before entering a stage. Used in the Collection menu.",
       "base_value": 0,
       "base_raw": "0",
@@ -77259,7 +77259,7 @@ window.VS_DATA = {
     {
       "name": "Seal II",
       "key": "seal_ii",
-      "icon": "assets/icons/stats/seal_ii.png?v=8f8c6305",
+      "icon": "assets/icons/stats/seal_ii.png?v=f554381a",
       "description": "Allows to Banish two items from level up choices, or a pickup from light sources. Use in COLLECTION menu.",
       "base_value": 0,
       "base_raw": "0",
@@ -77302,7 +77302,7 @@ window.VS_DATA = {
     {
       "name": "Seal III",
       "key": "seal_iii",
-      "icon": "assets/icons/stats/seal_iii.png?v=7644cff6",
+      "icon": "assets/icons/stats/seal_iii.png?v=e88f107a",
       "description": "Allows you to Banish three items from level up choices, or a pickup from light sources. Use in COLLECTION menu.",
       "base_value": 0,
       "base_raw": "0",
@@ -77345,7 +77345,7 @@ window.VS_DATA = {
     {
       "name": "Seal All",
       "key": "seal_all",
-      "icon": "assets/icons/stats/seal_all.png?v=74216f99",
+      "icon": "assets/icons/stats/seal_all.png?v=6503e734",
       "description": "Allows you to Banish four items from level up choices, or a pickup from light sources. Use in COLLECTION menu.",
       "base_value": 0,
       "base_raw": "0",
@@ -77388,7 +77388,7 @@ window.VS_DATA = {
     {
       "name": "Fever",
       "key": "fever",
-      "icon": "assets/icons/stats/fever.png?v=39df8600",
+      "icon": "assets/icons/stats/fever.png?v=7a787eae",
       "description": "Affects the duration of Gold Fever and Gold Finger",
       "base_value": 0,
       "base_raw": "0",
@@ -77412,7 +77412,7 @@ window.VS_DATA = {
     {
       "name": "Invulnerability Time",
       "key": "invulnerability_time",
-      "icon": "assets/icons/stats/invulnerability_time.png?v=4777b929",
+      "icon": "assets/icons/stats/invulnerability_time.png?v=56f735db",
       "description": "Determines how long the player is immune after receiving damage or a source of immunity.",
       "base_value": 240,
       "base_raw": "240",

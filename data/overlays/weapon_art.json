@@ -1,0 +1,101 @@
+{
+ "_comment": "App weapon full art (`sprite`) that is not the weapon's icon sprite: the game sprite the previous app file showed, found by pixel match against every sheet (2026-12-23; familiars = the follower's first walk frame, at 4x like character sprites). Read by tools/icons-from-game.mjs (weapon_sprite).",
+ "art": {
+  "Ukoback": {
+   "texture": "ThosePeople",
+   "sprite": "TP_Follower_Ukoback_i01",
+   "scale": 4,
+   "match": 0.109
+  },
+  "Bitterfly": {
+   "texture": "ThosePeople",
+   "sprite": "TP_Follower_Bitterfly_i01",
+   "scale": 4,
+   "match": 0.091
+  },
+  "Alleged Ghost": {
+   "texture": "ThosePeople",
+   "sprite": "TP_Follower_Ghost_i01",
+   "scale": 4,
+   "match": 0.127
+  },
+  "Imp": {
+   "texture": "ThosePeople",
+   "sprite": "TP_Follower_Imp_i01",
+   "scale": 4,
+   "match": 0.195
+  },
+  "Wood Rod": {
+   "texture": "ThosePeople",
+   "sprite": "TP_WoodRod_i01",
+   "scale": 4,
+   "match": 0.088
+  },
+  "Pumpkin": {
+   "texture": "ThosePeople",
+   "sprite": "TP_Pumpkin_i01",
+   "scale": 4,
+   "match": 0.156
+  },
+  "Faerie": {
+   "texture": "ThosePeople",
+   "sprite": "TP_Faerie_i01",
+   "scale": 4,
+   "match": 0.272
+  },
+  "Sacred Cardinal": {
+   "texture": "ThosePeople",
+   "sprite": "TP_CardinalSacredBeast_i01",
+   "scale": 4,
+   "match": 0.205
+  },
+  "Sacred Dragon": {
+   "texture": "ThosePeople",
+   "sprite": "TP_DragonSacredBeast_i01",
+   "scale": 4,
+   "match": 0.125
+  },
+  "Sacred Tiger": {
+   "texture": "ThosePeople",
+   "sprite": "TP_SacredtigerBeast_i01",
+   "scale": 4,
+   "match": 0.059
+  },
+  "Sacred Turtle": {
+   "texture": "ThosePeople",
+   "sprite": "TP_Turtle_Sacred_Beast_i01",
+   "scale": 4,
+   "match": 0.124
+  },
+  "Gaze of Gaea": {
+   "texture": "tps_lossless_icons",
+   "sprite": "Ggaze",
+   "scale": 8,
+   "match": 0.0
+  },
+  "Embrace of Gaea": {
+   "texture": "tps_lossless_icons",
+   "sprite": "Gshroud",
+   "scale": 8,
+   "match": 0.0
+  },
+  "Echo Night": {
+   "texture": "tps_lossless_icons",
+   "sprite": "-01-icon_echonight",
+   "scale": 8,
+   "match": 0.0
+  },
+  "Hydra Cannon": {
+   "texture": "tps_lossless_icons",
+   "sprite": "-06-EME_MISSILE2",
+   "scale": 8,
+   "match": 0.0
+  },
+  "Hyperion Bazooka": {
+   "texture": "tps_lossless_icons",
+   "sprite": "-06-EME_MISSILE3",
+   "scale": 8,
+   "match": 0.0
+  }
+ }
+}
