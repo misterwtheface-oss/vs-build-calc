@@ -77398,18 +77398,6 @@ window.VS_DATA = {
       "max_level": 0
     },
     {
-      "name": "Thorns",
-      "key": "thorns",
-      "icon": "assets/icons/stats/thorns.png?v=97ce09e2",
-      "description": "Deals Retaliatory damage to enemies that damage the player.",
-      "base_value": 0,
-      "base_raw": "0",
-      "max_value": null,
-      "stacking": "additive",
-      "levels": [],
-      "max_level": 0
-    },
-    {
       "name": "Invulnerability Time",
       "key": "invulnerability_time",
       "icon": "assets/icons/stats/invulnerability_time.png?v=56f735db",
