@@ -17048,6 +17048,27 @@
    "scale": 4,
    "file": "assets/icons/weapons/ruler_sword_body.png"
   },
+  "evolved:Yatta Cavallo": {
+   "kind": "evolved",
+   "name": "Yatta Cavallo",
+   "id": "CAVALLO",
+   "source": "CharacterController morph (L3)",
+   "texture": "anima",
+   "sprite": "yattaCowi01",
+   "frames": [
+    "yattaCowi01",
+    "yattaCowi02",
+    "yattaCowi03",
+    "yattaCowi04"
+   ],
+   "still": "yattaCowi01",
+   "fps": 8,
+   "scale": 4,
+   "frame": null,
+   "frame_from": "level-80 morph 4f",
+   "file": "assets/icons/characters/yatta_cavallo_evolved_sprite.png",
+   "gif": "assets/icons/characters/yatta_cavallo_evolved_sprite.gif"
+  },
   "stage:Mad Forest": {
    "kind": "stage",
    "name": "Mad Forest",

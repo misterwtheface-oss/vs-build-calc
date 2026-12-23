@@ -69,6 +69,14 @@ const NAME_FIT = { down: 8, em: 0.94, dilate: 0.66 };
 // Fitted to 12 in-game stage-select screenshots (old 624px files): font size agrees with NAME_FIT.em, name sits
 // STAGE_NAME_DOWN units lower than the Geometry centre gives.
 const STAGE_SCALE = 4, STAGE_NAME_DOWN = 1.75;
+// Level-80 morphs (index.html EVOLVED_SPRITES; L3, PROCEDURAL_MAP § Character morphs at level 80). Only single-sprite
+// morphs are generated: Yatta Cavallo's Morph swaps the walk to GetAnimationFrames("yattaCowi0", 1, 4, "anima") at
+// 8 fps. Mortaccio (Gash body + separately animated head) and O'Sole (5 positioned Flex layers) are multi-sprite
+// composites and keep their old files until their layer offsets are read.
+const EVOLVED = {
+  'Yatta Cavallo': { texture: 'anima', frames: ['yattaCowi01', 'yattaCowi02', 'yattaCowi03', 'yattaCowi04'], fps: 8,
+    file: 'assets/icons/characters/yatta_cavallo_evolved_sprite.png', gif: 'assets/icons/characters/yatta_cavallo_evolved_sprite.gif' },
+};
 
 const args = process.argv.slice(2);
 if (!args.length) { console.error('usage: node tools/icons-from-game.mjs --manifest [--write] | --render [dir] | --apply [dir]'); process.exit(2); }
@@ -233,6 +241,13 @@ function buildManifest() {
     out[`${d.kind}:${d.entry.name}`] = { kind: d.kind, name: d.entry.name, id: c.id, source: 'CharacterData (sprite_from_character)',
       texture: c.texture, sprite: c.still, frame: null, frame_from: `${d.from} sprite`, scale: CHAR_SCALE,
       file: d.entry.icon.split('?')[0] };
+  }
+  for (const [name, e] of Object.entries(EVOLVED)) {
+    const base = out[`character:${name}`];
+    if (!base) { unresolved.push({ kind: 'evolved', name, why: 'no character tile' }); continue; }
+    out[`evolved:${name}`] = { kind: 'evolved', name, id: base.id, source: 'CharacterController morph (L3)',
+      texture: e.texture, sprite: e.frames[0], frames: e.frames, still: e.frames[0], fps: e.fps, scale: CHAR_SCALE,
+      frame: null, frame_from: `level-80 morph ${e.frames.length}f`, file: e.file, gif: e.gif };
   }
   // Stages: app name = I2 stageLang stageName (else the record's) of a StageData record; picture uiTexture/uiFrame.
   const stageRecs = {};
