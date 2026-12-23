@@ -5701,7 +5701,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/antonio_belpaese_sprite.gif"
+   "gif": "assets/icons/characters/antonio_belpaese_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/antonio_belpaese.png",
+    "name": "Antonio",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Whip",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Imelda Belpaese": {
    "kind": "character",
@@ -5723,7 +5733,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/imelda_belpaese_sprite.gif"
+   "gif": "assets/icons/characters/imelda_belpaese_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/imelda_belpaese.png",
+    "name": "Imelda",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "WandHoly",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:(Unblinded) Imelda Belpaese": {
    "kind": "character",
@@ -5745,7 +5765,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/unblinded_imelda_belpaese_sprite.gif"
+   "gif": "assets/icons/characters/unblinded_imelda_belpaese_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/unblinded_imelda_belpaese.png",
+    "name": "Imelda",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "WandHoly",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Pasqualina Belpaese": {
    "kind": "character",
@@ -5767,7 +5797,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/pasqualina_belpaese_sprite.gif"
+   "gif": "assets/icons/characters/pasqualina_belpaese_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/pasqualina_belpaese.png",
+    "name": "Pasqualina",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Diamond2",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Gennaro Belpaese": {
    "kind": "character",
@@ -5789,7 +5829,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/gennaro_belpaese_sprite.gif"
+   "gif": "assets/icons/characters/gennaro_belpaese_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gennaro_belpaese.png",
+    "name": "Gennaro",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Knife",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Arca Ladonna": {
    "kind": "character",
@@ -5811,7 +5861,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/arca_ladonna_sprite.gif"
+   "gif": "assets/icons/characters/arca_ladonna_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/arca_ladonna.png",
+    "name": "Arca",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "WandFire",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Porta Ladonna": {
    "kind": "character",
@@ -5833,7 +5893,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/porta_ladonna_sprite.gif"
+   "gif": "assets/icons/characters/porta_ladonna_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/porta_ladonna.png",
+    "name": "Porta",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "LighningRing",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Lama Ladonna": {
    "kind": "character",
@@ -5855,7 +5925,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/lama_ladonna_sprite.gif"
+   "gif": "assets/icons/characters/lama_ladonna_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/lama_ladonna.png",
+    "name": "Lama",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Axe",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Poe Ratcho": {
    "kind": "character",
@@ -5877,7 +5957,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/poe_ratcho_sprite.gif"
+   "gif": "assets/icons/characters/poe_ratcho_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/poe_ratcho.png",
+    "name": "Poe",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Garlic",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:(Retired) Poe Ratcho": {
    "kind": "character",
@@ -5899,7 +5989,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/retired_poe_ratcho_sprite.gif"
+   "gif": "assets/icons/characters/retired_poe_ratcho_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/retired_poe_ratcho.png",
+    "name": "Poe",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Garlic",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Suor Clerici": {
    "kind": "character",
@@ -5921,7 +6021,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/suor_clerici_sprite.gif"
+   "gif": "assets/icons/characters/suor_clerici_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/suor_clerici.png",
+    "name": "Clerici",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "HolyWater",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Dommario": {
    "kind": "character",
@@ -5943,7 +6053,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/dommario_sprite.gif"
+   "gif": "assets/icons/characters/dommario_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/dommario.png",
+    "name": "Dommario",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "HolyBook",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Krochi Freetto": {
    "kind": "character",
@@ -5965,7 +6085,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/krochi_freetto_sprite.gif"
+   "gif": "assets/icons/characters/krochi_freetto_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/krochi_freetto.png",
+    "name": "Krochi",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Cross",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Christine Davain": {
    "kind": "character",
@@ -5987,7 +6117,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/christine_davain_sprite.gif"
+   "gif": "assets/icons/characters/christine_davain_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/christine_davain.png",
+    "name": "Christine",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Pentagram",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Pugnala Provola": {
    "kind": "character",
@@ -6009,7 +6149,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/pugnala_provola_sprite.gif"
+   "gif": "assets/icons/characters/pugnala_provola_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/pugnala_provola.png",
+    "name": "Pugnala",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Guns",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Giovanna Grana": {
    "kind": "character",
@@ -6032,7 +6182,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/giovanna_grana_sprite.gif"
+   "gif": "assets/icons/characters/giovanna_grana_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/giovanna_grana.png",
+    "name": "Giovanna",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Cat",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Poppea Pecorina": {
    "kind": "character",
@@ -6054,7 +6214,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/poppea_pecorina_sprite.gif"
+   "gif": "assets/icons/characters/poppea_pecorina_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/poppea_pecorina.png",
+    "name": "Poppea",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Song",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Concetta Caciotta": {
    "kind": "character",
@@ -6076,7 +6246,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/concetta_caciotta_sprite.gif"
+   "gif": "assets/icons/characters/concetta_caciotta_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/concetta_caciotta.png",
+    "name": "Concetta",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "trapano",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Mortaccio": {
    "kind": "character",
@@ -6098,7 +6278,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/mortaccio_sprite.gif"
+   "gif": "assets/icons/characters/mortaccio_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/mortaccio.png",
+    "name": "Mortaccio",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Bone",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Yatta Cavallo": {
    "kind": "character",
@@ -6120,7 +6310,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/yatta_cavallo_sprite.gif"
+   "gif": "assets/icons/characters/yatta_cavallo_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/yatta_cavallo.png",
+    "name": "Cavallo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Cherry",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Bianca Ramba": {
    "kind": "character",
@@ -6142,7 +6342,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/bianca_ramba_sprite.gif"
+   "gif": "assets/icons/characters/bianca_ramba_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/bianca_ramba.png",
+    "name": "Ramba",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "CartWheel",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:O'Sole Meeo": {
    "kind": "character",
@@ -6165,7 +6375,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/osole_meeo_sprite.gif"
+   "gif": "assets/icons/characters/osole_meeo_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/osole_meeo.png",
+    "name": "O'Sole",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "flower",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Sir Ambrojoe": {
    "kind": "character",
@@ -6187,7 +6407,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sir_ambrojoe_sprite.gif"
+   "gif": "assets/icons/characters/sir_ambrojoe_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sir_ambrojoe.png",
+    "name": "Ambrojoe",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "larobba",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Iguana Gallo Valletto": {
    "kind": "character",
@@ -6209,7 +6439,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/iguana_gallo_valletto_sprite.gif"
+   "gif": "assets/icons/characters/iguana_gallo_valletto_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/iguana_gallo_valletto.png",
+    "name": "Gallo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Lancet",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Divano Thelma": {
    "kind": "character",
@@ -6231,7 +6471,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/divano_thelma_sprite.gif"
+   "gif": "assets/icons/characters/divano_thelma_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/divano_thelma.png",
+    "name": "Divano",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Laurel",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Zi'Assunta Belpaese": {
    "kind": "character",
@@ -6253,7 +6503,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/ziassunta_belpaese_sprite.gif"
+   "gif": "assets/icons/characters/ziassunta_belpaese_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ziassunta_belpaese.png",
+    "name": "Zi'Assunta",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Whip3",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Queen Sigma": {
    "kind": "character",
@@ -6275,7 +6535,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/queen_sigma_sprite.gif"
+   "gif": "assets/icons/characters/queen_sigma_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/queen_sigma.png",
+    "name": "Sigma",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "victory1",
+     "frame": "frameB_special",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Bat Robbert": {
    "kind": "character",
@@ -6298,7 +6568,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/bat_robbert_sprite.gif"
+   "gif": "assets/icons/characters/bat_robbert_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/bat_robbert.png",
+    "name": "Robbert",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "batt1",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Zi'Appunta Belpaese": {
    "kind": "character",
@@ -6320,7 +6600,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/ziappunta_belpaese_sprite.gif"
+   "gif": "assets/icons/characters/ziappunta_belpaese_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ziappunta_belpaese.png",
+    "name": "Zi'Appunta",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "EX_AMMO1",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Big Troubler": {
    "kind": "character",
@@ -6342,7 +6632,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/big_troubler_sprite.gif"
+   "gif": "assets/icons/characters/big_troubler_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/big_troubler.png",
+    "name": "Troubler",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "unearthlybolt1",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:She-Moon Eeta": {
    "kind": "character",
@@ -6365,7 +6665,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/she-moon_eeta_sprite.gif"
+   "gif": "assets/icons/characters/she-moon_eeta_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/she-moon_eeta.png",
+    "name": "She-Moon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "SpearIce",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:She-Moon Eeta (Reborn)": {
    "kind": "character",
@@ -6388,7 +6698,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/she-moon_eeta_reborn_sprite.gif"
+   "gif": "assets/icons/characters/she-moon_eeta_reborn_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/she-moon_eeta_reborn.png",
+    "name": "She-Moon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "SpearIce",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Para Kooleo (Penshin Fatcha)": {
    "kind": "character",
@@ -6410,7 +6730,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/para_kooleo_penshin_fatcha_sprite.gif"
+   "gif": "assets/icons/characters/para_kooleo_penshin_fatcha_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/para_kooleo_penshin_fatcha.png",
+    "name": "Kooleo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "penshin_selector",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Para Kooleo (Tonno Subito)": {
    "kind": "character",
@@ -6432,7 +6762,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/para_kooleo_tonno_subito_sprite.gif"
+   "gif": "assets/icons/characters/para_kooleo_tonno_subito_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/para_kooleo_tonno_subito.png",
+    "name": "Kooleo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "penshin7",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Para Kooleo (Tonnado)": {
    "kind": "character",
@@ -6454,7 +6794,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/para_kooleo_tonnado_sprite.gif"
+   "gif": "assets/icons/characters/para_kooleo_tonnado_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/para_kooleo_tonnado.png",
+    "name": "Kooleo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "penshin2",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Para Kooleo (Tonn'omoto)": {
    "kind": "character",
@@ -6476,7 +6826,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/para_kooleo_tonnomoto_sprite.gif"
+   "gif": "assets/icons/characters/para_kooleo_tonnomoto_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/para_kooleo_tonnomoto.png",
+    "name": "Kooleo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "penshin3",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Para Kooleo (Tonn'oddeeo)": {
    "kind": "character",
@@ -6498,7 +6858,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/para_kooleo_tonnoddeeo_sprite.gif"
+   "gif": "assets/icons/characters/para_kooleo_tonnoddeeo_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/para_kooleo_tonnoddeeo.png",
+    "name": "Kooleo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "penshin4",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Para Kooleo (Tonne)": {
    "kind": "character",
@@ -6520,7 +6890,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/para_kooleo_tonne_sprite.gif"
+   "gif": "assets/icons/characters/para_kooleo_tonne_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/para_kooleo_tonne.png",
+    "name": "Kooleo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "penshin1",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Para Kooleo (Unsurpassed)": {
    "kind": "character",
@@ -6542,7 +6922,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/para_kooleo_unsurpassed_sprite.gif"
+   "gif": "assets/icons/characters/para_kooleo_unsurpassed_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/para_kooleo_unsurpassed.png",
+    "name": "Kooleo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "penshin6",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Santa Ladonna": {
    "kind": "character",
@@ -6564,7 +6954,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/santa_ladonna_sprite.gif"
+   "gif": "assets/icons/characters/santa_ladonna_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/santa_ladonna.png",
+    "name": "Santa",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "sjavelin",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Gazebo": {
    "kind": "character",
@@ -6586,7 +6986,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/gazebo_sprite.gif"
+   "gif": "assets/icons/characters/gazebo_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gazebo.png",
+    "name": "Gazebo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "icon_gazeofgaea",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Chula-Reh": {
    "kind": "character",
@@ -6608,7 +7018,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/chula-reh_sprite.gif"
+   "gif": "assets/icons/characters/chula-reh_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/chula-reh.png",
+    "name": "Chula-Reh",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "magistone",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Space Dude": {
    "kind": "character",
@@ -6630,7 +7050,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/space_dude_sprite.gif"
+   "gif": "assets/icons/characters/space_dude_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/space_dude.png",
+    "name": "Space Dude",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "phaser",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Exdash Exiviiq": {
    "kind": "character",
@@ -6654,7 +7084,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/exdash_exiviiq_sprite.gif"
+   "gif": "assets/icons/characters/exdash_exiviiq_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/exdash_exiviiq.png",
+    "name": "Exdash",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Silf2",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Toastie": {
    "kind": "character",
@@ -6678,7 +7118,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/toastie_sprite.gif"
+   "gif": "assets/icons/characters/toastie_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/toastie.png",
+    "name": "Toastie",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Silf1",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Smith IV": {
    "kind": "character",
@@ -6702,7 +7152,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/smith_iv_sprite.gif"
+   "gif": "assets/icons/characters/smith_iv_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/smith_iv.png",
+    "name": "Smith IV",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Silf3",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Random (Aren Gijus)": {
    "kind": "character",
@@ -6750,7 +7210,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 30f",
-   "gif": "assets/icons/characters/random_sprite.gif"
+   "gif": "assets/icons/characters/random_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/random_aren_gijus.png",
+    "name": "Random",
+    "weapon": null
+   }
   },
   "character:Random (Titto)": {
    "kind": "character",
@@ -6798,7 +7263,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 30f",
-   "gif": "assets/icons/characters/random_sprite.gif"
+   "gif": "assets/icons/characters/random_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/random_titto.png",
+    "name": "Random",
+    "weapon": null
+   }
   },
   "character:Random (Chalanda)": {
    "kind": "character",
@@ -6846,7 +7316,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 30f",
-   "gif": "assets/icons/characters/random_sprite.gif"
+   "gif": "assets/icons/characters/random_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/random_chalanda.png",
+    "name": "Random",
+    "weapon": null
+   }
   },
   "character:Random (SHAtsung)": {
    "kind": "character",
@@ -6894,7 +7369,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 30f",
-   "gif": "assets/icons/characters/random_sprite.gif"
+   "gif": "assets/icons/characters/random_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/random_shatsung.png",
+    "name": "Random",
+    "weapon": null
+   }
   },
   "character:Random (Marionello)": {
    "kind": "character",
@@ -6942,7 +7422,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 30f",
-   "gif": "assets/icons/characters/random_sprite.gif"
+   "gif": "assets/icons/characters/random_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/random_marionello.png",
+    "name": "Random",
+    "weapon": null
+   }
   },
   "character:Random (Birky)": {
    "kind": "character",
@@ -6990,7 +7475,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 30f",
-   "gif": "assets/icons/characters/random_sprite.gif"
+   "gif": "assets/icons/characters/random_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/random_birky.png",
+    "name": "Random",
+    "weapon": null
+   }
   },
   "character:Random (Zylaz)": {
    "kind": "character",
@@ -7038,7 +7528,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 30f",
-   "gif": "assets/icons/characters/random_sprite.gif"
+   "gif": "assets/icons/characters/random_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/random_zylaz.png",
+    "name": "Random",
+    "weapon": null
+   }
   },
   "character:Random (Mi Kujino)": {
    "kind": "character",
@@ -7086,7 +7581,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 30f",
-   "gif": "assets/icons/characters/random_sprite.gif"
+   "gif": "assets/icons/characters/random_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/random_mi_kujino.png",
+    "name": "Random",
+    "weapon": null
+   }
   },
   "character:Boon Marrabbio": {
    "kind": "character",
@@ -7108,7 +7608,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/boon_marrabbio_sprite.gif"
+   "gif": "assets/icons/characters/boon_marrabbio_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/boon_marrabbio.png",
+    "name": "Marrabbio",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Knife2",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Avatar Infernas": {
    "kind": "character",
@@ -7130,7 +7640,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/avatar_infernas_sprite.gif"
+   "gif": "assets/icons/characters/avatar_infernas_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/avatar_infernas.png",
+    "name": "Avatar",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "flame1",
+     "frame": "frameB_special",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Minnah Mannarah": {
    "kind": "character",
@@ -7152,7 +7672,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/minnah_mannarah_sprite.gif"
+   "gif": "assets/icons/characters/minnah_mannarah_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/minnah_mannarah.png",
+    "name": "Minnah",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Whip2",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Leda": {
    "kind": "character",
@@ -7174,7 +7704,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/leda_sprite.gif"
+   "gif": "assets/icons/characters/leda_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/leda.png",
+    "name": "Leda",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "WandHoly2",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Cosmo Pavone": {
    "kind": "character",
@@ -7196,7 +7736,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/cosmo_pavone_sprite.gif"
+   "gif": "assets/icons/characters/cosmo_pavone_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/cosmo_pavone.png",
+    "name": "Cosmo",
+    "weapon": null
+   }
   },
   "character:Peppino": {
    "kind": "character",
@@ -7215,7 +7760,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 1f",
-   "gif": "assets/icons/characters/peppino_sprite.gif"
+   "gif": "assets/icons/characters/peppino_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/peppino.png",
+    "name": "Peppino",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "OrbOrange",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Big Trouser": {
    "kind": "character",
@@ -7237,7 +7792,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/big_trouser_sprite.gif"
+   "gif": "assets/icons/characters/big_trouser_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/big_trouser.png",
+    "name": "Trouser",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "candybox",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:missingN▯": {
    "kind": "character",
@@ -7259,7 +7824,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/missingno_sprite.gif"
+   "gif": "assets/icons/characters/missingno_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/missingno.png",
+    "name": "MissingN▯",
+    "weapon": null
+   }
   },
   "character:Gains Boros": {
    "kind": "character",
@@ -7282,7 +7852,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/gains_boros_sprite.gif"
+   "gif": "assets/icons/characters/gains_boros_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gains_boros.png",
+    "name": "Gains",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "HeavenSword",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Gyorunton": {
    "kind": "character",
@@ -7304,7 +7884,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/gyorunton_sprite.gif"
+   "gif": "assets/icons/characters/gyorunton_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gyorunton.png",
+    "name": "Gyorunton",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "bracelet1",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Mask of the Red Death": {
    "kind": "character",
@@ -7327,7 +7917,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/mask_of_the_red_death_sprite.gif"
+   "gif": "assets/icons/characters/mask_of_the_red_death_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/mask_of_the_red_death.png",
+    "name": "Red Death",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Scythe",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Bats Bats Bats": {
    "kind": "character",
@@ -7349,7 +7949,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/bats_bats_bats_sprite.gif"
+   "gif": "assets/icons/characters/bats_bats_bats_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/bats_bats_bats.png",
+    "name": "Bats",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "batt2",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Rose De Infernas": {
    "kind": "character",
@@ -7371,7 +7981,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/rose_de_infernas_sprite.gif"
+   "gif": "assets/icons/characters/rose_de_infernas_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/rose_de_infernas.png",
+    "name": "Rose",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Whip4",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Torino": {
    "kind": "character",
@@ -7393,7 +8013,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/torino_sprite.gif"
+   "gif": "assets/icons/characters/torino_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/torino.png",
+    "name": "Torino",
+    "weapon": null
+   }
   },
   "character:Scorej-Oni": {
    "kind": "character",
@@ -7415,7 +8040,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/scorej-oni_sprite.gif"
+   "gif": "assets/icons/characters/scorej-oni_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/scorej-oni.png",
+    "name": "Scorej-Oni",
+    "weapon": null
+   }
   },
   "character:Gyoruntin": {
    "kind": "character",
@@ -7438,7 +8068,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/gyoruntin_sprite.gif"
+   "gif": "assets/icons/characters/gyoruntin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gyoruntin.png",
+    "name": "Gyoruntin",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Carnage",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Secretino Dagsson": {
    "kind": "character",
@@ -7460,7 +8100,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/secretino_dagsson_sprite.gif"
+   "gif": "assets/icons/characters/secretino_dagsson_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/secretino_dagsson.png",
+    "name": "Secretino",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "kyrastone",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Space Dette": {
    "kind": "character",
@@ -7482,7 +8132,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/space_dette_sprite.gif"
+   "gif": "assets/icons/characters/space_dette_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/space_dette.png",
+    "name": "Space Dette",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "phaser2",
+     "frame": "frameB_bold",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Miang Moonspell": {
    "kind": "character",
@@ -7504,7 +8164,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/miang_moonspell_sprite.gif"
+   "gif": "assets/icons/characters/miang_moonspell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/miang_moonspell.png",
+    "name": "Miang",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-silverWind",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Menya Moonspell": {
    "kind": "character",
@@ -7526,7 +8196,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/menya_moonspell_sprite.gif"
+   "gif": "assets/icons/characters/menya_moonspell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/menya_moonspell.png",
+    "name": "Menya",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-fourSeasons",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Syuuto Moonspell": {
    "kind": "character",
@@ -7548,7 +8228,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/syuuto_moonspell_sprite.gif"
+   "gif": "assets/icons/characters/syuuto_moonspell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/syuuto_moonspell.png",
+    "name": "Syuuto",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-summonNight",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Babi-Onna": {
    "kind": "character",
@@ -7587,7 +8277,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 21f",
-   "gif": "assets/icons/characters/babi-onna_sprite.gif"
+   "gif": "assets/icons/characters/babi-onna_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/babi-onna.png",
+    "name": "Babi-Onna",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-mirageRobe",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Miang Moonspell": {
    "kind": "character",
@@ -7609,7 +8309,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/megalo_miang_moonspell_sprite.gif"
+   "gif": "assets/icons/characters/megalo_miang_moonspell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_miang_moonspell.png",
+    "name": "Miang",
+    "weapon": null
+   }
   },
   "character:Megalo Menya Moonspell": {
    "kind": "character",
@@ -7631,7 +8336,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/megalo_menya_moonspell_sprite.gif"
+   "gif": "assets/icons/characters/megalo_menya_moonspell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_menya_moonspell.png",
+    "name": "Menya",
+    "weapon": null
+   }
   },
   "character:Megalo Syuuto Moonspell": {
    "kind": "character",
@@ -7654,7 +8364,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/megalo_syuuto_moonspell_sprite.gif"
+   "gif": "assets/icons/characters/megalo_syuuto_moonspell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_syuuto_moonspell.png",
+    "name": "Syuuto",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-nightSword",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:McCoy-Oni": {
    "kind": "character",
@@ -7676,7 +8396,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/mccoy-oni_sprite.gif"
+   "gif": "assets/icons/characters/mccoy-oni_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/mccoy-oni.png",
+    "name": "McCoy-Oni",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-bocce",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Gav'Et-Oni": {
    "kind": "character",
@@ -7698,7 +8428,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/gavet-oni_sprite.gif"
+   "gif": "assets/icons/characters/gavet-oni_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gavet-oni.png",
+    "name": "Gav'Et-Oni",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-bubble",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Spiritoso": {
    "kind": "character",
@@ -7720,7 +8460,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/spiritoso_sprite.gif"
+   "gif": "assets/icons/characters/spiritoso_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/spiritoso.png",
+    "name": "Spiritoso",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-lunar1",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Spiritosa": {
    "kind": "character",
@@ -7742,7 +8492,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/spiritosa_sprite.gif"
+   "gif": "assets/icons/characters/spiritosa_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/spiritosa.png",
+    "name": "Spiritosa",
+    "weapon": null
+   }
   },
   "character:Gekkojin (LunarMight)": {
    "kind": "character",
@@ -7764,7 +8519,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/gekkojin_sprite.gif"
+   "gif": "assets/icons/characters/gekkojin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gekkojin_lunarmight.png",
+    "name": "Gekkojin",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-lunar1",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Gekkojin (LunarSight)": {
    "kind": "character",
@@ -7786,7 +8551,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/gekkojin_sprite.gif"
+   "gif": "assets/icons/characters/gekkojin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gekkojin_lunarsight.png",
+    "name": "Gekkojin",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-lunar2",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Gekkojin (LunarBight)": {
    "kind": "character",
@@ -7808,7 +8583,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/gekkojin_sprite.gif"
+   "gif": "assets/icons/characters/gekkojin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/gekkojin_lunarbight.png",
+    "name": "Gekkojin",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-lunar3",
+     "frame": "frameB_blue",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Malice Bloodmoon": {
    "kind": "character",
@@ -7830,7 +8615,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/malice_bloodmoon_sprite.gif"
+   "gif": "assets/icons/characters/malice_bloodmoon_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/malice_bloodmoon.png",
+    "name": "Malice",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1800",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Calogero Bloodmoon": {
    "kind": "character",
@@ -7852,7 +8647,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/calogero_bloodmoon_sprite.gif"
+   "gif": "assets/icons/characters/calogero_bloodmoon_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/calogero_bloodmoon.png",
+    "name": "Calogero",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1804",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Ashtart": {
    "kind": "character",
@@ -7874,7 +8679,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/ashtart_sprite.gif"
+   "gif": "assets/icons/characters/ashtart_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ashtart.png",
+    "name": "Ashtart",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1802",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sargon (FireFall)": {
    "kind": "character",
@@ -7896,7 +8711,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sargon_sprite.gif"
+   "gif": "assets/icons/characters/sargon_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sargon_firefall.png",
+    "name": "Sargon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1810",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sargon (FireBall)": {
    "kind": "character",
@@ -7918,7 +8743,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sargon_sprite.gif"
+   "gif": "assets/icons/characters/sargon_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sargon_fireball.png",
+    "name": "Sargon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1811",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sargon (FireWall)": {
    "kind": "character",
@@ -7940,7 +8775,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sargon_sprite.gif"
+   "gif": "assets/icons/characters/sargon_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sargon_firewall.png",
+    "name": "Sargon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1812",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Nameless Fool": {
    "kind": "character",
@@ -7963,7 +8808,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/nameless_fool_sprite.gif"
+   "gif": "assets/icons/characters/nameless_fool_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/nameless_fool.png",
+    "name": "Fool",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-descentMisery",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Congregation": {
    "kind": "character",
@@ -7985,7 +8840,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/congregation_sprite.gif"
+   "gif": "assets/icons/characters/congregation_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/congregation.png",
+    "name": "Congregation",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1806",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Nameless Saint": {
    "kind": "character",
@@ -8008,7 +8873,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/nameless_saint_sprite.gif"
+   "gif": "assets/icons/characters/nameless_saint_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/nameless_saint.png",
+    "name": "Saint",
+    "weapon": null
+   }
   },
   "character:Baal'thasar": {
    "kind": "character",
@@ -8030,7 +8900,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/baalthasar_sprite.gif"
+   "gif": "assets/icons/characters/baalthasar_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/baalthasar.png",
+    "name": "Baal'Thasar",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1808",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jamon Jato": {
    "kind": "character",
@@ -8053,7 +8933,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/jamon_jato_sprite.gif"
+   "gif": "assets/icons/characters/jamon_jato_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jamon_jato.png",
+    "name": "Jaman Jato",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-01-prayerScroll",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:In' Kujata": {
    "kind": "character",
@@ -8076,7 +8966,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/in_kujata_sprite.gif"
+   "gif": "assets/icons/characters/in_kujata_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/in_kujata.png",
+    "name": "Kujata",
+    "weapon": null
+   }
   },
   "character:Megalo Sargon": {
    "kind": "character",
@@ -8098,7 +8993,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sargon_sprite.gif"
+   "gif": "assets/icons/characters/sargon_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_sargon.png",
+    "name": "Sargon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1813",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Baal'thamut": {
    "kind": "character",
@@ -8120,7 +9025,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/baalthamut_sprite.gif"
+   "gif": "assets/icons/characters/baalthamut_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/baalthamut.png",
+    "name": "Baal'Thamut",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-08-BMN_1809",
+     "frame": "frameB_red",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Eleanor Uziron (SpellString)": {
    "kind": "character",
@@ -8142,7 +9057,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/eleanor_uziron_sprite.gif"
+   "gif": "assets/icons/characters/eleanor_uziron_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/eleanor_uziron_spellstring.png",
+    "name": "Eleanor",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2SpellString",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Eleanor Uziron (SpellStream)": {
    "kind": "character",
@@ -8164,7 +9089,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/eleanor_uziron_sprite.gif"
+   "gif": "assets/icons/characters/eleanor_uziron_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/eleanor_uziron_spellstream.png",
+    "name": "Eleanor",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2SpellStream",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Eleanor Uziron (SpellStrike)": {
    "kind": "character",
@@ -8186,7 +9121,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/eleanor_uziron_sprite.gif"
+   "gif": "assets/icons/characters/eleanor_uziron_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/eleanor_uziron_spellstrike.png",
+    "name": "Eleanor",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2SpellStrike",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Maruto Cuts": {
    "kind": "character",
@@ -8208,7 +9153,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/maruto_cuts_sprite.gif"
+   "gif": "assets/icons/characters/maruto_cuts_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/maruto_cuts.png",
+    "name": "Maruto",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2Sword",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Keitha Muort": {
    "kind": "character",
@@ -8230,7 +9185,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/keitha_muort_sprite.gif"
+   "gif": "assets/icons/characters/keitha_muort_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/keitha_muort.png",
+    "name": "Keitha",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2FlashArrow",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Luminaire Foscari": {
    "kind": "character",
@@ -8253,7 +9218,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/luminaire_foscari_sprite.gif"
+   "gif": "assets/icons/characters/luminaire_foscari_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/luminaire_foscari.png",
+    "name": "Luminaire",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2PrismaticMissile",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Genevieve Gruyère": {
    "kind": "character",
@@ -8276,7 +9251,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/genevieve_gruyere_sprite.gif"
+   "gif": "assets/icons/characters/genevieve_gruyere_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/genevieve_gruyere.png",
+    "name": "Genevieve",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2ShadowServant",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Je-Ne-Viv": {
    "kind": "character",
@@ -8299,7 +9284,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/je-ne-viv_sprite.gif"
+   "gif": "assets/icons/characters/je-ne-viv_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/je-ne-viv.png",
+    "name": "Je-Ne-Viv",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2ShadowServant",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sammy": {
    "kind": "character",
@@ -8323,7 +9318,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/sammy_sprite.gif"
+   "gif": "assets/icons/characters/sammy_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sammy.png",
+    "name": "Sammy",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "cateye",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Rottin'Ghoul": {
    "kind": "character",
@@ -8345,7 +9350,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/rottinghoul_sprite.gif"
+   "gif": "assets/icons/characters/rottinghoul_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/rottinghoul.png",
+    "name": "Rottin'Ghoul",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-02-2Party",
+     "frame": "frameB_green",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Crewmate Dino": {
    "kind": "character",
@@ -8367,7 +9382,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/crewmate_dino_sprite.gif"
+   "gif": "assets/icons/characters/crewmate_dino_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/crewmate_dino.png",
+    "name": "Crewmate",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-03-Report1",
+     "frame": "frameB_purple",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Engineer Gino": {
    "kind": "character",
@@ -8389,7 +9414,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/engineer_gino_sprite.gif"
+   "gif": "assets/icons/characters/engineer_gino_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/engineer_gino.png",
+    "name": "Engineer",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-03-SwipeCard1",
+     "frame": "frameB_purple",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Ghost Lino": {
    "kind": "character",
@@ -8411,7 +9446,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/ghost_lino_sprite.gif"
+   "gif": "assets/icons/characters/ghost_lino_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ghost_lino.png",
+    "name": "Ghost",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-03-Medical1",
+     "frame": "frameB_purple",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Shapeshifter Nino": {
    "kind": "character",
@@ -8433,7 +9478,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/shapeshifter_nino_sprite.gif"
+   "gif": "assets/icons/characters/shapeshifter_nino_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/shapeshifter_nino.png",
+    "name": "Shapeshifter",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-03-Vent1",
+     "frame": "frameB_purple",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Guardian Pina": {
    "kind": "character",
@@ -8455,7 +9510,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/guardian_pina_sprite.gif"
+   "gif": "assets/icons/characters/guardian_pina_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/guardian_pina.png",
+    "name": "Guardian",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-03-Garbage1",
+     "frame": "frameB_purple",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Impostor Rina": {
    "kind": "character",
@@ -8477,7 +9542,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/impostor_rina_sprite.gif"
+   "gif": "assets/icons/characters/impostor_rina_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/impostor_rina.png",
+    "name": "Impostor",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-03-Tongue1",
+     "frame": "frameB_purple",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Scientist Mina": {
    "kind": "character",
@@ -8499,7 +9574,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/scientist_mina_sprite.gif"
+   "gif": "assets/icons/characters/scientist_mina_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/scientist_mina.png",
+    "name": "Scientist",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-03-Samples1",
+     "frame": "frameB_purple",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Horse": {
    "kind": "character",
@@ -8521,7 +9606,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/horse_sprite.gif"
+   "gif": "assets/icons/characters/horse_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/horse.png",
+    "name": "Horse",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-03-HatCollection",
+     "frame": "frameB_purple",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Impostor Rina": {
    "kind": "character",
@@ -8543,7 +9638,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/megalo_impostor_rina_sprite.gif"
+   "gif": "assets/icons/characters/megalo_impostor_rina_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_impostor_rina.png",
+    "name": "Impostor",
+    "weapon": null
+   }
   },
   "character:Bill Rizer": {
    "kind": "character",
@@ -8565,7 +9665,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/bill_rizer_sprite.gif"
+   "gif": "assets/icons/characters/bill_rizer_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/bill_rizer.png",
+    "name": "Bill",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_A1_long",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Lance Bean": {
    "kind": "character",
@@ -8587,7 +9697,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/lance_bean_sprite.gif"
+   "gif": "assets/icons/characters/lance_bean_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/lance_bean.png",
+    "name": "Lance",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_A1_short",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Ariana": {
    "kind": "character",
@@ -8609,7 +9729,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/ariana_sprite.gif"
+   "gif": "assets/icons/characters/ariana_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ariana.png",
+    "name": "Ariana",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_spread1",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Lucia Zero": {
    "kind": "character",
@@ -8631,7 +9761,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/lucia_zero_sprite.gif"
+   "gif": "assets/icons/characters/lucia_zero_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/lucia_zero.png",
+    "name": "Lucia",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_laser1",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Brad Fang": {
    "kind": "character",
@@ -8653,7 +9793,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/brad_fang_sprite.gif"
+   "gif": "assets/icons/characters/brad_fang_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/brad_fang.png",
+    "name": "Brad",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_fire1",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Browny": {
    "kind": "character",
@@ -8675,7 +9825,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/browny_sprite.gif"
+   "gif": "assets/icons/characters/browny_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/browny.png",
+    "name": "Browny",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_C1_sonic",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sheena Etranzi": {
    "kind": "character",
@@ -8697,7 +9857,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sheena_etranzi_sprite.gif"
+   "gif": "assets/icons/characters/sheena_etranzi_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sheena_etranzi.png",
+    "name": "Sheena",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_cross1",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Probotector": {
    "kind": "character",
@@ -8719,7 +9889,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/probotector_sprite.gif"
+   "gif": "assets/icons/characters/probotector_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/probotector.png",
+    "name": "Probotector",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_prism1",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Stanley": {
    "kind": "character",
@@ -8741,7 +9921,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/stanley_sprite.gif"
+   "gif": "assets/icons/characters/stanley_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/stanley.png",
+    "name": "Stanley",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_B1_homingRed",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Newt Plissken": {
    "kind": "character",
@@ -8763,7 +9953,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/newt_plissken_sprite.gif"
+   "gif": "assets/icons/characters/newt_plissken_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/newt_plissken.png",
+    "name": "Newt",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_B1_diver",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Colonel Bahamut": {
    "kind": "character",
@@ -8785,7 +9985,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/colonel_bahamut_sprite.gif"
+   "gif": "assets/icons/characters/colonel_bahamut_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/colonel_bahamut.png",
+    "name": "Bahamut",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-04-fb_claw1",
+     "frame": "frameB_gray",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Simondo Belmont": {
    "kind": "character",
@@ -8807,7 +10017,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/simondo_belmont_sprite.gif"
+   "gif": "assets/icons/characters/simondo_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/simondo_belmont.png",
+    "name": "Simondo",
+    "weapon": null
+   }
   },
   "character:Leon Belmont (Alchemy Whip)": {
    "kind": "character",
@@ -8829,7 +10044,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/leon_belmont_sprite.gif"
+   "gif": "assets/icons/characters/leon_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/leon_belmont_alchemy_whip.png",
+    "name": "Leon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ALCHEMYWHIP1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Leon Belmont (Morning Star)": {
    "kind": "character",
@@ -8851,7 +10076,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/leon_belmont_sprite.gif"
+   "gif": "assets/icons/characters/leon_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/leon_belmont_morning_star.png",
+    "name": "Leon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sonia Belmont (Sonic Whip)": {
    "kind": "character",
@@ -8873,7 +10108,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sonia_belmont_sprite.gif"
+   "gif": "assets/icons/characters/sonia_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sonia_belmont_sonic_whip.png",
+    "name": "Sonia",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ORIGINS1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sonia Belmont (Morning Star)": {
    "kind": "character",
@@ -8895,7 +10140,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sonia_belmont_sprite.gif"
+   "gif": "assets/icons/characters/sonia_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sonia_belmont_morning_star.png",
+    "name": "Sonia",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Trevor Belmont (Dragon Water Whip)": {
    "kind": "character",
@@ -8917,7 +10172,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/trevor_belmont_sprite.gif"
+   "gif": "assets/icons/characters/trevor_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/trevor_belmont_dragon_water_whip.png",
+    "name": "Trevor",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DRAGONWATER1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Trevor Belmont (Morning Star)": {
    "kind": "character",
@@ -8939,7 +10204,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/trevor_belmont_sprite.gif"
+   "gif": "assets/icons/characters/trevor_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/trevor_belmont_morning_star.png",
+    "name": "Trevor",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Christopher Belmont (Jet Black Whip)": {
    "kind": "character",
@@ -8961,7 +10236,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/christopher_belmont_sprite.gif"
+   "gif": "assets/icons/characters/christopher_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/christopher_belmont_jet_black_whip.png",
+    "name": "Christopher",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_LEMURIA1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Christopher Belmont (Morning Star)": {
    "kind": "character",
@@ -8983,7 +10268,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/christopher_belmont_sprite.gif"
+   "gif": "assets/icons/characters/christopher_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/christopher_belmont_morning_star.png",
+    "name": "Christopher",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Simon Belmont (Wind Whip)": {
    "kind": "character",
@@ -9005,7 +10300,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/simon_belmont_sprite.gif"
+   "gif": "assets/icons/characters/simon_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/simon_belmont_wind_whip.png",
+    "name": "Simon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_WINDWHIP1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Simon Belmont (Morning Star)": {
    "kind": "character",
@@ -9027,7 +10332,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/simon_belmont_sprite.gif"
+   "gif": "assets/icons/characters/simon_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/simon_belmont_morning_star.png",
+    "name": "Simon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Juste Belmont (Vibhuti Whip)": {
    "kind": "character",
@@ -9049,7 +10364,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/juste_belmont_sprite.gif"
+   "gif": "assets/icons/characters/juste_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/juste_belmont_vibhuti_whip.png",
+    "name": "Juste",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_HOLYWHIP1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Juste Belmont (Morning Star)": {
    "kind": "character",
@@ -9071,7 +10396,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/juste_belmont_sprite.gif"
+   "gif": "assets/icons/characters/juste_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/juste_belmont_morning_star.png",
+    "name": "Juste",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Richter Belmont (Platinum Whip)": {
    "kind": "character",
@@ -9097,7 +10432,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/richter_belmont_sprite.gif"
+   "gif": "assets/icons/characters/richter_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/richter_belmont_platinum_whip.png",
+    "name": "Richter",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_PLATINUMWHIP1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Richter Belmont (Morning Star)": {
    "kind": "character",
@@ -9123,7 +10468,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/richter_belmont_sprite.gif"
+   "gif": "assets/icons/characters/richter_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/richter_belmont_morning_star.png",
+    "name": "Richter",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Julius Belmont (Vanitas Whip)": {
    "kind": "character",
@@ -9145,7 +10500,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/julius_belmont_sprite.gif"
+   "gif": "assets/icons/characters/julius_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/julius_belmont_vanitas_whip.png",
+    "name": "Julius",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MARTIALWHIP1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Julius Belmont (Morning Star)": {
    "kind": "character",
@@ -9167,7 +10532,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/julius_belmont_sprite.gif"
+   "gif": "assets/icons/characters/julius_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/julius_belmont_morning_star.png",
+    "name": "Julius",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Grant Danasty (Curved Knife)": {
    "kind": "character",
@@ -9189,7 +10564,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/grant_danasty_sprite.gif"
+   "gif": "assets/icons/characters/grant_danasty_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/grant_danasty_curved_knife.png",
+    "name": "Grant",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_BWAKA1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Grant Danasty (Coat of Arms)": {
    "kind": "character",
@@ -9211,7 +10596,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/grant_danasty_sprite.gif"
+   "gif": "assets/icons/characters/grant_danasty_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/grant_danasty_coat_of_arms.png",
+    "name": "Grant",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:John Morris (Iron Ball)": {
    "kind": "character",
@@ -9233,7 +10628,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/john_morris_sprite.gif"
+   "gif": "assets/icons/characters/john_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/john_morris_iron_ball.png",
+    "name": "John",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_IRONBALL1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:John Morris (Coat of Arms)": {
    "kind": "character",
@@ -9255,7 +10660,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/john_morris_sprite.gif"
+   "gif": "assets/icons/characters/john_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/john_morris_coat_of_arms.png",
+    "name": "John",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:John Morris (Morning Star)": {
    "kind": "character",
@@ -9277,7 +10692,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/john_morris_sprite.gif"
+   "gif": "assets/icons/characters/john_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/john_morris_morning_star.png",
+    "name": "John",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jonathan Morris (Javelin)": {
    "kind": "character",
@@ -9303,7 +10728,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/jonathan_morris_sprite.gif"
+   "gif": "assets/icons/characters/jonathan_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jonathan_morris_javelin.png",
+    "name": "Jonathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_JAVELIN1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jonathan Morris (Morning Star)": {
    "kind": "character",
@@ -9329,7 +10764,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/jonathan_morris_sprite.gif"
+   "gif": "assets/icons/characters/jonathan_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jonathan_morris_morning_star.png",
+    "name": "Jonathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jonathan Morris (Coat of Arms)": {
    "kind": "character",
@@ -9355,7 +10800,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/jonathan_morris_sprite.gif"
+   "gif": "assets/icons/characters/jonathan_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jonathan_morris_coat_of_arms.png",
+    "name": "Jonathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jonathan Morris (Spectral Sword)": {
    "kind": "character",
@@ -9381,7 +10836,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/jonathan_morris_sprite.gif"
+   "gif": "assets/icons/characters/jonathan_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jonathan_morris_spectral_sword.png",
+    "name": "Jonathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPECTRALSWORD",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Soma Cruz (Hand Grenade)": {
    "kind": "character",
@@ -9400,7 +10865,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 1f",
-   "gif": "assets/icons/characters/soma_cruz_sprite.gif"
+   "gif": "assets/icons/characters/soma_cruz_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/soma_cruz_hand_grenade.png",
+    "name": "Soma",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_RPG1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Soma Cruz (Candybox)": {
    "kind": "character",
@@ -9426,7 +10901,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/soma_cruz_sprite.gif"
+   "gif": "assets/icons/characters/soma_cruz_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/soma_cruz_candybox.png",
+    "name": "Soma",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "candybox",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Soma Cruz (Dark Lord)": {
    "kind": "character",
@@ -9450,7 +10935,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/soma_cruz_dark_lord_sprite.gif"
+   "gif": "assets/icons/characters/soma_cruz_dark_lord_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/soma_cruz_dark_lord.png",
+    "name": "Soma",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "candybox",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Charlotte Aulin (Raging Fire)": {
    "kind": "character",
@@ -9469,7 +10964,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 1f",
-   "gif": "assets/icons/characters/charlotte_aulin_sprite.gif"
+   "gif": "assets/icons/characters/charlotte_aulin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/charlotte_aulin_raging_fire.png",
+    "name": "Charlotte",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_FIRE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Charlotte Aulin (Belnades' Spellbook)": {
    "kind": "character",
@@ -9495,7 +11000,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/charlotte_aulin_sprite.gif"
+   "gif": "assets/icons/characters/charlotte_aulin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/charlotte_aulin_belnades_spellbook.png",
+    "name": "Charlotte",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sypha Belnades (Ice Fang)": {
    "kind": "character",
@@ -9517,7 +11032,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sypha_belnades_sprite.gif"
+   "gif": "assets/icons/characters/sypha_belnades_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sypha_belnades_ice_fang.png",
+    "name": "Sypha",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ICE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sypha Belnades (Belnades' Spellbook)": {
    "kind": "character",
@@ -9539,7 +11064,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sypha_belnades_sprite.gif"
+   "gif": "assets/icons/characters/sypha_belnades_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sypha_belnades_belnades_spellbook.png",
+    "name": "Sypha",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Yoko Belnades (Fulgur)": {
    "kind": "character",
@@ -9561,7 +11096,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/yoko_belnades_sprite.gif"
+   "gif": "assets/icons/characters/yoko_belnades_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/yoko_belnades_fulgur.png",
+    "name": "Yoko",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ELEC1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Yoko Belnades (Belnades' Spellbook)": {
    "kind": "character",
@@ -9583,7 +11128,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/yoko_belnades_sprite.gif"
+   "gif": "assets/icons/characters/yoko_belnades_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/yoko_belnades_belnades_spellbook.png",
+    "name": "Yoko",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Alucard (Alucart Sworb)": {
    "kind": "character",
@@ -9609,7 +11164,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/alucard_sprite.gif"
+   "gif": "assets/icons/characters/alucard_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/alucard_alucart_sworb.png",
+    "name": "Alucard",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ALUCARDSWORD1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Alucard (Candybox)": {
    "kind": "character",
@@ -9635,7 +11200,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/alucard_sprite.gif"
+   "gif": "assets/icons/characters/alucard_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/alucard_candybox.png",
+    "name": "Alucard",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "candybox",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Eric Lecarde (Alucard Spear)": {
    "kind": "character",
@@ -9657,7 +11232,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/eric_lecarde_sprite.gif"
+   "gif": "assets/icons/characters/eric_lecarde_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/eric_lecarde_alucard_spear.png",
+    "name": "Eric",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ALUCARDSPEAR1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Eric Lecarde (Spectral Sword)": {
    "kind": "character",
@@ -9679,7 +11264,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/eric_lecarde_sprite.gif"
+   "gif": "assets/icons/characters/eric_lecarde_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/eric_lecarde_spectral_sword.png",
+    "name": "Eric",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPECTRALSWORD",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Eric Lecarde (Coat of Arms)": {
    "kind": "character",
@@ -9701,7 +11296,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/eric_lecarde_sprite.gif"
+   "gif": "assets/icons/characters/eric_lecarde_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/eric_lecarde_coat_of_arms.png",
+    "name": "Eric",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Hector (Mace)": {
    "kind": "character",
@@ -9723,7 +11328,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/hector_sprite.gif"
+   "gif": "assets/icons/characters/hector_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/hector_mace.png",
+    "name": "Hector",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MACE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Hector (Spectral Sword)": {
    "kind": "character",
@@ -9745,7 +11360,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/hector_sprite.gif"
+   "gif": "assets/icons/characters/hector_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/hector_spectral_sword.png",
+    "name": "Hector",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPECTRALSWORD",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Hector (Coat of Arms)": {
    "kind": "character",
@@ -9767,7 +11392,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/hector_sprite.gif"
+   "gif": "assets/icons/characters/hector_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/hector_coat_of_arms.png",
+    "name": "Hector",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Maria Renard (Guardian's Targe)": {
    "kind": "character",
@@ -9789,7 +11424,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/maria_renard_sprite.gif"
+   "gif": "assets/icons/characters/maria_renard_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/maria_renard_guardians_targe.png",
+    "name": "Maria",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SACREDBEASTS1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Maria Renard (Spectral Sword)": {
    "kind": "character",
@@ -9811,7 +11456,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/maria_renard_sprite.gif"
+   "gif": "assets/icons/characters/maria_renard_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/maria_renard_spectral_sword.png",
+    "name": "Maria",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPECTRALSWORD",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Maria Renard (Belnades' Spellbook)": {
    "kind": "character",
@@ -9833,7 +11488,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/maria_renard_sprite.gif"
+   "gif": "assets/icons/characters/maria_renard_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/maria_renard_belnades_spellbook.png",
+    "name": "Maria",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Shanoa (Confodere)": {
    "kind": "character",
@@ -9859,7 +11524,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/shanoa_sprite.gif"
+   "gif": "assets/icons/characters/shanoa_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/shanoa_confodere.png",
+    "name": "Shanoa",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_CONFODERE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Shanoa (Candybox)": {
    "kind": "character",
@@ -9885,7 +11560,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/shanoa_sprite.gif"
+   "gif": "assets/icons/characters/shanoa_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/shanoa_candybox.png",
+    "name": "Shanoa",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "candybox",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Quincy Morris (Shuriken)": {
    "kind": "character",
@@ -9907,7 +11592,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/quincy_morris_sprite.gif"
+   "gif": "assets/icons/characters/quincy_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/quincy_morris_shuriken.png",
+    "name": "Quincy",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SHURIKEN1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Quincy Morris (Coat of Arms)": {
    "kind": "character",
@@ -9929,7 +11624,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/quincy_morris_sprite.gif"
+   "gif": "assets/icons/characters/quincy_morris_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/quincy_morris_coat_of_arms.png",
+    "name": "Quincy",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Maxim Kischine (Discus)": {
    "kind": "character",
@@ -9951,7 +11656,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/maxim_kischine_sprite.gif"
+   "gif": "assets/icons/characters/maxim_kischine_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/maxim_kischine_discus.png",
+    "name": "Maxim",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DISCUS1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Maxim Kischine (Coat of Arms)": {
    "kind": "character",
@@ -9973,7 +11688,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/maxim_kischine_sprite.gif"
+   "gif": "assets/icons/characters/maxim_kischine_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/maxim_kischine_coat_of_arms.png",
+    "name": "Maxim",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Henry (Silver Revolver)": {
    "kind": "character",
@@ -9995,7 +11720,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/henry_sprite.gif"
+   "gif": "assets/icons/characters/henry_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/henry_silver_revolver.png",
+    "name": "Henry",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_GUN1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Henry (Coat of Arms)": {
    "kind": "character",
@@ -10017,7 +11752,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/henry_sprite.gif"
+   "gif": "assets/icons/characters/henry_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/henry_coat_of_arms.png",
+    "name": "Henry",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Vlad Tepes Dracula (Wine Glass)": {
    "kind": "character",
@@ -10041,7 +11786,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/vlad_tepes_dracula_sprite.gif"
+   "gif": "assets/icons/characters/vlad_tepes_dracula_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/vlad_tepes_dracula_wine_glass.png",
+    "name": "Dracula",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_WINEGLASS1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Vlad Tepes Dracula (Ebony Diabologue)": {
    "kind": "character",
@@ -10065,7 +11820,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/vlad_tepes_dracula_sprite.gif"
+   "gif": "assets/icons/characters/vlad_tepes_dracula_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/vlad_tepes_dracula_ebony_diabologue.png",
+    "name": "Dracula",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Julia Laforeze (Gale Force)": {
    "kind": "character",
@@ -10087,7 +11852,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/julia_laforeze_sprite.gif"
+   "gif": "assets/icons/characters/julia_laforeze_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/julia_laforeze_gale_force.png",
+    "name": "Julia",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_WIND1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Julia Laforeze (Belnades' Spellbook)": {
    "kind": "character",
@@ -10109,7 +11884,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/julia_laforeze_sprite.gif"
+   "gif": "assets/icons/characters/julia_laforeze_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/julia_laforeze_belnades_spellbook.png",
+    "name": "Julia",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Carrie Fernandez (Rock Riot)": {
    "kind": "character",
@@ -10131,7 +11916,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/carrie_fernandez_sprite.gif"
+   "gif": "assets/icons/characters/carrie_fernandez_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/carrie_fernandez_rock_riot.png",
+    "name": "Carrie",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_EARTH1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Carrie Fernandez (Belnades' Spellbook)": {
    "kind": "character",
@@ -10153,7 +11948,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/carrie_fernandez_sprite.gif"
+   "gif": "assets/icons/characters/carrie_fernandez_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/carrie_fernandez_belnades_spellbook.png",
+    "name": "Carrie",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Rinaldo Gandolfi (Keremet Bubbles)": {
    "kind": "character",
@@ -10175,7 +11980,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/rinaldo_gandolfi_sprite.gif"
+   "gif": "assets/icons/characters/rinaldo_gandolfi_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/rinaldo_gandolfi_keremet_bubbles.png",
+    "name": "Rinaldo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ACID1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Rinaldo Gandolfi (Belnades' Spellbook)": {
    "kind": "character",
@@ -10197,7 +12012,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/rinaldo_gandolfi_sprite.gif"
+   "gif": "assets/icons/characters/rinaldo_gandolfi_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/rinaldo_gandolfi_belnades_spellbook.png",
+    "name": "Rinaldo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Mina Hakuba (Refectio)": {
    "kind": "character",
@@ -10219,7 +12044,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/mina_hakuba_sprite.gif"
+   "gif": "assets/icons/characters/mina_hakuba_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/mina_hakuba_refectio.png",
+    "name": "Mina",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_HOLY1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Mina Hakuba (Belnades' Spellbook)": {
    "kind": "character",
@@ -10241,7 +12076,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/mina_hakuba_sprite.gif"
+   "gif": "assets/icons/characters/mina_hakuba_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/mina_hakuba_belnades_spellbook.png",
+    "name": "Mina",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Elizabeth Bartley (Hex)": {
    "kind": "character",
@@ -10263,7 +12108,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/elizabeth_bartley_sprite.gif"
+   "gif": "assets/icons/characters/elizabeth_bartley_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/elizabeth_bartley_hex.png",
+    "name": "Elizabeth",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_EVIL1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Elizabeth Bartley (Belnades' Spellbook)": {
    "kind": "character",
@@ -10285,7 +12140,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/elizabeth_bartley_sprite.gif"
+   "gif": "assets/icons/characters/elizabeth_bartley_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/elizabeth_bartley_belnades_spellbook.png",
+    "name": "Elizabeth",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Elizabeth Bartley (Ebony Diabologue)": {
    "kind": "character",
@@ -10307,7 +12172,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/elizabeth_bartley_sprite.gif"
+   "gif": "assets/icons/characters/elizabeth_bartley_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/elizabeth_bartley_ebony_diabologue.png",
+    "name": "Elizabeth",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Reinhardt Schneider (Tyrfing)": {
    "kind": "character",
@@ -10329,7 +12204,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/reinhardt_schneider_sprite.gif"
+   "gif": "assets/icons/characters/reinhardt_schneider_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/reinhardt_schneider_tyrfing.png",
+    "name": "Reinhardt",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SLASH1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Reinhardt Schneider (Morning Star)": {
    "kind": "character",
@@ -10351,7 +12236,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/reinhardt_schneider_sprite.gif"
+   "gif": "assets/icons/characters/reinhardt_schneider_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/reinhardt_schneider_morning_star.png",
+    "name": "Reinhardt",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Reinhardt Schneider (Spectral Sword)": {
    "kind": "character",
@@ -10373,7 +12268,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/reinhardt_schneider_sprite.gif"
+   "gif": "assets/icons/characters/reinhardt_schneider_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/reinhardt_schneider_spectral_sword.png",
+    "name": "Reinhardt",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPECTRALSWORD",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Reinhardt Schneider (Coat of Arms)": {
    "kind": "character",
@@ -10395,7 +12300,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/reinhardt_schneider_sprite.gif"
+   "gif": "assets/icons/characters/reinhardt_schneider_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/reinhardt_schneider_coat_of_arms.png",
+    "name": "Reinhardt",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Isaac (Trident)": {
    "kind": "character",
@@ -10417,7 +12332,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/isaac_sprite.gif"
+   "gif": "assets/icons/characters/isaac_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/isaac_trident.png",
+    "name": "Isaac",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_CHAUVE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Isaac (Spectral Sword)": {
    "kind": "character",
@@ -10439,7 +12364,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/isaac_sprite.gif"
+   "gif": "assets/icons/characters/isaac_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/isaac_spectral_sword.png",
+    "name": "Isaac",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPECTRALSWORD",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Isaac (Ebony Diabologue)": {
    "kind": "character",
@@ -10461,7 +12396,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/isaac_sprite.gif"
+   "gif": "assets/icons/characters/isaac_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/isaac_ebony_diabologue.png",
+    "name": "Isaac",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sara Trantoul (Star Flail)": {
    "kind": "character",
@@ -10483,7 +12428,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sara_trantoul_sprite.gif"
+   "gif": "assets/icons/characters/sara_trantoul_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sara_trantoul_star_flail.png",
+    "name": "Sara",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_STARFLAIL1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Sara Trantoul (Belnades' Spellbook)": {
    "kind": "character",
@@ -10505,7 +12460,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/sara_trantoul_sprite.gif"
+   "gif": "assets/icons/characters/sara_trantoul_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/sara_trantoul_belnades_spellbook.png",
+    "name": "Sara",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Vincent Dorin (Iron Shield)": {
    "kind": "character",
@@ -10527,7 +12492,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/vincent_dorin_sprite.gif"
+   "gif": "assets/icons/characters/vincent_dorin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/vincent_dorin_iron_shield.png",
+    "name": "Vincent",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SHIELD1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Vincent Dorin (Coat of Arms)": {
    "kind": "character",
@@ -10549,7 +12524,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/vincent_dorin_sprite.gif"
+   "gif": "assets/icons/characters/vincent_dorin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/vincent_dorin_coat_of_arms.png",
+    "name": "Vincent",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Albus (Optical Shot)": {
    "kind": "character",
@@ -10571,7 +12556,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/albus_sprite.gif"
+   "gif": "assets/icons/characters/albus_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/albus_optical_shot.png",
+    "name": "Albus",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPITE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Albus (Ebony Diabologue)": {
    "kind": "character",
@@ -10593,7 +12588,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/albus_sprite.gif"
+   "gif": "assets/icons/characters/albus_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/albus_ebony_diabologue.png",
+    "name": "Albus",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Lisa Tepes (Luminatio)": {
    "kind": "character",
@@ -10615,7 +12620,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/lisa_tepes_sprite.gif"
+   "gif": "assets/icons/characters/lisa_tepes_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/lisa_tepes_luminatio.png",
+    "name": "Lisa",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_LIGHT1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Lisa Tepes (Belnades' Spellbook)": {
    "kind": "character",
@@ -10637,7 +12652,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/lisa_tepes_sprite.gif"
+   "gif": "assets/icons/characters/lisa_tepes_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/lisa_tepes_belnades_spellbook.png",
+    "name": "Lisa",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Shaft (Umbra)": {
    "kind": "character",
@@ -10659,7 +12684,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/shaft_sprite.gif"
+   "gif": "assets/icons/characters/shaft_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/shaft_umbra.png",
+    "name": "Shaft",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DARK1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Shaft (Ebony Diabologue)": {
    "kind": "character",
@@ -10681,7 +12716,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/shaft_sprite.gif"
+   "gif": "assets/icons/characters/shaft_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/shaft_ebony_diabologue.png",
+    "name": "Shaft",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Saint Germain (Globus)": {
    "kind": "character",
@@ -10703,7 +12748,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/saint_germain_sprite.gif"
+   "gif": "assets/icons/characters/saint_germain_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/saint_germain_globus.png",
+    "name": "Saint Germain",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ENERGY1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Saint Germain (Spectral Sword)": {
    "kind": "character",
@@ -10725,7 +12780,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/saint_germain_sprite.gif"
+   "gif": "assets/icons/characters/saint_germain_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/saint_germain_spectral_sword.png",
+    "name": "Saint Germain",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPECTRALSWORD",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Saint Germain (Ebony Diabologue)": {
    "kind": "character",
@@ -10747,7 +12812,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/saint_germain_sprite.gif"
+   "gif": "assets/icons/characters/saint_germain_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/saint_germain_ebony_diabologue.png",
+    "name": "Saint Germain",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Nathan Graves (Sonic Dash)": {
    "kind": "character",
@@ -10769,7 +12844,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/nathan_graves_sprite.gif"
+   "gif": "assets/icons/characters/nathan_graves_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/nathan_graves_sonic_dash.png",
+    "name": "Nathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_RAPIDUS1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Nathan Graves (Morning Star)": {
    "kind": "character",
@@ -10791,7 +12876,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/nathan_graves_sprite.gif"
+   "gif": "assets/icons/characters/nathan_graves_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/nathan_graves_morning_star.png",
+    "name": "Nathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Nathan Graves (Belnades' Spellbook)": {
    "kind": "character",
@@ -10813,7 +12908,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/nathan_graves_sprite.gif"
+   "gif": "assets/icons/characters/nathan_graves_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/nathan_graves_belnades_spellbook.png",
+    "name": "Nathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Cornell (Dextro Custos)": {
    "kind": "character",
@@ -10835,7 +12940,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/cornell_sprite.gif"
+   "gif": "assets/icons/characters/cornell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/cornell_dextro_custos.png",
+    "name": "Cornell",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_CUSTOS1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Cornell (Sinestro Custos)": {
    "kind": "character",
@@ -10857,7 +12972,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/cornell_sprite.gif"
+   "gif": "assets/icons/characters/cornell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/cornell_sinestro_custos.png",
+    "name": "Cornell",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_CUSTOS2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Cornell (Ebony Diabologue)": {
    "kind": "character",
@@ -10879,7 +13004,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/cornell_sprite.gif"
+   "gif": "assets/icons/characters/cornell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/cornell_ebony_diabologue.png",
+    "name": "Cornell",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Barlowe (Dominus Anger)": {
    "kind": "character",
@@ -10901,7 +13036,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/barlowe_sprite.gif"
+   "gif": "assets/icons/characters/barlowe_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/barlowe_dominus_anger.png",
+    "name": "Barlowe",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DOMINUS1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Barlowe (Dominus Hatred)": {
    "kind": "character",
@@ -10923,7 +13068,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/barlowe_sprite.gif"
+   "gif": "assets/icons/characters/barlowe_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/barlowe_dominus_hatred.png",
+    "name": "Barlowe",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DOMINUS2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Barlowe (Ebony Diabologue)": {
    "kind": "character",
@@ -10945,7 +13100,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/barlowe_sprite.gif"
+   "gif": "assets/icons/characters/barlowe_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/barlowe_ebony_diabologue.png",
+    "name": "Barlowe",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Barlowe (Belnades' Spellbook)": {
    "kind": "character",
@@ -10967,7 +13132,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/barlowe_sprite.gif"
+   "gif": "assets/icons/characters/barlowe_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/barlowe_belnades_spellbook.png",
+    "name": "Barlowe",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Young Maria Renard": {
    "kind": "character",
@@ -10989,7 +13164,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/young_maria_renard_sprite.gif"
+   "gif": "assets/icons/characters/young_maria_renard_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/young_maria_renard.png",
+    "name": "Maria",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_FAMILIARFORGE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Familiar (Faerie)": {
    "kind": "character",
@@ -11011,7 +13196,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/familiar_faerie_sprite.gif"
+   "gif": "assets/icons/characters/familiar_faerie_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/familiar_faerie.png",
+    "name": "Familiar",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_HOLY1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Familiar (Sacred Cardinal)": {
    "kind": "character",
@@ -11033,7 +13228,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/familiar_sacred_cardinal_sprite.gif"
+   "gif": "assets/icons/characters/familiar_sacred_cardinal_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/familiar_sacred_cardinal.png",
+    "name": "Familiar",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_FIRE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Familiar (Sacred Dragon)": {
    "kind": "character",
@@ -11055,7 +13260,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/familiar_sacred_dragon_sprite.gif"
+   "gif": "assets/icons/characters/familiar_sacred_dragon_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/familiar_sacred_dragon.png",
+    "name": "Familiar",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ELEC1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Familiar (Sacred Tiger)": {
    "kind": "character",
@@ -11077,7 +13292,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/familiar_sacred_tiger_sprite.gif"
+   "gif": "assets/icons/characters/familiar_sacred_tiger_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/familiar_sacred_tiger.png",
+    "name": "Familiar",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ICE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Familiar (Sacred Turtle)": {
    "kind": "character",
@@ -11099,7 +13324,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/familiar_sacred_turtle_sprite.gif"
+   "gif": "assets/icons/characters/familiar_sacred_turtle_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/familiar_sacred_turtle.png",
+    "name": "Familiar",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_EARTH1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Innocent Devil (Ukoback)": {
    "kind": "character",
@@ -11121,7 +13356,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/innocent_devil_ukoback_sprite.gif"
+   "gif": "assets/icons/characters/innocent_devil_ukoback_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/innocent_devil_ukoback.png",
+    "name": "Innocent",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SAVROG_WEAPON",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Innocent Devil (Imp)": {
    "kind": "character",
@@ -11143,7 +13388,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/innocent_devil_imp_sprite.gif"
+   "gif": "assets/icons/characters/innocent_devil_imp_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/innocent_devil_imp.png",
+    "name": "Innocent",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_CHAUVE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Innocent Devil (Alleged Ghost)": {
    "kind": "character",
@@ -11165,7 +13420,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/innocent_devil_alleged_ghost_sprite.gif"
+   "gif": "assets/icons/characters/innocent_devil_alleged_ghost_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/innocent_devil_alleged_ghost.png",
+    "name": "Innocent",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SUMMON_SPIRIT",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Innocent Devil (Bitterfly)": {
    "kind": "character",
@@ -11187,7 +13452,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/innocent_devil_bitterfly_sprite.gif"
+   "gif": "assets/icons/characters/innocent_devil_bitterfly_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/innocent_devil_bitterfly.png",
+    "name": "Innocent",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Garlic",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Innocent Devil (Wood Rod)": {
    "kind": "character",
@@ -11207,7 +13482,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 2f",
-   "gif": "assets/icons/characters/innocent_devil_wood_rod_sprite.gif"
+   "gif": "assets/icons/characters/innocent_devil_wood_rod_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/innocent_devil_wood_rod.png",
+    "name": "Innocent",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "WandFire",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Innocent Devil (Pumpkin)": {
    "kind": "character",
@@ -11227,7 +13512,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 2f",
-   "gif": "assets/icons/characters/innocent_devil_pumpkin_sprite.gif"
+   "gif": "assets/icons/characters/innocent_devil_pumpkin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/innocent_devil_pumpkin.png",
+    "name": "Innocent",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_BWAKA1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Blue Crescent Moon Cornell (Trinum Custodem)": {
    "kind": "character",
@@ -11249,7 +13544,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/blue_crescent_moon_cornell_sprite.gif"
+   "gif": "assets/icons/characters/blue_crescent_moon_cornell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/blue_crescent_moon_cornell_trinum.png",
+    "name": "Cornell",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_CUSTOS4",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Blue Crescent Moon Cornell (Ebony Diabologue)": {
    "kind": "character",
@@ -11271,7 +13576,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/blue_crescent_moon_cornell_sprite.gif"
+   "gif": "assets/icons/characters/blue_crescent_moon_cornell_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/blue_crescent_moon_cornell_ebony.png",
+    "name": "Cornell",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Ferryman": {
    "kind": "character",
@@ -11294,7 +13609,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/ferryman_sprite.gif"
+   "gif": "assets/icons/characters/ferryman_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ferryman.png",
+    "name": "Ferryman",
+    "weapon": null
+   }
   },
   "character:Master Librarian": {
    "kind": "character",
@@ -11316,7 +13636,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/master_librarian_sprite.gif"
+   "gif": "assets/icons/characters/master_librarian_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/master_librarian.png",
+    "name": "Master Librarian",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_RAPIDUS2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Hammer": {
    "kind": "character",
@@ -11338,7 +13668,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/hammer_sprite.gif"
+   "gif": "assets/icons/characters/hammer_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/hammer.png",
+    "name": "Hammer",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_RPG2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Wind": {
    "kind": "character",
@@ -11360,7 +13700,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/wind_sprite.gif"
+   "gif": "assets/icons/characters/wind_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/wind.png",
+    "name": "Wind",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_AURABLAST_WEAPON",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Hugh Baldwin": {
    "kind": "character",
@@ -11382,7 +13732,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/hugh_baldwin_sprite.gif"
+   "gif": "assets/icons/characters/hugh_baldwin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/hugh_baldwin.png",
+    "name": "Hugh",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_VALMANWAY",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Morris Baldwin (Kaiser Knuckle)": {
    "kind": "character",
@@ -11404,7 +13764,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/morris_baldwin_sprite.gif"
+   "gif": "assets/icons/characters/morris_baldwin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/morris_baldwin_kaiser_knuckle.png",
+    "name": "Morris",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_LAPISTE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Morris Baldwin (Coat of Arms)": {
    "kind": "character",
@@ -11426,7 +13796,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/morris_baldwin_sprite.gif"
+   "gif": "assets/icons/characters/morris_baldwin_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/morris_baldwin_coat_of_arms.png",
+    "name": "Morris",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Annette (Endo Gears)": {
    "kind": "character",
@@ -11448,7 +13828,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/annette_sprite.gif"
+   "gif": "assets/icons/characters/annette_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/annette_endo_gears.png",
+    "name": "Annette",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_GEARS_WEAPON",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Annette (Peri Pendulum)": {
    "kind": "character",
@@ -11470,7 +13860,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/annette_sprite.gif"
+   "gif": "assets/icons/characters/annette_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/annette_peri_pendulum.png",
+    "name": "Annette",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_PENDULUM_WEAPON",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Annette (Myo Lift)": {
    "kind": "character",
@@ -11492,7 +13892,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/annette_sprite.gif"
+   "gif": "assets/icons/characters/annette_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/annette_myo_lift.png",
+    "name": "Annette",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ELEVATOR_WEAPON",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Annette (Epi Head)": {
    "kind": "character",
@@ -11514,7 +13924,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/annette_sprite.gif"
+   "gif": "assets/icons/characters/annette_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/annette_epi_head.png",
+    "name": "Annette",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_HEADS_WEAPON",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Tera": {
    "kind": "character",
@@ -11536,7 +13956,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/tera_sprite.gif"
+   "gif": "assets/icons/characters/tera_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/tera.png",
+    "name": "Tera",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_GRANDCROSS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jonathan & Charlotte (Javelin)": {
    "kind": "character",
@@ -11562,7 +13992,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif"
+   "gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jonathan_&_charlotte_javelin.png",
+    "name": "Jonathan & Charlotte",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_JAVELIN1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jonathan & Charlotte (Morning Star)": {
    "kind": "character",
@@ -11588,7 +14028,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif"
+   "gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jonathan_&_charlotte_morning_star.png",
+    "name": "Jonathan & Charlotte",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_MORNINGSTAR",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jonathan & Charlotte (Coat of Arms)": {
    "kind": "character",
@@ -11614,7 +14064,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif"
+   "gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jonathan_&_charlotte_coat_of.png",
+    "name": "Jonathan & Charlotte",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_COATOFARMS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jonathan & Charlotte (Spectral Sword)": {
    "kind": "character",
@@ -11640,7 +14100,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif"
+   "gif": "assets/icons/characters/jonathan_&_charlotte_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jonathan_&_charlotte_spectral_sword.png",
+    "name": "Jonathan & Charlotte",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPECTRALSWORD",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Charlotte & Jonathan (Raging Fire)": {
    "kind": "character",
@@ -11659,7 +14129,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 1f",
-   "gif": "assets/icons/characters/charlotte_&_jonathan_sprite.gif"
+   "gif": "assets/icons/characters/charlotte_&_jonathan_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/charlotte_&_jonathan_raging_fire.png",
+    "name": "Charlotte & Jonathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_FIRE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Charlotte & Jonathan (Belnades' Spellbook)": {
    "kind": "character",
@@ -11685,7 +14165,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/charlotte_&_jonathan_sprite.gif"
+   "gif": "assets/icons/characters/charlotte_&_jonathan_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/charlotte_&_jonathan_belnades_spellbook.png",
+    "name": "Charlotte & Jonathan",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Stella & Loretta Lecarde": {
    "kind": "character",
@@ -11707,7 +14197,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/stella_&_loretta_lecarde_sprite.gif"
+   "gif": "assets/icons/characters/stella_&_loretta_lecarde_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/stella_&_loretta_lecarde.png",
+    "name": "Stella & Loretta",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_WIND2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Loretta & Stella Lecarde": {
    "kind": "character",
@@ -11729,7 +14229,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/loretta_&_stella_lecarde_sprite.gif"
+   "gif": "assets/icons/characters/loretta_&_stella_lecarde_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/loretta_&_stella_lecarde.png",
+    "name": "Loretta & Stella",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ICE2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Stella Lecarde": {
    "kind": "character",
@@ -11751,7 +14261,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/stella_lecarde_sprite.gif"
+   "gif": "assets/icons/characters/stella_lecarde_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/stella_lecarde.png",
+    "name": "Stella",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_WIND2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Loretta Lecarde": {
    "kind": "character",
@@ -11773,7 +14293,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/loretta_lecarde_sprite.gif"
+   "gif": "assets/icons/characters/loretta_lecarde_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/loretta_lecarde.png",
+    "name": "Loretta",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ICE2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Brauner": {
    "kind": "character",
@@ -11796,7 +14326,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/brauner_sprite.gif"
+   "gif": "assets/icons/characters/brauner_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/brauner.png",
+    "name": "Brauner",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Soleil Belmont": {
    "kind": "character",
@@ -11818,7 +14358,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/soleil_belmont_sprite.gif"
+   "gif": "assets/icons/characters/soleil_belmont_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/soleil_belmont.png",
+    "name": "Soleil",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_LEMURIA1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Dario Bossi": {
    "kind": "character",
@@ -11840,7 +14390,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/dario_bossi_sprite.gif"
+   "gif": "assets/icons/characters/dario_bossi_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/dario_bossi.png",
+    "name": "Dario",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_FIRE2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Dmitrii Blinov": {
    "kind": "character",
@@ -11862,7 +14422,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/dmitrii_blinov_sprite.gif"
+   "gif": "assets/icons/characters/dmitrii_blinov_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/dmitrii_blinov.png",
+    "name": "Dmitrii",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Celia Fortner": {
    "kind": "character",
@@ -11884,7 +14454,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/celia_fortner_sprite.gif"
+   "gif": "assets/icons/characters/celia_fortner_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/celia_fortner.png",
+    "name": "Celia",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_LIGHT1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Graham Jones": {
    "kind": "character",
@@ -11906,7 +14486,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/graham_jones_sprite.gif"
+   "gif": "assets/icons/characters/graham_jones_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/graham_jones.png",
+    "name": "Graham",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DARK2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Genya Arikado": {
    "kind": "character",
@@ -11928,7 +14518,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/genya_arikado_sprite.gif"
+   "gif": "assets/icons/characters/genya_arikado_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/genya_arikado.png",
+    "name": "Genya",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_POCKET1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Joachim Armster": {
    "kind": "character",
@@ -11950,7 +14550,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/joachim_armster_sprite.gif"
+   "gif": "assets/icons/characters/joachim_armster_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/joachim_armster.png",
+    "name": "Joachim",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SLASH2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Walter Bernhard": {
    "kind": "character",
@@ -11972,7 +14582,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/walter_bernhard_sprite.gif"
+   "gif": "assets/icons/characters/walter_bernhard_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/walter_bernhard.png",
+    "name": "Walter",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ENERGY2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Carmilla": {
    "kind": "character",
@@ -11995,7 +14615,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/carmilla_sprite.gif"
+   "gif": "assets/icons/characters/carmilla_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/carmilla.png",
+    "name": "Carmilla",
+    "weapon": null
+   }
   },
   "character:Cave Troll": {
    "kind": "character",
@@ -12017,7 +14642,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/cave_troll_sprite.gif"
+   "gif": "assets/icons/characters/cave_troll_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/cave_troll.png",
+    "name": "Cave Troll",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_NEUTRON_BOMB",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Fleaman": {
    "kind": "character",
@@ -12039,7 +14674,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/fleaman_sprite.gif"
+   "gif": "assets/icons/characters/fleaman_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/fleaman.png",
+    "name": "Fleaman",
+    "weapon": null
+   }
   },
   "character:Axe Armor": {
    "kind": "character",
@@ -12061,7 +14701,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/axe_armor_sprite.gif"
+   "gif": "assets/icons/characters/axe_armor_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/axe_armor.png",
+    "name": "Axe Armor",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Axe",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Frozenshade": {
    "kind": "character",
@@ -12087,7 +14737,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 8f",
-   "gif": "assets/icons/characters/frozenshade_sprite.gif"
+   "gif": "assets/icons/characters/frozenshade_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/frozenshade.png",
+    "name": "Frozenshade",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ICEBRAND",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Alamaric Sniper": {
    "kind": "character",
@@ -12110,7 +14770,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/alamaric_sniper_sprite.gif"
+   "gif": "assets/icons/characters/alamaric_sniper_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/alamaric_sniper.png",
+    "name": "Sniper",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_GOTH_MISSILE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Stone Skull": {
    "kind": "character",
@@ -12144,7 +14814,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 16f",
-   "gif": "assets/icons/characters/stone_skull_sprite.gif"
+   "gif": "assets/icons/characters/stone_skull_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/stone_skull.png",
+    "name": "Stone Skull",
+    "weapon": null
+   }
   },
   "character:Ruler Sword": {
    "kind": "character",
@@ -12166,7 +14841,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/ruler_sword_sprite.gif"
+   "gif": "assets/icons/characters/ruler_sword_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ruler_sword.png",
+    "name": "Ruler Sword",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SWORD_BROTHERS",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Persephone": {
    "kind": "character",
@@ -12188,7 +14873,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/persephone_sprite.gif"
+   "gif": "assets/icons/characters/persephone_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/persephone.png",
+    "name": "Persephone",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPIRITTORNADO",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Keremet": {
    "kind": "character",
@@ -12211,7 +14906,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/keremet_sprite.gif"
+   "gif": "assets/icons/characters/keremet_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/keremet.png",
+    "name": "Keremet",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ACID2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Astarte": {
    "kind": "character",
@@ -12233,7 +14938,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/astarte_sprite.gif"
+   "gif": "assets/icons/characters/astarte_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/astarte.png",
+    "name": "Astarte",
+    "weapon": null
+   }
   },
   "character:Drolta Tzuentes": {
    "kind": "character",
@@ -12255,7 +14965,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/drolta_tzuentes_sprite.gif"
+   "gif": "assets/icons/characters/drolta_tzuentes_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/drolta_tzuentes.png",
+    "name": "Drolta",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_FROG",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Witch Actrise": {
    "kind": "character",
@@ -12277,7 +14997,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/witch_actrise_sprite.gif"
+   "gif": "assets/icons/characters/witch_actrise_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/witch_actrise.png",
+    "name": "Actrise",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_EARTH2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Atlantis Shrine Wizard": {
    "kind": "character",
@@ -12299,7 +15029,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/atlantis_shrine_wizard_sprite.gif"
+   "gif": "assets/icons/characters/atlantis_shrine_wizard_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/atlantis_shrine_wizard.png",
+    "name": "Shrine Wizard",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_HYDROSTORM",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Succubus": {
    "kind": "character",
@@ -12321,7 +15061,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/succubus_sprite.gif"
+   "gif": "assets/icons/characters/succubus_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/succubus.png",
+    "name": "Succubus",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_EVIL2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Fake Trio (Trevor)": {
    "kind": "character",
@@ -12343,7 +15093,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/fake_trio_trevor_sprite.gif"
+   "gif": "assets/icons/characters/fake_trio_trevor_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/fake_trio_trevor.png",
+    "name": "Fake Trio",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Bone",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Fake Trio (Sypha)": {
    "kind": "character",
@@ -12365,7 +15125,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/fake_trio_sypha_sprite.gif"
+   "gif": "assets/icons/characters/fake_trio_sypha_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/fake_trio_sypha.png",
+    "name": "Fake Trio",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "bracelet1",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Fake Trio (Grant)": {
    "kind": "character",
@@ -12387,7 +15157,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/fake_trio_grant_sprite.gif"
+   "gif": "assets/icons/characters/fake_trio_grant_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/fake_trio_grant.png",
+    "name": "Fake Trio",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_POCKET1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Slogra and Gaibon (Slogra)": {
    "kind": "character",
@@ -12409,7 +15189,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/slogra_and_gaibon_slogra_sprite.gif"
+   "gif": "assets/icons/characters/slogra_and_gaibon_slogra_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/slogra_and_gaibon_slogra.png",
+    "name": "Slogra and Gaibon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_CHAUVE1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Slogra and Gaibon (Gaibon)": {
    "kind": "character",
@@ -12431,7 +15221,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/slogra_and_gaibon_gaibon_sprite.gif"
+   "gif": "assets/icons/characters/slogra_and_gaibon_gaibon_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/slogra_and_gaibon_gaibon.png",
+    "name": "Slogra and Gaibon",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "WandFire",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Zephyr (Knife)": {
    "kind": "character",
@@ -12453,7 +15253,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/zephyr_sprite.gif"
+   "gif": "assets/icons/characters/zephyr_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/zephyr_knife.png",
+    "name": "Zephyr",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Knife",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Zephyr (Curved Knife)": {
    "kind": "character",
@@ -12475,7 +15285,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/zephyr_sprite.gif"
+   "gif": "assets/icons/characters/zephyr_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/zephyr_curved_knife.png",
+    "name": "Zephyr",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_BWAKA1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jiangshi": {
    "kind": "character",
@@ -12498,7 +15318,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/jiangshi_sprite.gif"
+   "gif": "assets/icons/characters/jiangshi_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jiangshi.png",
+    "name": "Jiangshi",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SOULSTEAL",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Blackmore": {
    "kind": "character",
@@ -12521,7 +15351,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/blackmore_sprite.gif"
+   "gif": "assets/icons/characters/blackmore_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/blackmore.png",
+    "name": "Blackmore",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SUMMON_SPIRIT",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Count Olrox": {
    "kind": "character",
@@ -12543,7 +15383,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/count_olrox_sprite.gif"
+   "gif": "assets/icons/characters/count_olrox_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/count_olrox.png",
+    "name": "Olrox",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DARKRIFT",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Malphas": {
    "kind": "character",
@@ -12566,7 +15416,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/malphas_sprite.gif"
+   "gif": "assets/icons/characters/malphas_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/malphas.png",
+    "name": "Malphas",
+    "weapon": null
+   }
   },
   "character:Death": {
    "kind": "character",
@@ -12589,7 +15444,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/death_sprite.gif"
+   "gif": "assets/icons/characters/death_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/death.png",
+    "name": "Death",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Scythe",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Galamoth": {
    "kind": "character",
@@ -12613,7 +15478,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/galamoth_sprite.gif"
+   "gif": "assets/icons/characters/galamoth_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/galamoth.png",
+    "name": "Galamoth",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_ELEC2",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Elizabeth Bartley (Belnades' Spellbook)": {
    "kind": "character",
@@ -12635,7 +15510,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/megalo_elizabeth_bartley_sprite.gif"
+   "gif": "assets/icons/characters/megalo_elizabeth_bartley_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_elizabeth_bartley_belnades_spellbook.png",
+    "name": "Elizabeth",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_SPELLBOOK",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Elizabeth Bartley (Ebony Diabologue)": {
    "kind": "character",
@@ -12657,7 +15542,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/megalo_elizabeth_bartley_sprite.gif"
+   "gif": "assets/icons/characters/megalo_elizabeth_bartley_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_elizabeth_bartley_ebony_diabologue.png",
+    "name": "Elizabeth",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Olrox (Dark Rift)": {
    "kind": "character",
@@ -12679,7 +15574,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/megalo_olrox_sprite.gif"
+   "gif": "assets/icons/characters/megalo_olrox_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_olrox_dark_rift.png",
+    "name": "Olrox",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DARKRIFT",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Olrox (Ebony Diabologue)": {
    "kind": "character",
@@ -12701,7 +15606,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/megalo_olrox_sprite.gif"
+   "gif": "assets/icons/characters/megalo_olrox_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_olrox_ebony_diabologue.png",
+    "name": "Olrox",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Death (Death Spiral)": {
    "kind": "character",
@@ -12724,7 +15639,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/megalo_death_sprite.gif"
+   "gif": "assets/icons/characters/megalo_death_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_death_death_spiral.png",
+    "name": "Death",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Scythe",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Megalo Death (Ebony Diabologue)": {
    "kind": "character",
@@ -12747,7 +15672,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 5f",
-   "gif": "assets/icons/characters/megalo_death_sprite.gif"
+   "gif": "assets/icons/characters/megalo_death_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_death_ebony_diabologue.png",
+    "name": "Death",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "Scythe",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Megalo Dracula (Wine Glass)": {
    "kind": "character",
@@ -12771,7 +15706,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/megalo_dracula_sprite.gif"
+   "gif": "assets/icons/characters/megalo_dracula_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_dracula_wine_glass.png",
+    "name": "Dracula",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_WINEGLASS1",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Dracula (Dominus Agony)": {
    "kind": "character",
@@ -12795,7 +15740,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/megalo_dracula_sprite.gif"
+   "gif": "assets/icons/characters/megalo_dracula_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_dracula_dominus_agony.png",
+    "name": "Dracula",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DOMINUS3",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Megalo Dracula (Ebony Diabologue)": {
    "kind": "character",
@@ -12819,7 +15774,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 6f",
-   "gif": "assets/icons/characters/megalo_dracula_sprite.gif"
+   "gif": "assets/icons/characters/megalo_dracula_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/megalo_dracula_ebony_diabologue.png",
+    "name": "Dracula",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-05-TP_DIABOLOGUE",
+     "frame": "frameB_sotn",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Chaos": {
    "kind": "character",
@@ -12838,7 +15803,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 1f",
-   "gif": "assets/icons/characters/chaos_sprite.gif"
+   "gif": "assets/icons/characters/chaos_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/chaos.png",
+    "name": "Chaos",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "portal",
+     "frame": "frameB",
+     "frame_from": "default (SetData)"
+    }
+   }
   },
   "character:Tsunanori Mido (Fleuret)": {
    "kind": "character",
@@ -12860,7 +15835,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/tsunanori_mido_fleuret_sprite.gif"
+   "gif": "assets/icons/characters/tsunanori_mido_fleuret_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/tsunanori_mido_fleuret.png",
+    "name": "Tsunanori",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_RAPIER1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Tsunanori Mido (Splashers)": {
    "kind": "character",
@@ -12882,7 +15867,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/tsunanori_mido_splashers_sprite.gif"
+   "gif": "assets/icons/characters/tsunanori_mido_splashers_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/tsunanori_mido_splashers.png",
+    "name": "Tsunanori",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_DUAL1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Tsunanori Mido - Solo (Fleuret)": {
    "kind": "character",
@@ -12904,7 +15899,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/tsunanori_mido_fleuret_sprite.gif"
+   "gif": "assets/icons/characters/tsunanori_mido_fleuret_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/tsunanori_mido_-_solo_fleuret.png",
+    "name": "Tsunanori",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_RAPIER1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Tsunanori Mido - Solo (Splashers)": {
    "kind": "character",
@@ -12926,7 +15931,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/tsunanori_mido_splashers_sprite.gif"
+   "gif": "assets/icons/characters/tsunanori_mido_splashers_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/tsunanori_mido_-_solo_splashers.png",
+    "name": "Tsunanori",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_DUAL1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Bonnie Blair (Punch)": {
    "kind": "character",
@@ -12948,7 +15963,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/bonnie_blair_sprite.gif"
+   "gif": "assets/icons/characters/bonnie_blair_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/bonnie_blair_punch.png",
+    "name": "Bonnie",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_PUNCH1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Bonnie Blair (Kick)": {
    "kind": "character",
@@ -12970,7 +15995,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/bonnie_blair_sprite.gif"
+   "gif": "assets/icons/characters/bonnie_blair_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/bonnie_blair_kick.png",
+    "name": "Bonnie",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_KICK1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Bonnie Blair - Solo (Punch)": {
    "kind": "character",
@@ -12992,7 +16027,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/bonnie_blair_sprite.gif"
+   "gif": "assets/icons/characters/bonnie_blair_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/bonnie_blair_-_solo_punch.png",
+    "name": "Bonnie",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_PUNCH1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Bonnie Blair - Solo (Kick)": {
    "kind": "character",
@@ -13014,7 +16059,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/bonnie_blair_sprite.gif"
+   "gif": "assets/icons/characters/bonnie_blair_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/bonnie_blair_-_solo_kick.png",
+    "name": "Bonnie",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_KICK1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Formina Franklyn (Saber Machine Gun)": {
    "kind": "character",
@@ -13036,7 +16091,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.gif"
+   "gif": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/formina_franklyn_saber_machine_gun.png",
+    "name": "Formina",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_CANNON1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Formina Franklyn (Eagle Gun)": {
    "kind": "character",
@@ -13058,7 +16123,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.gif"
+   "gif": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/formina_franklyn_eagle_gun.png",
+    "name": "Formina",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_PISTOL1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Formina Franklyn - Solo (Saber Machine Gun)": {
    "kind": "character",
@@ -13080,7 +16155,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.gif"
+   "gif": "assets/icons/characters/formina_franklyn_saber_machine_gun_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/formina_franklyn_-_solo_saber.png",
+    "name": "Formina",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_CANNON1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Formina Franklyn - Solo (Eagle Gun)": {
    "kind": "character",
@@ -13102,7 +16187,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.gif"
+   "gif": "assets/icons/characters/formina_franklyn_eagle_gun_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/formina_franklyn_-_solo_eagle.png",
+    "name": "Formina",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_PISTOL1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:(Retro Pod) Diva No. 5": {
    "kind": "character",
@@ -13124,7 +16219,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/retro_pod_diva_no._5_sprite.gif"
+   "gif": "assets/icons/characters/retro_pod_diva_no._5_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/retro_pod_diva_no._5.png",
+    "name": "Diva No. 5",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_MECH1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:(Battle Tank) Diva No. 5": {
    "kind": "character",
@@ -13146,7 +16251,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/battle_tank_diva_no._5_sprite.gif"
+   "gif": "assets/icons/characters/battle_tank_diva_no._5_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/battle_tank_diva_no._5.png",
+    "name": "Diva No. 5",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_MECH1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:(Mover) Diva No. 5": {
    "kind": "character",
@@ -13168,7 +16283,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/mover_diva_no._5_sprite.gif"
+   "gif": "assets/icons/characters/mover_diva_no._5_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/mover_diva_no._5.png",
+    "name": "Diva No. 5",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_MECH1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:(Shanks) Diva No. 5": {
    "kind": "character",
@@ -13190,7 +16315,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/shanks_diva_no._5_sprite.gif"
+   "gif": "assets/icons/characters/shanks_diva_no._5_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/shanks_diva_no._5.png",
+    "name": "Diva No. 5",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_MECH1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:(Paradox) Diva No. 5": {
    "kind": "character",
@@ -13212,7 +16347,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/paradox_diva_no._5_sprite.gif"
+   "gif": "assets/icons/characters/paradox_diva_no._5_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/paradox_diva_no._5.png",
+    "name": "Diva No. 5",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_MECH1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:(Virginia) Diva No. 5": {
    "kind": "character",
@@ -13234,7 +16379,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/virginia_diva_no._5_sprite.gif"
+   "gif": "assets/icons/characters/virginia_diva_no._5_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/virginia_diva_no._5.png",
+    "name": "Diva No. 5",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_KATANA1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Ameya Aisling (Spirit Rings)": {
    "kind": "character",
@@ -13256,7 +16411,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/ameya_aisling_sprite.gif"
+   "gif": "assets/icons/characters/ameya_aisling_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ameya_aisling_spirit_rings.png",
+    "name": "Ameya",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_MAGIC1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Ameya Aisling (Intuition)": {
    "kind": "character",
@@ -13278,7 +16443,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/ameya_aisling_sprite.gif"
+   "gif": "assets/icons/characters/ameya_aisling_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/ameya_aisling_intuition.png",
+    "name": "Ameya",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_SELECTOR",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Siugnas (Town Sword)": {
    "kind": "character",
@@ -13300,7 +16475,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/siugnas_town_sword_sprite.gif"
+   "gif": "assets/icons/characters/siugnas_town_sword_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/siugnas_town_sword.png",
+    "name": "Siugnas",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_LONGSWORD1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Siugnas (Sanguine Star)": {
    "kind": "character",
@@ -13322,7 +16507,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/siugnas_sanguine_star_sprite.gif"
+   "gif": "assets/icons/characters/siugnas_sanguine_star_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/siugnas_sanguine_star.png",
+    "name": "Siugnas",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_BLOOD1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Final Emperor": {
    "kind": "character",
@@ -13344,7 +16539,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/final_emperor_sprite.gif"
+   "gif": "assets/icons/characters/final_emperor_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/final_emperor.png",
+    "name": "Final Emperor",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_GREATSWORD1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Dolores": {
    "kind": "character",
@@ -13366,7 +16571,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/dolores_sprite.gif"
+   "gif": "assets/icons/characters/dolores_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/dolores.png",
+    "name": "Dolores",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_AXE1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Macha Alter Ego": {
    "kind": "character",
@@ -13388,7 +16603,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/macha_alter_ego_sprite.gif"
+   "gif": "assets/icons/characters/macha_alter_ego_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/macha_alter_ego.png",
+    "name": "Macha",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_KNIFE1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Lita Caryx": {
    "kind": "character",
@@ -13410,7 +16635,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/lita_caryx_sprite.gif"
+   "gif": "assets/icons/characters/lita_caryx_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/lita_caryx.png",
+    "name": "Lita",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_SPEAR1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Kugutsu (Musashi)": {
    "kind": "character",
@@ -13432,7 +16667,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/kugutsu_musashi_sprite.gif"
+   "gif": "assets/icons/characters/kugutsu_musashi_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/kugutsu_musashi.png",
+    "name": "Kugutsu",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_KATANA1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Kugutsu (Komachi)": {
    "kind": "character",
@@ -13454,7 +16699,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/kugutsu_komachi_sprite.gif"
+   "gif": "assets/icons/characters/kugutsu_komachi_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/kugutsu_komachi.png",
+    "name": "Kugutsu",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_KATANA1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Kugutsu (Boh)": {
    "kind": "character",
@@ -13476,7 +16731,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/kugutsu_boh_sprite.gif"
+   "gif": "assets/icons/characters/kugutsu_boh_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/kugutsu_boh.png",
+    "name": "Kugutsu",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_KATANA1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Kugutsu (Sukune)": {
    "kind": "character",
@@ -13498,7 +16763,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/kugutsu_sukune_sprite.gif"
+   "gif": "assets/icons/characters/kugutsu_sukune_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/kugutsu_sukune.png",
+    "name": "Kugutsu",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_KATANA1",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Mr. S": {
    "kind": "character",
@@ -13520,7 +16795,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/mr._s_sprite.gif"
+   "gif": "assets/icons/characters/mr._s_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/mr._s.png",
+    "name": "Mr. S",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_SELECTOR",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Lolo, Hiss, Meow, and Purr": {
    "kind": "character",
@@ -13542,7 +16827,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/lolo_hiss_meow_and_purr_sprite.gif"
+   "gif": "assets/icons/characters/lolo_hiss_meow_and_purr_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/lolo_hiss_meow_and_purr.png",
+    "name": "Lolo, Hiss, Meow, and Purr",
+    "weapon": null
+   }
   },
   "character:Kina": {
    "kind": "character",
@@ -13564,7 +16854,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/kina_sprite.gif"
+   "gif": "assets/icons/characters/kina_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/kina.png",
+    "name": "Kina",
+    "weapon": null
+   }
   },
   "character:Imakoo": {
    "kind": "character",
@@ -13586,7 +16881,12 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/imakoo_sprite.gif"
+   "gif": "assets/icons/characters/imakoo_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/imakoo.png",
+    "name": "Imakoo",
+    "weapon": null
+   }
   },
   "character:Malevolent Door Spirit": {
    "kind": "character",
@@ -13608,7 +16908,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/malevolent_door_spirit_sprite.gif"
+   "gif": "assets/icons/characters/malevolent_door_spirit_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/malevolent_door_spirit.png",
+    "name": "Door",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-06-EME_BLOOD2",
+     "frame": "frameB_emerald",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Jimbo": {
    "kind": "character",
@@ -13630,7 +16940,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/jimbo_sprite.gif"
+   "gif": "assets/icons/characters/jimbo_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/jimbo.png",
+    "name": "Jimbo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-07-LEM_INFERNO1",
+     "frame": "frameB_lemon",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Canio": {
    "kind": "character",
@@ -13652,7 +16972,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/canio_sprite.gif"
+   "gif": "assets/icons/characters/canio_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/canio.png",
+    "name": "Canio",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-07-LEM_FIBONACCI1",
+     "frame": "frameB_lemon",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Chicot": {
    "kind": "character",
@@ -13674,7 +17004,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/chicot_sprite.gif"
+   "gif": "assets/icons/characters/chicot_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/chicot.png",
+    "name": "Chicot",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-07-LEM_BANANA1",
+     "frame": "frameB_lemon",
+     "frame_from": "collectionFrame"
+    }
+   }
   },
   "character:Perkeo": {
    "kind": "character",
@@ -13696,7 +17036,17 @@
    "scale": 4,
    "frame": null,
    "frame_from": "walk 4f",
-   "gif": "assets/icons/characters/perkeo_sprite.gif"
+   "gif": "assets/icons/characters/perkeo_sprite.gif",
+   "card": {
+    "file": "assets/icons/characters/perkeo.png",
+    "name": "Perkeo",
+    "weapon": {
+     "texture": "tps_lossless_icons",
+     "sprite": "-07-LEM_PLANETS1",
+     "frame": "frameB_lemon",
+     "frame_from": "collectionFrame"
+    }
+   }
   }
  }
 }
